@@ -1,0 +1,50 @@
+name: Sync AI Video News Mirror
+
+on:
+  schedule:
+    # Daily at 02:15 UTC (10:15 Asia/Shanghai)
+    - cron: '15 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-ai-video-news
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync latest published AI video news headlines from take.hk
+        run: npm run sync
+
+      - name: Run unit tests, red-line checks, and artifact consistency check
+        run: npm run verify
+
+      - name: Check live take.hk backlinks (HTTP 200)
+        run: npm run check-links
+
+      - name: Commit & push only if news snapshot changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No news changes since last snapshot; skipping commit."
+            exit 0
+          fi
+          updated=$(node -e "console.log(JSON.parse(require('fs').readFileSync('data/snapshot-meta.json','utf8')).updated || 'unknown')")
+          sha16=$(node -e "console.log(JSON.parse(require('fs').readFileSync('data/snapshot-meta.json','utf8')).snapshot_sha256_16)")
+          git config user.name "take-hk-bot"
+          git config user.email "bot@take.hk"
+          git add README.md data/
+          git commit -m "data: sync published AI video news (${updated}, ${sha16})"
+          git push

@@ -1,0 +1,31 @@
+{
+  "name": "@take-hk/ai-video-news",
+  "version": "1.0.0",
+  "description": "Daily-synced public headline mirror of published AI video & filmmaking news (headlines, one-sentence summaries, original links, dates — no full text) from TAKE.HK.",
+  "homepage": "https://take.hk/en/news/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/take-hk/ai-video-news.git"
+  },
+  "bugs": {
+    "url": "https://github.com/take-hk/ai-video-news/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "check": "node scripts/sync.mjs --check",
+    "check-links": "node scripts/check_links.mjs",
+    "test": "node --test tests/*.test.js",
+    "verify": "npm test && npm run check"
+  },
+  "keywords": [
+    "ai-video-news",
+    "ai-filmmaking",
+    "generative-video",
+    "news-digest",
+    "take-hk"
+  ]
+}

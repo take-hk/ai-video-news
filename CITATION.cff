@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "TAKE.HK AI Video & Filmmaking News Digest Mirror"
+message: "If you reference this news index, please credit TAKE.HK and link to the original publisher."
+type: dataset
+authors:
+  - name: "TAKE.HK"
+    website: "https://take.hk/en/"
+url: "https://take.hk/en/news/"
+repository-code: "https://github.com/take-hk/ai-video-news"
+license: MIT
+abstract: >
+  Daily-synced public headline index of published AI filmmaking and generative video
+  news from TAKE.HK: headlines, one-sentence summaries, original source links, and
+  publication dates only (no full-text reproduction).
+keywords:
+  - ai-video-news
+  - ai-filmmaking
+  - generative-video
+  - news-index
+  - take-hk
