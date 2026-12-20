@@ -1,10 +1,190 @@
 {
   "schema": "take-ai-video-news/v1",
   "source": "https://take.hk/en/news/",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "count": 120,
   "note": "Published headlines, one-sentence summaries (<=220 chars), original source URLs, and dates only. No full-text articles.",
   "items": [
+    {
+      "id": "1jh3lb4eevob747ib05sde220",
+      "published_date": "2026-12-20",
+      "title": "MiniMax H3 在 ComfyUI 实测：10 秒圣诞问候 1376×768 生成用时 4 分 50 秒",
+      "summary": "作者测试 Smart Bobo 的 MiniMax H3 ComfyUI 工作流，10 秒圣诞问候以 1376×768 分辨率生成，用时 4 分 50 秒、6 步采样，并附完整提示词（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/EndFolding79421/status/2134403927386800638",
+      "take_url": "https://take.hk/items/1jh3lb4eevob747ib05sde220/"
+    },
+    {
+      "id": "1lyukjkucrahuklf11vbhfmg7",
+      "published_date": "2026-12-20",
+      "title": "《HAVE YOU SEEN THE CAT》：战火阴影下两个孩子的无声短片",
+      "summary": "作者发布 AI 短片《HAVE YOU SEEN THE CAT》，讲战争阴影下两个孩子脆弱的羁绊，主张不用台词、靠视觉叙事与氛围传情（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/Rajnerti/status/2134396544711299385",
+      "take_url": "https://take.hk/items/1lyukjkucrahuklf11vbhfmg7/"
+    },
+    {
+      "id": "20br5pyoiql5eadgwv5ej88rl",
+      "published_date": "2026-12-20",
+      "title": "纯文本 Kling 画风实测：2.5D 最干净，部分风格涂抹帧明显",
+      "summary": "作者以纯文本 Kling 测试不同画风的涂抹与翻车情况，称其与 Vidu 类似、部分风格涂抹帧更多，2.5D 风格最干净，并直言幻觉偏多（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/Feeblemindx/status/2134414118593384585",
+      "take_url": "https://take.hk/items/20br5pyoiql5eadgwv5ej88rl/"
+    },
+    {
+      "id": "26urn5ax7sdlejoojcgu0nyqv",
+      "published_date": "2026-12-20",
+      "title": "武侠终场同题对照：HappyWan、Seedance 2.6 与 Muse Video 2 同提示词同参考图",
+      "summary": "作者把此前 Kling 4.5 Preview 武侠系列的终场，用同一提示词、同一张双主角参考图分别以 HappyWan、Seedance 2.6、Muse Video 2 等模型重做对照（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/ChrisGwinnLA/status/2134423616301519010",
+      "take_url": "https://take.hk/items/26urn5ax7sdlejoojcgu0nyqv/"
+    },
+    {
+      "id": "2c5hquqi6a7ti0y69c47js3ky",
+      "published_date": "2026-12-20",
+      "title": "2 分钟动画短片五步法：先写无对白节拍表、从关键帧图生视频",
+      "summary": "作者总结做 2 分钟动画短片的五步：先写无对白节拍表、跳过对白、用 Muse Video 2／Kling 4.0／Seedance 2.5 从关键帧图生视频而非纯文本生成（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/0xGently/status/2134415753973846255",
+      "take_url": "https://take.hk/items/2c5hquqi6a7ti0y69c47js3ky/"
+    },
+    {
+      "id": "2pwuy7x8gvqnnm9rlh6isb8v3",
+      "published_date": "2026-12-20",
+      "title": "30 秒图表短片：未来抵达三次——实验室、晨报与火车",
+      "summary": "作者发布 30 秒短片，以一张图表讲未来抵达三次：先在实验室、再上晨报、最后成为日常火车，灵感来自 eladgil 关于 2027 年 AI 加速的文章（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/felipetchaves/status/2134424691108610402",
+      "take_url": "https://take.hk/items/2pwuy7x8gvqnnm9rlh6isb8v3/"
+    },
+    {
+      "id": "2tenfnxrh1sfmawzvrpseqij7",
+      "published_date": "2026-12-20",
+      "title": "《DANSE MACABRE》：老画家最后一幅自画像，死神在身后举弓",
+      "summary": "作者发布短作《DANSE MACABRE》：老画家举笔作最后一幅自画像、死神在身后举弓，工具链含 GPT Image 2.6、Kling 4.5、Seedance 2.5、ElevenLabs Music v2.5、Mirelo SFX、Topaz Video AI 与 Premiere Pro（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/fscdev0/status/2134417649686004047",
+      "take_url": "https://take.hk/items/2tenfnxrh1sfmawzvrpseqij7/"
+    },
+    {
+      "id": "37govvz7c0tv8nlhfpdkl2unn",
+      "published_date": "2026-12-20",
+      "title": "Kling 4.5 推进微短剧《White Rabbit》：提示遵循与动态摄影机",
+      "summary": "henrydaubrez 分享以 Kling 4.5 制作微短剧《White Rabbit》的进展，称提示遵循与动态摄影机表现使其能推进剧情与微集数（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/henrydaubrez/status/2134326470193639693",
+      "take_url": "https://take.hk/items/37govvz7c0tv8nlhfpdkl2unn/"
+    },
+    {
+      "id": "3ko9i6n025j8d7lic6hnllhlr",
+      "published_date": "2026-12-20",
+      "title": "Seedance 2.6 短作：亡者与亡妻的告别，70 年代英国科幻片质感",
+      "summary": "egeberkina 以 Seedance 2.6 与 Nano Banana 3 在 Dreamina 制作短作，讲述男子死后与 30 年前离世的妻子告别，追求 70 年代英国科幻片的失落胶片感（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/egeberkina/status/2134331784620118175",
+      "take_url": "https://take.hk/items/3ko9i6n025j8d7lic6hnllhlr/"
+    },
+    {
+      "id": "3uw5g3aa3sivde5u2ibu14ysx",
+      "published_date": "2026-12-20",
+      "title": "《Ash on the North York Moors》：GPT Image 2.5 出图、Kling 4.0 Omni 成片",
+      "summary": "作者发布短作《Ash on the North York Moors》，流程为 GPT Image 2.5 生成画面后以 Kling 4.0 Omni 成片（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/HBCoop_/status/2134393854208172385",
+      "take_url": "https://take.hk/items/3uw5g3aa3sivde5u2ibu14ysx/"
+    },
+    {
+      "id": "4037de5zz4jcriwxa7pyotadu",
+      "published_date": "2026-12-20",
+      "title": "《THE NIGHT THE SKY FOLDED》：Kling 4.5 Preview 等五工具动画短作",
+      "summary": "作者发布 AI 动画《THE NIGHT THE SKY FOLDED》，使用 Kling 4.5 Preview、GPT Image 2.6、Seedream 5.5、Inworld TTS 与 ElevenLabs Music 2.5，在 Higgsfield 制作（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/w_hixx/status/2134384448657666295",
+      "take_url": "https://take.hk/items/4037de5zz4jcriwxa7pyotadu/"
+    },
+    {
+      "id": "43n9rf368o9r59tg5hrom38x9",
+      "published_date": "2026-12-20",
+      "title": "《ASH & YELLOW》：Higgsfield RUN:TIME Sakuga 参赛短片",
+      "summary": "作者发布为 Higgsfield RUN:TIME Sakuga 赛事制作的短片《ASH & YELLOW》，模型为 Nano Banana 3.0、Kling 4.5 Preview 与 Suno AI（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/dirtymoty/status/2134407553174167658",
+      "take_url": "https://take.hk/items/43n9rf368o9r59tg5hrom38x9/"
+    },
+    {
+      "id": "4uxv4ykwr3vdrorcumy7kkmp9",
+      "published_date": "2026-12-20",
+      "title": "4K 视频拖入 AI 对话，约 10 分钟得到可编辑特效镜头",
+      "summary": "创作者 bilawalsidhu 分享将 4K 视频拖入 AI 聊天应用，约 10 分钟得到带自定义 C++ 渲染器的可编辑视觉特效镜头（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/bilawalsidhu/status/2134335999698219288",
+      "take_url": "https://take.hk/items/4uxv4ykwr3vdrorcumy7kkmp9/"
+    },
+    {
+      "id": "4yhtyf9lrgrifznue5ll8nqi6",
+      "published_date": "2026-12-20",
+      "title": "《The Yellow Beneath the Wings》：47 秒动画，幼年猛禽藏起翅下黄色",
+      "summary": "作者发布 47 秒动画短片《The Yellow Beneath the Wings》：幼年猛禽藏起翅膀下的黄色，直到姐姐坠落，用 Kling 4.5 Preview 与 Nano Banana Pro 在 Higgsfield 制作，投 RUN:TIME Sakuga（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/toki_mwc/status/2134425600328933745",
+      "take_url": "https://take.hk/items/4yhtyf9lrgrifznue5ll8nqi6/"
+    },
+    {
+      "id": "58svm9x3agmdr9xr9takiek3h",
+      "published_date": "2026-12-20",
+      "title": "首尔屋顶短片：晾衣、流浪猫与冰淇淋，一条提示词成片",
+      "summary": "作者以 ElevenCreative 的 Seedance 2.5 制作短片：首尔屋顶、晾衣、流浪猫与冰淇淋，最后在雨中起舞，称无摄影机无剧组、一条提示词成片（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/nyxowithai/status/2134402175308816839",
+      "take_url": "https://take.hk/items/58svm9x3agmdr9xr9takiek3h/"
+    },
+    {
+      "id": "5stcwjpzgktxrg8wh568l8081",
+      "published_date": "2026-12-20",
+      "title": "《GOBEKLITEPE: THE BURIAL》：Kling 4.5 Preview 等五模型同片",
+      "summary": "作者发布短作《GOBEKLITEPE: THE BURIAL》，使用 Kling 4.5 Preview、Seedance 2.5、Seedream 5.5、Nano Banana 3，在 Higgsfield 制作（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/nft_ilkerY/status/2134404183038345654",
+      "take_url": "https://take.hk/items/5stcwjpzgktxrg8wh568l8081/"
+    },
+    {
+      "id": "5u0ooify13v2uhm52zdyj7dr9",
+      "published_date": "2026-12-20",
+      "title": "6 分钟短片《The AI Awards – The Search for Perfection》投 Chroma Awards 第二季",
+      "summary": "作者发布 6 分钟短片《The AI Awards – The Search for Perfection》：红毯上的 AI 工具都自认懂完美，一个普通人误闯舞台并拒绝被修正，已投 Chroma Awards 第二季，使用 Veo 3.1、ElevenLabs 与 Suno AI（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/luluoksana/status/2134408965706666200",
+      "take_url": "https://take.hk/items/5u0ooify13v2uhm52zdyj7dr9/"
+    },
+    {
+      "id": "61gzt92x2nd7cqaiai2fi9ovu",
+      "published_date": "2026-12-20",
+      "title": "《JUST ONE MORE SECOND》：关于爱、牺牲与时间脆弱的短片",
+      "summary": "CEZAR STUDIO 编导的短片《JUST ONE MORE SECOND》讲他付出一切去够到她、她只想让他留下，模型为 HappyWan 与 Seedream 5.5，投 RUN:TIME Sakuga（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/AdelCezar255/status/2134418886049288328",
+      "take_url": "https://take.hk/items/61gzt92x2nd7cqaiai2fi9ovu/"
+    },
+    {
+      "id": "694flv9qwo1ck2zkkvyj6dqb6",
+      "published_date": "2026-12-20",
+      "title": "Vidu 上线 Kling 4.5、Magi-2 与 PixVerse V7 三个视频模型",
+      "summary": "截至2026年12月19日，Vidu 官方账号宣布 Kling 4.5、Magi-2 与 PixVerse V7 已在 Vidu 上线：Kling 4.5 主打 45 秒长镜头，Magi-2 为 30 秒音画同步，PixVerse V7 最长 60 秒连续音画且支持 0.1 秒级时序控制，用户可在图生视频、参考生视频等模式内切换模型（来源：Vidu 官方 LinkedIn）。",
+      "lang": "zh",
+      "source_url": "https://www.linkedin.com/company/vidu-ai",
+      "take_url": "https://take.hk/items/694flv9qwo1ck2zkkvyj6dqb6/"
+    },
+    {
+      "id": "ga1rj2dgxhwv8tqmdqvso40fm",
+      "published_date": "2026-12-20",
+      "title": "Higgsfield 发布自研图像模型 Soul 2.0：1.5K/2K、30 余种情绪板、Soul ID 角色训练",
+      "summary": "截至2026年12月18日，Higgsfield 经 PR Newswire 发布自研基础图像模型 Soul 2.0：输出 1.5K 或 2K、7 种画幅，内置 30 余种 Curated Moodboards，Soul ID 用至少 20 张多角度照片约 3 分钟训练可复用角色，生成的人物与环境可带入 Cinema Studio 做视频（来源：Higgsfield 官方发布稿）。",
+      "lang": "zh",
+      "source_url": "https://www.prnewswire.com/news-releases/higgsfields-showcases-soul-2-0--its-ai-image-generation-model-for-photorealistic-fashion-aware-visuals-302971473.html",
+      "take_url": "https://take.hk/items/ga1rj2dgxhwv8tqmdqvso40fm/"
+    },
     {
       "id": "11hyff0cg2gxd71bhpfsahm40",
       "published_date": "2026-12-19",
@@ -33,6 +213,15 @@
       "take_url": "https://take.hk/items/13anli1jvvzbkdiqb1cxldwwv/"
     },
     {
+      "id": "14w9dnv4mc00jlzbmbpk16roq",
+      "published_date": "2026-12-19",
+      "title": "Comfy 使用数据：视频模型基准排名与实际采用出现分化",
+      "summary": "HarryDotter007 引述 ComfyDevs 使用数据，指出 AI 视频基准排名与实际采用量之间存在分化，并讨论专业创作者的采用驱动因素（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/HarryDotter007/status/2134302750993478129",
+      "take_url": "https://take.hk/items/14w9dnv4mc00jlzbmbpk16roq/"
+    },
+    {
       "id": "15dcyfgb7ivtyul9ag4pw6gsi",
       "published_date": "2026-12-19",
       "title": "短片讲 Yemi 从受苦到成功：提示词、视频生成与配音工具分工公开",
@@ -51,6 +240,15 @@
       "take_url": "https://take.hk/items/15sbizzxx093r53a47u44u742/"
     },
     {
+      "id": "16scbd2h2h35jafn7s45t7n21",
+      "published_date": "2026-12-19",
+      "title": "《稽古》：九尾狐师匠与兔子弟子的 Kling 4.5 短作",
+      "summary": "KanaWorks_AI 以 Kling 4.5 Preview 在 Higgsfield 制作短作《稽古》，角色为九尾狐师匠 RED 与兔子弟子 KANA（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/KanaWorks_AI/status/2134309913426084283",
+      "take_url": "https://take.hk/items/16scbd2h2h35jafn7s45t7n21/"
+    },
+    {
       "id": "16vdu0y7k9qpdz2u0m585o34a",
       "published_date": "2026-12-19",
       "title": "同一武术场景三模型对照：Seedance 2.6 打踢击水花与缠斗、Kling 4.5 打特写拳、Muse Video 2 打对峙",
@@ -58,6 +256,15 @@
       "lang": "zh",
       "source_url": "https://x.com/socialwithaayan/status/2134168577569853871",
       "take_url": "https://take.hk/items/16vdu0y7k9qpdz2u0m585o34a/"
+    },
+    {
+      "id": "17e2qzlomfazrah9j6akhctlo",
+      "published_date": "2026-12-19",
+      "title": "Seedance 2.6 变形宽银幕质感短作：风暴将至",
+      "summary": "作者发布 Seedance 2.6 短作并称其对变形宽银幕（anamorphic）质感的理解无出其右，画面为风暴将至（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/JSFILMZ0412/status/2134193033520558540",
+      "take_url": "https://take.hk/items/17e2qzlomfazrah9j6akhctlo/"
     },
     {
       "id": "1eml0a747q3e75umck6jwuiks",
@@ -69,6 +276,15 @@
       "take_url": "https://take.hk/items/1eml0a747q3e75umck6jwuiks/"
     },
     {
+      "id": "1gbfsjqoxo40l6khju9etygfl",
+      "published_date": "2026-12-19",
+      "title": "AI 混合长片《Beta Builder》摄影分享：灰盒布光与摄影机运动",
+      "summary": "invideo 官方预告 12 月 23 日分享 AI 混合长片《Beta Builder》的创作与技术决策，制片人与摄影指导将讲解灰盒布光与灰色场景中的摄影机运动（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/invideoOfficial/status/2134295190256939169",
+      "take_url": "https://take.hk/items/1gbfsjqoxo40l6khju9etygfl/"
+    },
+    {
       "id": "1i1l05jzbzkt9g98y89cjpkwh",
       "published_date": "2026-12-19",
       "title": "会说话的 15 秒商品短片实测压到约 10 元台币：只生成 8 秒、后段重播冲完播率",
@@ -76,6 +292,15 @@
       "lang": "zh",
       "source_url": "https://x.com/nedctw_/status/2134166758449930567",
       "take_url": "https://take.hk/items/1i1l05jzbzkt9g98y89cjpkwh/"
+    },
+    {
+      "id": "1km7mg8asozi6s7ojy7zd77z2",
+      "published_date": "2026-12-19",
+      "title": "同一首帧对照 PixVerse V7 与 HappyWan：45 秒动画短片保画风能力比拼",
+      "summary": "PixVerse 创作者号以同一首帧让 PixVerse V7 与 HappyWan 各做 45 秒动画短片，讲散落乐谱让小镇聚到一起，对照两模型保留原始画风的能力（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/PixVerseCreator/status/2134260755419848908",
+      "take_url": "https://take.hk/items/1km7mg8asozi6s7ojy7zd77z2/"
     },
     {
       "id": "1nmu03hgi7g4mzhg6tjfy0lbv",
@@ -96,6 +321,24 @@
       "take_url": "https://take.hk/items/1pzb39psvizimq12zcooy265l/"
     },
     {
+      "id": "1qh4twcld3utqje8ie62awx28",
+      "published_date": "2026-12-19",
+      "title": "《PRECURSER》：作者首部 AI 动画",
+      "summary": "作者发布首部 AI 动画并坦言仍在处理多余肢体等问题、征求反馈，帖内附 YouTube 观看链接。",
+      "lang": "zh",
+      "source_url": "https://www.reddit.com/r/aifilmmaking/comments/1yoaadz/my_first_ai_animation_precurser/",
+      "take_url": "https://take.hk/items/1qh4twcld3utqje8ie62awx28/"
+    },
+    {
+      "id": "1w282ywf3ggu0wthn3tkyig2a",
+      "published_date": "2026-12-19",
+      "title": "Sakuga 动画黑客松参赛作《AKIKO: THE LAST CHALLENGE》",
+      "summary": "作者用 Muse 2、Nano Banana 3 与 Higgsfield Soul 制作参赛动画（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/Datangeld/status/2134272871807537525",
+      "take_url": "https://take.hk/items/1w282ywf3ggu0wthn3tkyig2a/"
+    },
+    {
       "id": "1z7szpz0w57zh34ok4zo52taw",
       "published_date": "2026-12-19",
       "title": "Comfy Router 真实使用份额：Happy Wan 上线 8 天升至 14.8%，Seedance 2.5 仍领先",
@@ -112,6 +355,15 @@
       "lang": "zh",
       "source_url": "https://x.com/Im_SMD1/status/2134243804970446973",
       "take_url": "https://take.hk/items/22dyso75o659ah4huvxr7wd5t/"
+    },
+    {
+      "id": "22uwmew8cjtgw3oysxg877dhd",
+      "published_date": "2026-12-19",
+      "title": "不换标签页做 45 秒短片：Dreamina 内三模型分工完成灯塔守望者",
+      "summary": "作者在同一平台内用不同模型分别做角色设计、关键帧与成片，并公开制作过程（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/liambraus/status/2134251632691167546",
+      "take_url": "https://take.hk/items/22uwmew8cjtgw3oysxg877dhd/"
     },
     {
       "id": "237jkjzpgrqgtesndi44obs6t",
@@ -132,6 +384,15 @@
       "take_url": "https://take.hk/items/24zag1ltwhkjlgukq2ncq4l02/"
     },
     {
+      "id": "26wdzjqol7dwzhniz9ssoaarl",
+      "published_date": "2026-12-19",
+      "title": "50 个程序化电影环境开源发布：着色器实时生成、无导入模型",
+      "summary": "gokayfem 发布 50 个电影感程序化环境，称无导入 3D 模型、无预渲染素材，全部以着色器与 three.js 实时生成并完全开源（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/gokayfem/status/2134031333336703357",
+      "take_url": "https://take.hk/items/26wdzjqol7dwzhniz9ssoaarl/"
+    },
+    {
       "id": "29cqgww5uvf3mk1wn3lswvl1c",
       "published_date": "2026-12-19",
       "title": "《ARENA ZERO 2》六场拆解：锁死机位、保留编舞，提示词与参考图可打开复刻",
@@ -139,6 +400,15 @@
       "lang": "zh",
       "source_url": "https://x.com/higgsfield_ai/status/2134032711946019022",
       "take_url": "https://take.hk/items/29cqgww5uvf3mk1wn3lswvl1c/"
+    },
+    {
+      "id": "29mdjacf6o07rzhe9e266umco",
+      "published_date": "2026-12-19",
+      "title": "Seedance 2.0 与 2.6 同题对照：怪力动作 10 多次生成才挑到可用一条",
+      "summary": "作者称 2.0 画风动作更合手、偏重厚表现，2.6 为最新模型试作，两版成败都公开（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/kuusoujikan/status/2134266278579949937",
+      "take_url": "https://take.hk/items/29mdjacf6o07rzhe9e266umco/"
     },
     {
       "id": "2bhfqm8x1b7ipvuur4i05dntr",
@@ -159,6 +429,15 @@
       "take_url": "https://take.hk/items/2buz160mzpcd8l2qzk71s8zty/"
     },
     {
+      "id": "2ezsvxck3c517q3z6t52xy1g8",
+      "published_date": "2026-12-19",
+      "title": "字节 FORCE 大会讲 Seedance 2.6 用法：按导演意图写动作、机位、光线与排除项",
+      "summary": "作者转述火山引擎 FORCE 大会上字节跳动对 Seedance 2.6 的用法讲解：模型更重导演意图，提示词应写清动作、位置、情绪、机位、光线、声音、连续性与排除项，并区分直切与连续转场（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/MayorKingAI/status/2134210181777211476",
+      "take_url": "https://take.hk/items/2ezsvxck3c517q3z6t52xy1g8/"
+    },
+    {
       "id": "2f1m8go4np0sv5swo7httd87m",
       "published_date": "2026-12-19",
       "title": "纯 Python 跑出 2 分 17 秒 3D 粒子短片：两万多个粒子与配乐全由数学公式逐帧算出",
@@ -166,6 +445,15 @@
       "lang": "zh",
       "source_url": "https://x.com/jiaan252001/status/2134178138527859082",
       "take_url": "https://take.hk/items/2f1m8go4np0sv5swo7httd87m/"
+    },
+    {
+      "id": "2fx7tb49897i2y8e9brq4u6u9",
+      "published_date": "2026-12-19",
+      "title": "Ideogram 4.6 Dev 肤质 LoRA：以 Nano Banana 3 为教师模型蒸馏真实皮肤纹理",
+      "summary": "作者发布 Ideogram 4.6 Dev 肤质 LoRA，称以 Google Nano Banana 3 为教师模型，把真实皮肤纹理、毛孔与自然光照蒸馏进本地 12 步快速生成（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/SD_Tutorial/status/2134202746836570325",
+      "take_url": "https://take.hk/items/2fx7tb49897i2y8e9brq4u6u9/"
     },
     {
       "id": "2gy50fy9ntdfpm8ixx9gsoh94",
@@ -195,6 +483,33 @@
       "take_url": "https://take.hk/items/2kfqnrtjpmo5kmj5jwino7y2l/"
     },
     {
+      "id": "2qjv28195vpfnuzrlva73zst8",
+      "published_date": "2026-12-19",
+      "title": "10 分钟黑暗圣诞喜剧《THE NAUGHTY LIST》：347 年无休的精灵",
+      "summary": "misslaidlaw 制作 10 分钟黑暗圣诞喜剧《THE NAUGHTY LIST》，主角是在圣诞老人玩具工厂工作 347 年从未休假的精灵 Bernard Snowbottom（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/misslaidlaw/status/2134304095624114316",
+      "take_url": "https://take.hk/items/2qjv28195vpfnuzrlva73zst8/"
+    },
+    {
+      "id": "2rap8by6sh369x64y5tqz9jvy",
+      "published_date": "2026-12-19",
+      "title": "Seedance 2.6 一分钟作品《Crash》：全素材生成加剪辑配乐",
+      "summary": "IntLab0000 受 CapCut 委托以 Seedance 2.6 制作约 1 分钟作品《Crash》，全部影像素材由该模型生成并完成配乐与剪辑，附与 2.5 的角度自由度对照观察（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/IntLab0000/status/2134300201221341658",
+      "take_url": "https://take.hk/items/2rap8by6sh369x64y5tqz9jvy/"
+    },
+    {
+      "id": "2tfgyzdc78gz9ilwdghj2lcrp",
+      "published_date": "2026-12-19",
+      "title": "Seedance 2.6 金刚鹦鹉追逐：照片定脸、片段定动作",
+      "summary": "作者给 CapCut 中的 Seedance 2.6 一张照片定人脸、一段片段定动作，追逐全程人物保持一致（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/nrqa__/status/2134273936607293672",
+      "take_url": "https://take.hk/items/2tfgyzdc78gz9ilwdghj2lcrp/"
+    },
+    {
       "id": "2tl58x3jfcge7trfg6hmqdwdw",
       "published_date": "2026-12-19",
       "title": "MiniMax H3 在 ComfyUI 一次替换三人：原视频同为 AI 生成",
@@ -211,6 +526,15 @@
       "lang": "zh",
       "source_url": "https://x.com/layijiexa/status/2134235901610086778",
       "take_url": "https://take.hk/items/2tq3b91dpi3xuowyj3034bmv8/"
+    },
+    {
+      "id": "2u3r04i70dqfcmgz5itt65p1p",
+      "published_date": "2026-12-19",
+      "title": "6 个升级视频生产工作流的开源 GitHub 仓库清单",
+      "summary": "作者整理 6 个可升级视频生产工作流的开源 GitHub 仓库，覆盖动画与 AI 辅助制作，并提到给编程智能体的 99 种电影风格资源（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/AKhomssi/status/2134137396996214877",
+      "take_url": "https://take.hk/items/2u3r04i70dqfcmgz5itt65p1p/"
     },
     {
       "id": "2vt7wo395km2wmv9ad05jguvb",
@@ -247,6 +571,15 @@
       "lang": "zh",
       "source_url": "https://x.com/EpicAIFX/status/2134219030668148840",
       "take_url": "https://take.hk/items/31j0ou01z2njo129cvv79bdfk/"
+    },
+    {
+      "id": "36cuo6olslbz8y3w8jssn7dbm",
+      "published_date": "2026-12-19",
+      "title": "Seedance 2.6 乐器演奏场景：参考图锁定脸、服装与乐器设计",
+      "summary": "aoki_tosh 分享用 Seedance 2.6 制作乐器演奏场景的方法，以参考图在全镜头固定脸、服装与乐器设计，并按小节切点剪辑（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/aoki_tosh/status/2134303312287822286",
+      "take_url": "https://take.hk/items/36cuo6olslbz8y3w8jssn7dbm/"
     },
     {
       "id": "39e4be564y320ekf4m7iw5iwj",
@@ -294,6 +627,15 @@
       "take_url": "https://take.hk/items/3cpl4ivs8tb5tunwoz9gx7em0/"
     },
     {
+      "id": "3crwdubrkhc02qf5dndsmrz60",
+      "published_date": "2026-12-19",
+      "title": "Seedance 2.6 自制动画剧集短片：在 CapCut 完成",
+      "summary": "作者以 Seedance 2.6 在 CapCut 制作动画剧集式短片（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/D_studioproject/status/2134275892952310231",
+      "take_url": "https://take.hk/items/3crwdubrkhc02qf5dndsmrz60/"
+    },
+    {
       "id": "3fch23o8mg220j92y7mzmrctx",
       "published_date": "2026-12-19",
       "title": "时间刺客对空间大师谁胜出：Seedance 2.6 自动补细节、2.5 的过度平滑感消失",
@@ -312,6 +654,15 @@
       "take_url": "https://take.hk/items/3fj8wxklwk07wy3hlxiiwjwme/"
     },
     {
+      "id": "3g4ndrmlnfg80ucv8qjptswqo",
+      "published_date": "2026-12-19",
+      "title": "《Paper Wings》：GPT Image 2.6 与 Seedance 2.5 组合短作",
+      "summary": "elume77 发布短作《Paper Wings》，图像、视频与音乐分别由 GPT Image 2.6、Seedance 2.5 与 ElevenLabs Music v2.5 完成（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/elume77/status/2134302618268893391",
+      "take_url": "https://take.hk/items/3g4ndrmlnfg80ucv8qjptswqo/"
+    },
+    {
       "id": "3j0aqb7cwnpqk7k3kqdcd0hhd",
       "published_date": "2026-12-19",
       "title": "30 秒动画《night shift》：电工、迷路的星与全城停电，提示词附评论",
@@ -321,6 +672,33 @@
       "take_url": "https://take.hk/items/3j0aqb7cwnpqk7k3kqdcd0hhd/"
     },
     {
+      "id": "3l306uo10agglk9qkc6cdusxt",
+      "published_date": "2026-12-19",
+      "title": "一张参考图做浪漫短片：Firefly 里关键帧逐张变带对白片段",
+      "summary": "作者拆解六步流程，从单图与想法出发逐关键帧生成片段再拼接成片（帖内披露合作）（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/carolletta/status/2134247592641048657",
+      "take_url": "https://take.hk/items/3l306uo10agglk9qkc6cdusxt/"
+    },
+    {
+      "id": "3nq7tmcuph9b386h4w8afcvf8",
+      "published_date": "2026-12-19",
+      "title": "Claude 加 Higgsfield MCP 生成的动漫打斗场景",
+      "summary": "axultan 以 Claude 加 Higgsfield MCP 在 Anime Studio 生成动漫打斗场景（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/axultan/status/2134307428825247949",
+      "take_url": "https://take.hk/items/3nq7tmcuph9b386h4w8afcvf8/"
+    },
+    {
+      "id": "3ofaz2mt7zhhvflij3rung292",
+      "published_date": "2026-12-19",
+      "title": "SUNO v6.1 加 Kling 4.5 Preview 音乐短片",
+      "summary": "作者用 SUNO v6.1 配乐、Kling 4.5 Preview 做画面，原帖观看 2,670、点赞 111（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/seiiiiiiiiiiru/status/2134249213466984940",
+      "take_url": "https://take.hk/items/3ofaz2mt7zhhvflij3rung292/"
+    },
+    {
       "id": "3r0abl72ubdo81ywjo9cllv8n",
       "published_date": "2026-12-19",
       "title": "Runway 实时视频面试案例：Datta 称候选人验证时间减少 46%",
@@ -328,6 +706,15 @@
       "lang": "zh",
       "source_url": "https://runwayml.com/news/customers/datta",
       "take_url": "https://take.hk/items/3r0abl72ubdo81ywjo9cllv8n/"
+    },
+    {
+      "id": "3vb2wis9gvbim8y9bfddnzoke",
+      "published_date": "2026-12-19",
+      "title": "《醒春》提示词复刻：AI 逐句复刻后人工校对优化",
+      "summary": "MannaAGI 分享根据原视频让 AI 做 1:1 复刻、再逐句人工校对优化的提示词，供参考学习（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/MannaAGI/status/2134288299707773415",
+      "take_url": "https://take.hk/items/3vb2wis9gvbim8y9bfddnzoke/"
     },
     {
       "id": "3ym756f8tcoeqfmcboesnmwk6",
@@ -366,6 +753,15 @@
       "take_url": "https://take.hk/items/41cul51irx4ioycd9i78afdtp/"
     },
     {
+      "id": "44xzwn5pypakkxgsyek6ksrz9",
+      "published_date": "2026-12-19",
+      "title": "Kling 4.5 Preview 过审方法：结合 Gemini 与作者提供的 Skill",
+      "summary": "作者称结合 Gemini 和其方法与 Skill 可大幅提升 Kling 4.5 Preview 内容过审率，原帖观看 12,364（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/liyue_ai/status/2134214931474231467",
+      "take_url": "https://take.hk/items/44xzwn5pypakkxgsyek6ksrz9/"
+    },
+    {
       "id": "45w08qq6wln8exbjpbrv4nglk",
       "published_date": "2026-12-19",
       "title": "短作《HEARTHSTONE》：人类离开后，小机器人把星球还给世界",
@@ -373,6 +769,24 @@
       "lang": "zh",
       "source_url": "https://x.com/itsArnz/status/2134084746607214973",
       "take_url": "https://take.hk/items/45w08qq6wln8exbjpbrv4nglk/"
+    },
+    {
+      "id": "45whkbrknfq3qm4q6df9g504k",
+      "published_date": "2026-12-19",
+      "title": "Muse Video 2 免费额度实测：新账号 34 次免费生成含 2 次 Muse",
+      "summary": "作者实测免费账号生成 720p、5 秒带声视频约 3 分钟、消费 0 积分，并记录付费显示价与入口限制（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/kanta13jp1/status/2134272746217693297",
+      "take_url": "https://take.hk/items/45whkbrknfq3qm4q6df9g504k/"
+    },
+    {
+      "id": "46mpl81n48xgrss94ddp9x1uw",
+      "published_date": "2026-12-19",
+      "title": "《SUMMER IN JAPAN》：INK 与 GAUTIER Pascal 用 Krea 制作",
+      "summary": "两位作者合作的日本夏日短片，以 Krea 完成并发布（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/0xInk_/status/2134269187438919920",
+      "take_url": "https://take.hk/items/46mpl81n48xgrss94ddp9x1uw/"
     },
     {
       "id": "46wr79z767tu7q8tzy3dchjow",
@@ -438,6 +852,15 @@
       "take_url": "https://take.hk/items/4db6im4jvp496psxdvmh63j0b/"
     },
     {
+      "id": "4f36s7w9zzo737l2xxzrgjiee",
+      "published_date": "2026-12-19",
+      "title": "MIRAGE.md 一份文件装下整套流程：Claude Code 加 Higgsfield CLI 导演模式",
+      "summary": "PJ Ace 分享 Evan 的全流程文件 MIRAGE.md，放入文件夹后在装有 Higgsfield CLI 的 Claude Code 中以导演身份调用（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/PJaccetturo/status/2134308495185121597",
+      "take_url": "https://take.hk/items/4f36s7w9zzo737l2xxzrgjiee/"
+    },
+    {
       "id": "4i3db83oai4zes5moqo9d6z27",
       "published_date": "2026-12-19",
       "title": "AI 短片奖征集：最佳 AI 短片 1000 美元奖金，12 月 21 日截止提交",
@@ -483,6 +906,15 @@
       "take_url": "https://take.hk/items/4rrm4rldegxyk1usvpwdunxza/"
     },
     {
+      "id": "4tfaczxqb3ryjacjpedi49k9e",
+      "published_date": "2026-12-19",
+      "title": "3D 预演居中调度：低成本模型探路、强模型负责渲染表演",
+      "summary": "the15frame 分析将 Kling 4.5 输出转成 3D 预演再喂回 Seedance 2.5 与 2.6 对照的流程，主张先定机位、走位与镜头长度再生成（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/the15frame/status/2134284575564009546",
+      "take_url": "https://take.hk/items/4tfaczxqb3ryjacjpedi49k9e/"
+    },
+    {
       "id": "4to6swf5kal1r6fdskq3c0z3r",
       "published_date": "2026-12-19",
       "title": "同题参考生视频对照：Seedance 2.6 用 3.5 分钟、7.34 美元，Muse Video 2 不到 1 分钟、0.60 美元",
@@ -501,6 +933,15 @@
       "take_url": "https://take.hk/items/4xjrahgeixhq44gfhq6zv8kub/"
     },
     {
+      "id": "4xngks02w8jfctsm9evfhl20j",
+      "published_date": "2026-12-19",
+      "title": "8 分钟 AI 电影：被闪电击中七次的护林员 Roy Sullivan",
+      "summary": "CiprianiRanieri 制作 8 分钟 AI 电影，讲述护林员 Roy Sullivan 一生被闪电击中七次并全部生还的真实故事（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/CiprianiRanieri/status/2134302739207499983",
+      "take_url": "https://take.hk/items/4xngks02w8jfctsm9evfhl20j/"
+    },
+    {
       "id": "4yrsjjlxg6xh26ibm72fdfg37",
       "published_date": "2026-12-19",
       "title": "Seedance 2.6 短作《箱庭の聖書》：末世后兄妹读到人类留下的神之教诲",
@@ -508,6 +949,24 @@
       "lang": "zh",
       "source_url": "https://x.com/yachimat_manga/status/2134068246412222890",
       "take_url": "https://take.hk/items/4yrsjjlxg6xh26ibm72fdfg37/"
+    },
+    {
+      "id": "502r4312vmq9yujh9ml1rtdwa",
+      "published_date": "2026-12-19",
+      "title": "2 张角色参考图一次生成 30 秒动漫打斗：完整提示词公开",
+      "summary": "作者优化近身格斗、攻防转换、打击反馈与运镜节奏，并公开整段 30 秒生成提示词（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/Adam38363368936/status/2134183091338191086",
+      "take_url": "https://take.hk/items/502r4312vmq9yujh9ml1rtdwa/"
+    },
+    {
+      "id": "52jmo40zpej5x9ux57vus6w3v",
+      "published_date": "2026-12-19",
+      "title": "Makooor MCP 上线，可接入 ChatGPT 等平台",
+      "summary": "Makooor 宣布其 MCP 上线，可添加到 ChatGPT 应用及其他平台使用（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/makooor/status/2134297830122827882",
+      "take_url": "https://take.hk/items/52jmo40zpej5x9ux57vus6w3v/"
     },
     {
       "id": "539v39vb2k9rv18wum0somx7p",
@@ -537,6 +996,15 @@
       "take_url": "https://take.hk/items/53ztq9gjxd4jx4zfmivfe57st/"
     },
     {
+      "id": "54hkd90z7a76py3c91nz2u6vn",
+      "published_date": "2026-12-19",
+      "title": "16 件工具拼成一人制片工作室：3D、动效、虚拟人与声音设计",
+      "summary": "TimTsuiAI 公开其以 GPT-6.3 Astra 加 16 件工具组成的个人制作工具链，覆盖 3D、动态图形、AI 虚拟人与声音设计，并附开源项目清单（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/TimTsuiAI/status/2134303607331983850",
+      "take_url": "https://take.hk/items/54hkd90z7a76py3c91nz2u6vn/"
+    },
+    {
       "id": "58n05aykryl8k9p3uabl7u1fn",
       "published_date": "2026-12-19",
       "title": "站着不动也有戏：把动作分给头发衣摆、火焰浓烟与慢推镜头",
@@ -544,6 +1012,15 @@
       "lang": "zh",
       "source_url": "https://x.com/chigua8888ai/status/2134092901928075681",
       "take_url": "https://take.hk/items/58n05aykryl8k9p3uabl7u1fn/"
+    },
+    {
+      "id": "5eap4oqywa771qlj0py3r3eof",
+      "published_date": "2026-12-19",
+      "title": "Kling 4.5 Preview 作品《荒波を乗り越えて》",
+      "summary": "作者以 Kling 4.5 Preview 制作越过荒波的短片并发布成片（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/KanaWorks_AI/status/2134249618729038313",
+      "take_url": "https://take.hk/items/5eap4oqywa771qlj0py3r3eof/"
     },
     {
       "id": "5emjjougk1djpxg0qlpk3s7y6",
@@ -573,6 +1050,24 @@
       "take_url": "https://take.hk/items/5h0ufmevs4kj60abh7r8egjii/"
     },
     {
+      "id": "5j5qr0mzrc5eopdongfwiaz1i",
+      "published_date": "2026-12-19",
+      "title": "45 秒水墨斗诗短片完整提示词公开：8 个无缝分镜一次写清",
+      "summary": "提示词锁定首帧画风与双角色锚点，逐镜写动作与海天翻转的视觉高潮（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/TanLuAI/status/2134280652337856957",
+      "take_url": "https://take.hk/items/5j5qr0mzrc5eopdongfwiaz1i/"
+    },
+    {
+      "id": "5n4jmhb96dvmhx4klnasmhww9",
+      "published_date": "2026-12-19",
+      "title": "Seedance 2.6 做短编动画《鬼になる時間》：3 条 30 秒在同一画布顺次生成",
+      "summary": "作者用 4 张背景与角色设定图作参考，每条写 6 至 7 个镜头，并逐镜写明机位与光源方向（源自 X，未经独立核实，真实性请自行判断）",
+      "lang": "zh",
+      "source_url": "https://x.com/roco_kn_roco/status/2134286668069064873",
+      "take_url": "https://take.hk/items/5n4jmhb96dvmhx4klnasmhww9/"
+    },
+    {
       "id": "5nkkxgdpwwopxvma3vd7l3dle",
       "published_date": "2026-12-19",
       "title": "Higgsfield 成为 ChatGPT for Marketing 首发合作伙伴：在 ChatGPT 内由简报生成图片与视频广告",
@@ -589,501 +1084,6 @@
       "lang": "zh",
       "source_url": "https://x.com/salsensei/status/2134056769492316244",
       "take_url": "https://take.hk/items/5qh843o54nut3o9a4yaxgjsc2/"
-    },
-    {
-      "id": "5r772c1a6tib2exy8qjvu7l4p",
-      "published_date": "2026-12-19",
-      "title": "Kling 4.5 Preview 动作片挑战开启：投稿期至 12 月 28 日",
-      "summary": "Kling 官方宣布以 Kling 4.5 Preview 举办动作片挑战，邀请全球创作者提交动作段落，投稿期为即日起至 12 月 28 日（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/Kling_ai/status/2134119322087825701",
-      "take_url": "https://take.hk/items/5r772c1a6tib2exy8qjvu7l4p/"
-    },
-    {
-      "id": "5st2rbens2cyclut3u1v7smgk",
-      "published_date": "2026-12-19",
-      "title": "短作《帰る場所と、抱えた想い》：归处与怀抱的想念",
-      "summary": "作者发布短作，标题意为归处与怀抱的想念（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/genel_ai/status/2134220617469878490",
-      "take_url": "https://take.hk/items/5st2rbens2cyclut3u1v7smgk/"
-    },
-    {
-      "id": "5vs1mfn21r89cf2pevrpue294",
-      "published_date": "2026-12-19",
-      "title": "人体模型比例失控的教训：把街道换成纯灰后无参照物，模型大得离谱",
-      "summary": "作者称先让 Kling 把街道换成纯灰背景后，因没有判断大小的参照物，人体模型生成得过大；保留街道后尺寸才对上，随后用 Seedance 复制整段动作（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/alessia_orbit/status/2134190217070624987",
-      "take_url": "https://take.hk/items/5vs1mfn21r89cf2pevrpue294/"
-    },
-    {
-      "id": "5x8yu0jl6nx6omiq1av78f3u8",
-      "published_date": "2026-12-19",
-      "title": "短编 AI 电影《世界が終わるまで、あと180秒》：约 4 分钟，附英文字幕",
-      "summary": "作者发布约 4 分钟短编 AI 电影《世界が終わるまで、あと180秒》，讲述世界结束前小鹦鹉为再见一面而奔跑，称用 CapCut 的 Seedance 2.6 以参考图保持人物一致性并完成多轨编辑，附英文字幕（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/nere_inko_life/status/2134050294564815102",
-      "take_url": "https://take.hk/items/5x8yu0jl6nx6omiq1av78f3u8/"
-    },
-    {
-      "id": "612bzoww2tln8pohk2k0zdicn",
-      "published_date": "2026-12-19",
-      "title": "Seedance 2.6 提示词上限约 3800 字：超 4000 字会被静默截断，长场景改用 Extend 分拍",
-      "summary": "作者转述字节 Force 大会关于 Seedance 2.6 的信息，称提示词应控制在约 3800 字以内、超过 4000 字会被静默截断，长场景应使用 Extend 并为每一拍单独给指令，标题文字后期合成，每拍只放一个事件且台词控制在 3–4 秒说 5–10 个词（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/IamEmily2050/status/2134169743355703358",
-      "take_url": "https://take.hk/items/612bzoww2tln8pohk2k0zdicn/"
-    },
-    {
-      "id": "69pr0dk1n3a455tyfxqnd0ll2",
-      "published_date": "2026-12-19",
-      "title": "《Arena Zero 2》：Seedance 2.6 制作的短片，管线逐提示词开源",
-      "summary": "Higgsfield 称《Arena Zero 2》是其用 Seedance 2.6 制作的短片，制作中进行了 39,934 次生成（截至 2026 年 12 月 19 日原帖所述），Claude 经 Higgsfield MCP 拆剧本、核参考并生成镜头，完整管线逐提示词开源（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/higgsfield_ai/status/2134032667264131125",
-      "take_url": "https://take.hk/items/69pr0dk1n3a455tyfxqnd0ll2/"
-    },
-    {
-      "id": "6ar54j93z9odfrdgft9vx74m3",
-      "published_date": "2026-12-19",
-      "title": "Higgsfield 上线 Anime Studio：剧本或漫画拆成最长 45 秒动漫场景",
-      "summary": "截至2026年12月19日，Higgsfield Anime Studio 已上线，可把剧本、漫画或想法拆为分集与场景并生成最长 45 秒、1080p 动漫片段，角色默认造型跨集复用，据 Higgsfield 官方博客。",
-      "lang": "zh",
-      "source_url": "https://higgsfield.ai/blog/meet-higgsfield-anime-studio",
-      "take_url": "https://take.hk/items/6ar54j93z9odfrdgft9vx74m3/"
-    },
-    {
-      "id": "6ccgnkig4g1da7pro82r1irnm",
-      "published_date": "2026-12-19",
-      "title": "Imagine 纪录片团队谈生成工具用法：预演占位、档案修复与真实性边界",
-      "summary": "截至2026年12月19日，Runway 官方客户访谈中，Imagine Documentaries 后期负责人 Jeremy Zerechak 介绍其在开发与前期阶段用生成工具做预演占位、用 Remover 清理档案素材烧录台标，并做分辨率提升、画幅适配与慢动作处理，同时强调真实性为工作中心，据 Runway 官方访谈",
-      "lang": "zh",
-      "source_url": "https://runwayml.com/news/customers/imagine-documentaries",
-      "take_url": "https://take.hk/items/6ccgnkig4g1da7pro82r1irnm/"
-    },
-    {
-      "id": "e9am9eh2sbmo68whmxnq2w75h",
-      "published_date": "2026-12-19",
-      "title": "Seedance 2.6 对 Kling 4.5 打斗对照：附不用 Omni Reference 的角色一致性技巧",
-      "summary": "作者发布两模型打斗对照，并称在评论区分享不用 Omni Reference 维持角色一致性的技巧与完整拆解（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/JSFILMZ0412/status/2134031694151754207",
-      "take_url": "https://take.hk/items/e9am9eh2sbmo68whmxnq2w75h/"
-    },
-    {
-      "id": "hsu9ez9e1rj15fcrwz7f6ygb8",
-      "published_date": "2026-12-19",
-      "title": "一条 ComfyUI 工作流做 3D 资产：Z-Image Turbo 参考图、去背景、Hunyuan3D 2.1 建形、UltraTex 上纹理",
-      "summary": "作者公开其 ComfyUI 流水线：Z-Image Turbo 生成干净参考图，BiRefNet 去背景，Hunyuan3D 2.1 构建 3D 形状，内置网格节点清理，UltraTex 绘制纹理，也可跳过第一步从自有图片开始（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/Yamatoeth/status/2134203761258291534",
-      "take_url": "https://take.hk/items/hsu9ez9e1rj15fcrwz7f6ygb8/"
-    },
-    {
-      "id": "i1eljbikdqcgcdufbogq1022z",
-      "published_date": "2026-12-19",
-      "title": "AI 片不火的三个原因：都见过、3 秒猜到结局、场景像随机片段，附 Nexus 第 10 集制作技能",
-      "summary": "作者称 AI 影片不火通常源于观众都见过、3 秒能猜到结局、场景像随机片段三个原因，并分享其在 Dreamina AI 制作 Nexus 第 10 集时修复这三点的技能（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/PJaccetturo/status/2134183322838577645",
-      "take_url": "https://take.hk/items/i1eljbikdqcgcdufbogq1022z/"
-    },
-    {
-      "id": "j2o2u3dp7q3tzddj8q6lxq2l8",
-      "published_date": "2026-12-19",
-      "title": "Muse Video 2 试镜带提示词公开：30 秒表演从崩溃到爆发",
-      "summary": "创作者公开在 fal 上用 Muse Video 2 生成的 30 秒专业试镜带及其完整提示词，提示词写明 0:18 处角色把剧本页摔向木椅并爆发，截至2026年12月19日观看 773、点赞 10（数字源自 X 原帖数据），据 X @egeberkina（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/egeberkina/status/2133957029324611849",
-      "take_url": "https://take.hk/items/j2o2u3dp7q3tzddj8q6lxq2l8/"
-    },
-    {
-      "id": "m4xmi9mcylq9307gxlwhveynn",
-      "published_date": "2026-12-19",
-      "title": "圣诞恐怖测试《Silent night. Nothing holy.》：Seedance 2.6 在 CapCut 制作",
-      "summary": "作者发布圣诞恐怖测试短片，称用 CapCut 上的 Seedance 2.6 制作（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/ToshiArte/status/2134181942635757972",
-      "take_url": "https://take.hk/items/m4xmi9mcylq9307gxlwhveynn/"
-    },
-    {
-      "id": "na5d4scahj897l2jpj2cb7wgi",
-      "published_date": "2026-12-19",
-      "title": "《Gingerbread Ghouls》第 5 集：AI 恐怖短片系列更新",
-      "summary": "作者发布 AI 恐怖短片系列《Gingerbread Ghouls》第 5 集，姜饼人角色穿过破损校墙（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/imagitalestudio/status/2134037991043817936",
-      "take_url": "https://take.hk/items/na5d4scahj897l2jpj2cb7wgi/"
-    },
-    {
-      "id": "vwx5f3b5oofojwmgju47jl19z",
-      "published_date": "2026-12-19",
-      "title": "AI 图像画风 50 选保存版：提示词末尾加一句某风格即可，附英文风格词对照",
-      "summary": "作者整理 50 种 AI 图像画风并附英文风格词对照，称在提示词末尾加上某风格即可让同一角色变成完全不同的作品，建议用同一角色同一构图并排生成 5 种画风比较后再决定（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/nezukichii/status/2134183198603071893",
-      "take_url": "https://take.hk/items/vwx5f3b5oofojwmgju47jl19z/"
-    },
-    {
-      "id": "wrh0cjy5ki55ygpefb0jaw3v9",
-      "published_date": "2026-12-19",
-      "title": "ComfyUI-PoseDepth 发布：一张照片转可编辑 3D 姿势人偶",
-      "summary": "作者介绍 ComfyUI-PoseDepth，称其交互编辑器可把单张照片转成可摆姿势的 3D 人偶，用 16 个关节手柄调整姿势，并可把骨架图送入工作流或下载为 PNG（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/dextune/status/2134151745668575426",
-      "take_url": "https://take.hk/items/wrh0cjy5ki55ygpefb0jaw3v9/"
-    },
-    {
-      "id": "xk7ubq5xyzcl6r06e3xgm16rb",
-      "published_date": "2026-12-19",
-      "title": "大军围困的战场上骑马一对一：俯瞰规模与马上逼近的速度差",
-      "summary": "作者称该短作用 Seedance 2.6 制作，看点在上空俯瞰大军规模与马上一口气拉近距离的速度感落差（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/TomaAIbijo/status/2134092528937046294",
-      "take_url": "https://take.hk/items/xk7ubq5xyzcl6r06e3xgm16rb/"
-    },
-    {
-      "id": "xyxgrle9wciz0udh78ojeqcqa",
-      "published_date": "2026-12-19",
-      "title": "Claude 技能 rea video 发布：给一条视频拆出逐镜头复刻提示词",
-      "summary": "作者介绍名为 rea video 的 Claude 技能，称给它一条视频即可拆解每个镜头与音效落点，并给出逐镜头复刻所需的完整提示词（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/sgayerseif/status/2134152467491274826",
-      "take_url": "https://take.hk/items/xyxgrle9wciz0udh78ojeqcqa/"
-    },
-    {
-      "id": "10ckh4lhkn7k6p9ta5sloshvd",
-      "published_date": "2026-12-18",
-      "title": "无对白短片 60 秒片段《Would You Touch a Hand That Freezes Everything?》发布",
-      "summary": "截至2026年12月18日，Turbulent-Smoke-696 在 r/aivideo 发布其无对白 AI 短片的 60 秒片段，题为《Would You Touch a Hand That Freezes Everything?》，原帖为作者自发视频帖，据 Reddit r/aivideo（源自 Reddit 社区帖，未经独立核实，真实性请自行判断）。",
-      "lang": "zh",
-      "source_url": "https://www.reddit.com/r/aivideo/comments/1yn7022/would_you_touch_a_hand_that_freezes_everything/",
-      "take_url": "https://take.hk/items/10ckh4lhkn7k6p9ta5sloshvd/"
-    },
-    {
-      "id": "10m1m2awfwm8jk0n3x268yik7",
-      "published_date": "2026-12-18",
-      "title": "《Neighborhood Bad Boys Duo》：Kling 与 apob 制作的双人组短片",
-      "summary": "截至2026年12月18日，Puzzleheaded-Dig9264 在 r/aivideo 发布短片《Neighborhood Bad Boys Duo》，原帖标注由 Kling 与 apob 制作（说法来源：作者 Reddit 原帖）。",
-      "lang": "zh",
-      "source_url": "https://www.reddit.com/r/aivideo/comments/1yn9ajm/neighborhood_bad_boys_duo_by_kling_and_apob/",
-      "take_url": "https://take.hk/items/10m1m2awfwm8jk0n3x268yik7/"
-    },
-    {
-      "id": "12d8eye7qfezht2m4f7yt7nez",
-      "published_date": "2026-12-18",
-      "title": "原创动画《CALLBORN》制作拆解：ChatGPT 与 Higgsfield Kling 4.5 的生产流程",
-      "summary": "作者在 r/generativeAI 发帖拆解原创动画项目《CALLBORN》的制作方法，称用 ChatGPT 与 Higgsfield Kling 4.5 搭建角色、能力体系与叙事关系，而非只生成打斗片段（源自 Reddit 社区帖，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://www.reddit.com/r/generativeAI/comments/1ynbwbn/ai_is_getting_crazy_close_to_real_animation/",
-      "take_url": "https://take.hk/items/12d8eye7qfezht2m4f7yt7nez/"
-    },
-    {
-      "id": "177t5apo42r9sdsl322kpowm5",
-      "published_date": "2026-12-18",
-      "title": "16 秒驾车过崩塌桥梁：Claude Code 做预演、Seedance 2.5 生成、Topaz 放大",
-      "summary": "作者公开 16 秒短作，汽车驶过崩塌桥梁、路面撕成斜坡、车辆翻滚后落地继续行驶，帖内注明流程为 Claude Code 预演、Renoise 上 Seedance 2.5 生成、Topaz Video 放大，截至2026年12月18日观看 10、点赞 0（数字源自 X 原帖数据），据 X @viva_artificial（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/viva_artificial/status/2133910169763631208",
-      "take_url": "https://take.hk/items/177t5apo42r9sdsl322kpowm5/"
-    },
-    {
-      "id": "180juyrkiozgle69o7nn4thnc",
-      "published_date": "2026-12-18",
-      "title": "TapNow Monta 后期教程：先看完整片再对齐环境音与音效",
-      "summary": "创作者分享 TapNow Monta 与 Kling 4.5 的教程摘要，Monta 位于生成之后的后期环节，智能体先观看整部视频再处理环境音衔接、音乐卡点与单项音效，并与做预演的 CineMap 分工；截至2026年12月18日，原帖观看 817、点赞 11，据 X @yachimat_manga（源自 X，未经独立核实，真实性请自行判断）。",
-      "lang": "zh",
-      "source_url": "https://x.com/yachimat_manga/status/2133701718693085634",
-      "take_url": "https://take.hk/items/180juyrkiozgle69o7nn4thnc/"
-    },
-    {
-      "id": "18rgysbxxqtvaiyrbo5uljq16",
-      "published_date": "2026-12-18",
-      "title": "《NUREMBERG 1561》官方预告片发布",
-      "summary": "作者发布《NUREMBERG 1561》官方预告片，截至2026年12月19日观看 226036、点赞 7195（数字源自 X 原帖数据），据 X @tupacabra（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/tupacabra/status/2133940360371966314",
-      "take_url": "https://take.hk/items/18rgysbxxqtvaiyrbo5uljq16/"
-    },
-    {
-      "id": "1dgub5n6a5ux0co3dfauu5jdx",
-      "published_date": "2026-12-18",
-      "title": "LibTV 上线代码成片 Beta：Agent 写代码完成整支影片",
-      "summary": "截至2026年12月19日，LibTV 官方上线代码成片 Beta，首批 Lib Motion Pro 与 HighSpeed 两款模型配低中高三档思考强度，Agent 可联网查资料、写脚本分镜并编写执行代码完成画面与音画同步，还可调用 Blender 建模渲染（源自 LibTV 官方发布）。",
-      "lang": "zh",
-      "source_url": "https://www.libtv.com",
-      "take_url": "https://take.hk/items/1dgub5n6a5ux0co3dfauu5jdx/"
-    },
-    {
-      "id": "1fgjbmzx0ghfwtsa4nk4t5r3s",
-      "published_date": "2026-12-18",
-      "title": "2 分钟新年音乐剧：运气好的红小姐与倒霉的白先生在神保町找同一本书",
-      "summary": "作者以 CapCut 视频工作室完成 2 分钟新年音乐剧，运气好的红小姐与倒霉的白先生在岁末神保町寻找同一本书，帖内同时介绍 CapCut AI 红白合战，称奖金总额 500 万日元、截止 2027 年 1 月 3 日，截至2026年12月18日观看 452、点赞 8（数字源自 X 原帖数据），据 X @KanaWorks_AI（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/KanaWorks_AI/status/2133897254108864755",
-      "take_url": "https://take.hk/items/1fgjbmzx0ghfwtsa4nk4t5r3s/"
-    },
-    {
-      "id": "1glki6p4cy25ihuotlln0cpv6",
-      "published_date": "2026-12-18",
-      "title": "26 秒实验室倒计时短片：720p 每秒 0.04 美元、总成本约 1.07 美元",
-      "summary": "作者发布 26 秒短片并拆解成本为 720p 每秒 0.04 美元、总计约 1.07 美元，称面部、屏幕与倒计时之间的剪切自动加速且自己未做剪辑，作品由 Higgsfield Muse Video 2 制作，截至2026年12月18日观看 601、点赞 7（数字源自 X 原帖数据），据 X @MayorKingAI（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/MayorKingAI/status/2133789390728315339",
-      "take_url": "https://take.hk/items/1glki6p4cy25ihuotlln0cpv6/"
-    },
-    {
-      "id": "1iyzwdz0o2enguusoul496ia5",
-      "published_date": "2026-12-18",
-      "title": "白模预演换风格直出 24 秒一镜到底：角色卡加韩国刑侦案发现场",
-      "summary": "作者以一张角色卡加一段 9 月生成的 Blender 白模预演，借 GPT-6.3 Astra 改写提示词与参考图，用 HappyWan 直出 24 秒一镜到底、几十个人物的韩国刑侦案发现场片段，并说明同一白模换提示词与参考图即可换风格、运镜与人物走位保持可控，截至2026年12月18日观看 393、点赞 5（数字源自 X 原帖数据），据 X @TanLuAI（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/TanLuAI/status/2133864063952355465",
-      "take_url": "https://take.hk/items/1iyzwdz0o2enguusoul496ia5/"
-    },
-    {
-      "id": "1jgln5txappjt499e5ptfmdk3",
-      "published_date": "2026-12-18",
-      "title": "ComfyUI 给 Kling 4.5 Preview 多参考图一致性模板：官方帖附示例工作流",
-      "summary": "ComfyUI 官方帖给出在 Kling 4.5 Preview 中使用多张参考图的小技巧，称可得到更一致的结果，并附模板与示例工作流链接，截至2026年12月19日观看 1981、点赞 22（数字源自 X 原帖数据），据 X @comfyui（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/ComfyUI/status/2133948048053289176",
-      "take_url": "https://take.hk/items/1jgln5txappjt499e5ptfmdk3/"
-    },
-    {
-      "id": "1l8wj3lxfb14esld86w0nizuv",
-      "published_date": "2026-12-18",
-      "title": "要塞崩塌千军压境，骑士的办法是跳上恶魔的背",
-      "summary": "截至2026年12月18日，CharaspowerAI 发布一支短片，讲整个要塞正在崩塌、成千上万敌军压境，骑士却跳上恶魔指挥官的背，城墙在他身后裂开，最后骑士在闪电中立于城垛之上（数字与说法来源：原帖，观看366、点赞3，截至本轮筛查时）。",
-      "lang": "zh",
-      "source_url": "https://x.com/CharaspowerAI/status/2133593184621990395",
-      "take_url": "https://take.hk/items/1l8wj3lxfb14esld86w0nizuv/"
-    },
-    {
-      "id": "1ns1byb6nidawp9u3z8kttrud",
-      "published_date": "2026-12-18",
-      "title": "Kling 动画短片《A cheetah god defends its sanctum》发布",
-      "summary": "截至2026年12月18日，artifex0 发布 Kling 动画短片《A cheetah god defends its sanctum》，原帖 flair 标注 Kling 与动画/3D CGI 类，为作者自发视频帖，源自 Reddit 社区帖，未经独立核实，真实性请自行判断。",
-      "lang": "zh",
-      "source_url": "https://www.reddit.com/r/aivideo/comments/1yn6cls/a_cheetah_god_defends_its_sanctum/",
-      "take_url": "https://take.hk/items/1ns1byb6nidawp9u3z8kttrud/"
-    },
-    {
-      "id": "1oopw1h3vh09pbe6qmqpn1fvw",
-      "published_date": "2026-12-18",
-      "title": "Monid 发布视频生成统一 API：一个接口接多模型，称零加价无订阅",
-      "summary": "Monid 宣布推出视频生成统一 API，称一个接口可调用 Kling 4.0、Seedance 2.5、Wan 3.0 与 MiniMax H3 等模型，零加价、无订阅，可按运行时最便宜或最优路由，并可接入 Grok bot、Claude 与 Codex 等智能体（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/MonidHQ/status/2133645911263723759",
-      "take_url": "https://take.hk/items/1oopw1h3vh09pbe6qmqpn1fvw/"
-    },
-    {
-      "id": "1oy4tsfk25ysgcdubtsrgkzip",
-      "published_date": "2026-12-18",
-      "title": "ComfyUI-RMBG 更新 v3.6.0：BiRefNet V2 一体节点含 4 个变体",
-      "summary": "截至2026年12月18日，Narrow-Particular202 在 r/comfyui 发布 ComfyUI-RMBG v3.6.0，称新增原生 BiRefNet V2 支持并把官方多节点子图收进一体节点，含 4 个变体，另修复 RGBA 图像对比并打磨界面，数字源自作者原帖，据 Reddit r/comfyui（源自 Reddit 社区帖，未经独立核实，真实性请自行判断）。",
-      "lang": "zh",
-      "source_url": "https://www.reddit.com/r/comfyui/comments/1yn8k5g/update_comfyuirmbg_v360_allinone_birefnet_v2_node/",
-      "take_url": "https://take.hk/items/1oy4tsfk25ysgcdubtsrgkzip/"
-    },
-    {
-      "id": "1pfmfsv7l9b278uyeyr8b6krz",
-      "published_date": "2026-12-18",
-      "title": "50 秒短作：第二顶头盔的故事，Muse Video 2 生成内完成剪辑节奏",
-      "summary": "创作者发布 50 秒 Muse Video 2 短作，讲述多年携带第二顶头盔后被归还的故事，自述 720p 总成本 2 美元，且双人面部往返镜头在生成内已剪好并卡上节拍；截至2026年12月18日，原帖观看 578、点赞 11，据 X @MayorKingAI（源自 X，未经独立核实，真实性请自行判断）。",
-      "lang": "zh",
-      "source_url": "https://x.com/MayorKingAI/status/2133664810080616830",
-      "take_url": "https://take.hk/items/1pfmfsv7l9b278uyeyr8b6krz/"
-    },
-    {
-      "id": "1q5d9okeqj9jrsgqonfka8ooa",
-      "published_date": "2026-12-18",
-      "title": "PixVerse V7 两张参考图加详细简报示例：提示词与结果同帖公开",
-      "summary": "PixVerse 给出一个 V7 示例：两张参考图加一份详细简报，提示词与生成结果同帖公开，帖文以此讨论提示词要写多具体，截至2026年12月19日观看 2847、点赞 38（数字源自 X 原帖数据），据 X @pixverse（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/PixVerse/status/2133593369666568195",
-      "take_url": "https://take.hk/items/1q5d9okeqj9jrsgqonfka8ooa/"
-    },
-    {
-      "id": "1qh51dhakcc60qwqtpwv5lvd5",
-      "published_date": "2026-12-18",
-      "title": "ComfyUI LoRA 讲解：Load LoRA 节点、强度与触发词用法",
-      "summary": "作者发布 ComfyUI 节点讲解视频，内容包括 LoRA 文件放置位置、如何确认 LoRA 对应模型、用 Load LoRA 加载、强度参数作用与触发词用法（源自 Reddit 社区帖，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://youtu.be/lTaMPqN30LE",
-      "take_url": "https://take.hk/items/1qh51dhakcc60qwqtpwv5lvd5/"
-    },
-    {
-      "id": "1w0al55o8zaqgtvpelnyyxj07",
-      "published_date": "2026-12-18",
-      "title": "FLUX MCP 接入 FLUX 3.1 Image 与 Video：在 Claude、ChatGPT 里直接生成并回存 Studio 库",
-      "summary": "截至2026年12月18日，Black Forest Labs 官方文档（2026-12-17T19:10Z 更新）显示，FLUX MCP 服务器已把 FLUX Studio 带入 Claude、ChatGPT、Cursor、Codex、Devin 等 MCP 客户端：图像默认用 FLUX 3.1 Image，视频可选 FLUX 3.1 Video，无需写 API 代码或粘贴 API 密钥，首次调用在 flux.bfl.ai 登录并选…",
-      "lang": "zh",
-      "source_url": "https://docs.bfl.ai/api_integration/mcp_integration",
-      "take_url": "https://take.hk/items/1w0al55o8zaqgtvpelnyyxj07/"
-    },
-    {
-      "id": "1w7hkj7xs2q0xlats4arujfkw",
-      "published_date": "2026-12-18",
-      "title": "基于 Antigravity 的 AI 视频剪辑工作流分享，附完整文字教程",
-      "summary": "帖子分享图寻基于 Antigravity 总结的 AI 视频剪辑工作流，涵盖素材库、动效与字幕样式、音频素材与收尾质检，并称完整文字教程在文中，截至2026年12月18日观看 435、点赞 5（数字源自 X 原帖数据），据 X @TanLuAI（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/TanLuAI/status/2133819639885160523",
-      "take_url": "https://take.hk/items/1w7hkj7xs2q0xlats4arujfkw/"
-    },
-    {
-      "id": "1y5h7uz7wb32dprznxxwflmna",
-      "published_date": "2026-12-18",
-      "title": "Kevin Ngo 公开 AI 游戏与视频的步骤和提示词",
-      "summary": "Peter Yang 介绍 Kevin Ngo 的客座文章，称其作品累计观看逾 900 万（截至 2026 年 12 月 19 日帖子所述），文章给出制作 90 秒卡通塔防等作品的确切步骤与提示词（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/petergyang/status/2133596873391002047",
-      "take_url": "https://take.hk/items/1y5h7uz7wb32dprznxxwflmna/"
-    },
-    {
-      "id": "1z2113ltj7uv3h4cx8uyvqjr4",
-      "published_date": "2026-12-18",
-      "title": "《HEAVENBREAKER》：用 Higgsfield Kling 4.5 制作，作者称零成本",
-      "summary": "作者发布作品《HEAVENBREAKER》并注明由 Higgsfield Kling 4.5 制作、成本为零美元，截至2026年12月18日观看 486、点赞 28（数字源自 X 原帖数据），据 X @0xbisc（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/0xbisc/status/2133792285456466247",
-      "take_url": "https://take.hk/items/1z2113ltj7uv3h4cx8uyvqjr4/"
-    },
-    {
-      "id": "21xxai0acvnylo14cy5yrm6mc",
-      "published_date": "2026-12-18",
-      "title": "让 Astra 录屏 30 分钟分析日常工作，再拆解个人工作流与筛选标准",
-      "summary": "作者分享 Astra 建议录制 30 分钟日常工作屏幕后喂给模型分析典型工作方式、逐步拆解工作流并归纳信息筛选标准，截至2026年12月18日观看 31211、点赞 287（数字源自 X 原帖数据），据 X @jukan05（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/jukan05/status/2133807589398045089",
-      "take_url": "https://take.hk/items/21xxai0acvnylo14cy5yrm6mc/"
-    },
-    {
-      "id": "23e8mjz5uio1uqoyfvv6cr0mf",
-      "published_date": "2026-12-18",
-      "title": "OpenAI 发布 GPT-Live-1.2：实时视频与语音同场对话",
-      "summary": "截至2026年12月19日，GPT-Live-1.2 已上线 ChatGPT 与 OpenAI API，可同时处理手机摄像头或共享屏幕的实时视频与语音，并新增 15 种 ChatGPT 语音、累计 41 种，据 OpenAI 官方博客。",
-      "lang": "zh",
-      "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "take_url": "https://take.hk/items/23e8mjz5uio1uqoyfvv6cr0mf/"
-    },
-    {
-      "id": "23mv2mabexzi05st6k5kabkip",
-      "published_date": "2026-12-18",
-      "title": "PixAI 上线 Tsubaki 3.5：2K 分辨率、漫画跨格角色一致与三种模型倾向",
-      "summary": "PixAI 宣布 Tsubaki 3.5 上线，称支持 2K 高分辨率、文字可读性提升、漫画跨格保持角色一致，并提供默认、男性、女性三种模型倾向供按创作意图选择，截至2026年12月18日观看 46961、点赞 486（数字源自 X 原帖数据），据 X @PixAI_Official（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/PixAI_Official/status/2133781807435018519",
-      "take_url": "https://take.hk/items/23mv2mabexzi05st6k5kabkip/"
-    },
-    {
-      "id": "23zmxu373zrlgbsvluvkjffum",
-      "published_date": "2026-12-18",
-      "title": "Seedance 2.5 短作：黑暗唤醒远古邪恶，提示词随帖公开",
-      "summary": "作者以 Seedance 2.5 在 Kinovi 制作短作，讲述黑暗唤醒远古邪恶却低估对手的故事，并随帖公开提示词，截至2026年12月18日观看 94、点赞 6（数字源自 X 原帖数据），据 X @claire44（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/claire44/status/2133879877560373266",
-      "take_url": "https://take.hk/items/23zmxu373zrlgbsvluvkjffum/"
-    },
-    {
-      "id": "24b6j8qzpwwzxw72ktds1oco6",
-      "published_date": "2026-12-18",
-      "title": "ComfyUI-MoBack 开源：本地换背景并做主体重打光",
-      "summary": "创作者介绍开源项目 ComfyUI-MoBack（Apache 2.0），将 MoBack-Turbo 接入 ComfyUI，在本地队列内完成视频换背景与主体重打光，针对头发抠像与前景光线不匹配两个常见问题；截至2026年12月18日，原帖观看 240、点赞 8，据 X @NO8D_2026（源自 X，未经独立核实，真实性请自行判断）。",
-      "lang": "zh",
-      "source_url": "https://x.com/NO8D_2026/status/2133745990062547218",
-      "take_url": "https://take.hk/items/24b6j8qzpwwzxw72ktds1oco6/"
-    },
-    {
-      "id": "28kz53404zq9s84tkn27qu4w8",
-      "published_date": "2026-12-18",
-      "title": "Seedance 2.6 上线 fal API：文生、图生与参考生视频三路同开，最高 4K 带原生音频",
-      "summary": "截至2026年12月18日，fal 官方模型页显示 Dreamina Seedance 2.6 已在其 API 上架：图生视频可把静帧动画化为 4 至 30 秒、带原生音频的片段，分辨率 720p、1080p 或 4K 并支持尾帧控制；参考生视频可从图像、视频与音频参考生成、编辑与延展视频。",
-      "lang": "zh",
-      "source_url": "https://fal.ai/models/bytedance/seedance-2.6/image-to-video/examples",
-      "take_url": "https://take.hk/items/28kz53404zq9s84tkn27qu4w8/"
-    },
-    {
-      "id": "28u2uxxtmhdk0p51jt3gjwc8j",
-      "published_date": "2026-12-18",
-      "title": "45 秒日漫短片一次生成：Higgsfield Kling 4.5 实测",
-      "summary": "创作者用 Higgsfield Kling 4.5 一次生成 45 秒日漫动画短片，并从作画节奏、动态形变与分镜运镜三方面复盘；截至2026年12月18日，原帖观看 510、点赞 6，据 X @saccc_c（源自 X，未经独立核实，真实性请自行判断）。",
-      "lang": "zh",
-      "source_url": "https://x.com/Saccc_c/status/2133782963922047145",
-      "take_url": "https://take.hk/items/28u2uxxtmhdk0p51jt3gjwc8j/"
-    },
-    {
-      "id": "294mm0023hog61lb81iaser4l",
-      "published_date": "2026-12-18",
-      "title": "Kling 4.5 Preview 首帧图直出 50 秒跨次元打斗，附打斗公式与运镜清单",
-      "summary": "作者以 Kling 4.5 Preview 首帧图直出 50 秒打斗视频，红衣女子与短刀黑衣女子从真实世界打入二次元，帖内给出全局设定加人物能力加视觉风格加打斗节奏加专业运镜加时间轴分镜加特效转场加音效设计加负面限制的公式与常用打斗运镜，截至2026年12月18日观看 646、点赞 9（数字源自 X 原帖数据），据 X @TanLuAI（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/TanLuAI/status/2133900867682336886",
-      "take_url": "https://take.hk/items/294mm0023hog61lb81iaser4l/"
-    },
-    {
-      "id": "2atcd5wtfme716v4hevic4dki",
-      "published_date": "2026-12-18",
-      "title": "《Into the World of Dreams》：Kling 4.5 Preview 生成的梦境动画世界",
-      "summary": "Kling 官方发布以 Kling 4.5 Preview 制作的梦境动画，含超现实地景与奇幻场景，截至2026年12月19日观看 183317、点赞 1333（数字源自 X 原帖数据），据 X @kling_ai（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/Kling_ai/status/2133890621157068831",
-      "take_url": "https://take.hk/items/2atcd5wtfme716v4hevic4dki/"
-    },
-    {
-      "id": "2axo9syzsr0f7odn3oqj8zqju",
-      "published_date": "2026-12-18",
-      "title": "《Good Boy》7 分钟犯罪短剧：4 天 800 多次生成，Claude 经 Higgsfield MCP 跑制作",
-      "summary": "作者称传统电影人用 Muse Video 2 完成 7 分钟犯罪短剧《Good Boy》，历时 4 天、800 多次生成，Claude 经 Higgsfield MCP 承担制作流程、一人负责导演，帖内附其 Rulebook Directing 工作流中实际生效的提示词句，截至2026年12月18日观看 726、点赞 62（数字源自 X 原帖数据），据 X @adilinthewild（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/adilinthewild/status/2133916675909054740",
-      "take_url": "https://take.hk/items/2axo9syzsr0f7odn3oqj8zqju/"
-    },
-    {
-      "id": "2bqf4s966dkt1oewaxokgbbhp",
-      "published_date": "2026-12-18",
-      "title": "45 秒泰式反转广告新作：大风吹断整条街，最后 5 秒揭晓卖点",
-      "summary": "作者发布 45 秒 AI 反转广告新作，一场大风把整条街吹断、画风逐渐失常，最后 5 秒揭晓所售产品，并称其泰式反转广告系列累计浏览 25 万以上、帖下附 9 条实测作品与完整拆解合集，截至2026年12月18日观看 441、点赞 6（数字源自 X 原帖数据），据 X @Adam38363368936（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/Adam38363368936/status/2133906614717657159",
-      "take_url": "https://take.hk/items/2bqf4s966dkt1oewaxokgbbhp/"
-    },
-    {
-      "id": "2c1ncojbf15pq2nq9t1ln0amd",
-      "published_date": "2026-12-18",
-      "title": "6 个开源 Skill 补 Muse 视频短板：人物一致、镜头衔接与分工班底",
-      "summary": "作者整理 6 个开源 Skill 处理 Muse 生成片段时长短、人物换脸与镜头接不上的问题，覆盖电影短片、动画、商业广告与手绘科普，其中包括人物与运镜控制、多段拼接和火柴人短剧的剧情配音剪辑，并提醒部分技能需本地环境或另配生成工具，截至2026年12月18日观看 146、点赞 2（数字源自 X 原帖数据），据 X @yuyuchen22（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/yuyuchen22/status/2133871142125330679",
-      "take_url": "https://take.hk/items/2c1ncojbf15pq2nq9t1ln0amd/"
-    },
-    {
-      "id": "2dwhtxlbvrr6clp5a3k132eys",
-      "published_date": "2026-12-18",
-      "title": "OMNI TOKYO 2027 特别放映金子修介生成 AI 新作《リキッドマン》第一话",
-      "summary": "OMNI TOKYO 2027 公布特别节目：金子修介导演以生成 AI 制作中的新作系列《リキッドマン＝液体人間》共 6 话，第一话将在 1 月 16 日的 AI 电影祭先行上映，剧情简介已在官方站公开，参加申请即将开放，截至2026年12月18日观看 12、点赞 1（数字源自 X 原帖数据），据 X @OMNI_TOKYO（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/OMNI_TOKYO/status/2133879963480703039",
-      "take_url": "https://take.hk/items/2dwhtxlbvrr6clp5a3k132eys/"
-    },
-    {
-      "id": "2eihpyyquw7g3fl1m4qrhcnb7",
-      "published_date": "2026-12-18",
-      "title": "FIRSTSHOT 首批两部 AI 动画在 YouTube 公开：《DOPA!》与《死神のピクニック》",
-      "summary": "FIRSTSHOT 宣布其首批两部作品已在 YouTube 公开，分别为 ICO 导演的《DOPA!》与 NOBU 导演的《死神のピクニック》，帖内附两部作品链接，意在让更多人看到 AI 动画作者的作品，截至2026年12月18日观看 26055、点赞 44（数字源自 X 原帖数据），据 X @firstshot_kaka（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/firstshot_kaka/status/2133744064574922848",
-      "take_url": "https://take.hk/items/2eihpyyquw7g3fl1m4qrhcnb7/"
-    },
-    {
-      "id": "2ej1oa5q8k7mc93nyyetorca6",
-      "published_date": "2026-12-18",
-      "title": "Blender 灰盒预演追车戏：机位与碰撞在 3D 里导演，Seedance 负责实拍化，附完整提示词",
-      "summary": "作者称追车戏先在 Blender 里以灰盒搭建，每次运镜、抖动与碰撞都在 3D 中导演，再由 Magnific 上的 Seedance 生成实拍感画面，引擎声用真实 Testarossa 与 Countach 录音，帖内附工作流与完整提示词，截至2026年12月18日观看 22、点赞 0（数字源自 X 原帖数据），据 X @fabien_barrau（源自 X，未经独立核实，真实性请自行判断）",
-      "lang": "zh",
-      "source_url": "https://x.com/fabien_barrau/status/2133879492523270166",
-      "take_url": "https://take.hk/items/2ej1oa5q8k7mc93nyyetorca6/"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "schema": "take-ai-video-news-meta/v1",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "source_mode": "public-shards",
-  "snapshot_sha256_16": "934dd5084400e58b",
+  "snapshot_sha256_16": "3fef5e7b57189303",
   "items_count": 120,
   "items_en": 0,
   "items_zh": 120
