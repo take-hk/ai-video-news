@@ -1,1089 +1,1089 @@
 {
   "schema": "take-ai-video-news/v1",
   "source": "https://take.hk/en/news/",
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "count": 120,
   "note": "Published headlines, one-sentence summaries (<=220 chars), original source URLs, and dates only. No full-text articles.",
   "items": [
     {
-      "id": "1i65i0qelyob32tz33yjg6xaq",
-      "published_date": "2026-12-24",
-      "title": "《THE VOICE OF A DEAD JUDGE》：ElevenCreative原创短片",
-      "summary": "创作者DrStrange_31发布原创AI短片，讲述亡者声音揭开埋藏22年真相，称以ElevenCreative制作。",
+      "id": "1jcz8ivryi9yr9bthutavwaze",
+      "published_date": "2026-12-26",
+      "title": "The 6th AI Artist Festival Opens Today in Beijing UCCA for a Two-Day Run",
+      "summary": "The 6th AI Artist Festival is held from December 26 to 27, 2026, at UCCA 798 in Beijing, featuring a Best Film Award and support from partners such as PixVerse (Source: Festhome festival page, as of December 26, 2026).",
+      "lang": "en",
+      "source_url": "https://filmmakers.festhome.com/f/8994",
+      "take_url": "https://take.hk/items/1jcz8ivryi9yr9bthutavwaze/"
+    },
+    {
+      "id": "22e2dn2fcotv1t37s6eoodoj7",
+      "published_date": "2026-12-26",
+      "title": "《The Little Extra》：Maya 自编自导的第二部 AI 短片，讲不求回报的善意",
+      "summary": "创作者 cinemabymaya 发布自编自导的第二部短片《The Little Extra》，主题为善意与不求回报的给予，片长约 30 秒。",
       "lang": "zh",
-      "source_url": "https://x.com/DrStrange_31/status/2135860079278620721",
-      "take_url": "https://take.hk/items/1i65i0qelyob32tz33yjg6xaq/"
+      "source_url": "https://www.tiktok.com/@cinemabymaya/video/7723344759858679047",
+      "take_url": "https://take.hk/items/22e2dn2fcotv1t37s6eoodoj7/"
     },
     {
-      "id": "1ixgd1j8ymxzgk7fhqsjovwyu",
-      "published_date": "2026-12-24",
-      "title": "一人笔记本完成节日短片场景，作者公开全流程",
-      "summary": "创作者kitsune_xbt称一人用笔记本完成整场节日短片场景，并写下从工具到变现的完整工作流文章。",
+      "id": "2ppomhfht1nco4vuhjcgejeuj",
+      "published_date": "2026-12-26",
+      "title": "BAD AXE Episode 1: Nobody remembers when the tree appeared. Now nobody can forget a thing.",
+      "summary": "Rubbrband releases Episode 1 of the sci-fi series BAD AXE, a 65-second film.",
+      "lang": "en",
+      "source_url": "https://x.com/rubbrbandHQ/status/2136507271920148558",
+      "take_url": "https://take.hk/items/2ppomhfht1nco4vuhjcgejeuj/"
+    },
+    {
+      "id": "3jeinuhxes5y1jmdi7m3tztla",
+      "published_date": "2026-12-26",
+      "title": "What Does a Sound That Shatters a City Look Like: Dreamina Short Film with Prompt in First Comment",
+      "summary": "Creator LudovicCreator released a short film posing the question of what a sound capable of shattering a city would look like, starting with trembling windows followed by an explosion.",
+      "lang": "en",
+      "source_url": "https://x.com/LudovicCreator/status/2136537610696683951",
+      "take_url": "https://take.hk/items/3jeinuhxes5y1jmdi7m3tztla/"
+    },
+    {
+      "id": "106eomw941afkgvs6oet7b6ur",
+      "published_date": "2026-12-25",
+      "title": "First Edition of New Testament English-Chinese AI Film Bible Released on December 25, Covering 27 Books and 260 Chapters",
+      "summary": "According to MK News on December 25, 2026, Taiwanese producer Jiang Bingcheng and the Global Chinese Kingdom Network (GCKN) released the first edition of the New Testament English-Chinese AI Film Bible on December 25, c…",
+      "lang": "en",
+      "source_url": "https://MKnews.com.tw/2026/12/1064965/",
+      "take_url": "https://take.hk/items/106eomw941afkgvs6oet7b6ur/"
+    },
+    {
+      "id": "110kczvd4a7lp3lk02igkmq9q",
+      "published_date": "2026-12-25",
+      "title": "Seedance 2.6 Single Prompt Transitions Across Realistic, Ink Wash, and Color Anime Styles",
+      "summary": "The creator published a short video demonstrating Seedance 2.6 transitioning between realistic, ink wash illustration, and color anime styles using a single prompt while maintaining character recognizability (Source: X;…",
+      "lang": "en",
+      "source_url": "https://x.com/alexaiworks/status/2136232137925787713",
+      "take_url": "https://take.hk/items/110kczvd4a7lp3lk02igkmq9q/"
+    },
+    {
+      "id": "11e10052hr1gnjnoqn0mhrrvr",
+      "published_date": "2026-12-25",
+      "title": "Pursuit Bench: Simulating Hollywood Chase Vehicles and Real Robotic Arm Control Using Opus 5.6, fal, and UE 5.9",
+      "summary": "Creator mattworkman released Pursuit Bench, built using Opus 5.6, fal, and UE 5.9, designed to simulate Hollywood chase vehicle dynamics and real robotic arm control.",
+      "lang": "en",
+      "source_url": "https://x.com/mattworkman/status/2136271178016649662",
+      "take_url": "https://take.hk/items/11e10052hr1gnjnoqn0mhrrvr/"
+    },
+    {
+      "id": "13m3u0xit1vi3rw5v9ugc323p",
+      "published_date": "2026-12-25",
+      "title": "Colab GPU Rendering Achieves ~17x Speedup: Author Tests Show Frame Time Drops from 15.68s to 0.92s at Same Quality",
+      "summary": "The author reported rewriting rendering for GPU backward execution on Google Colab CLI, achieving about a 17x speedup.",
+      "lang": "en",
+      "source_url": "https://x.com/nanashiii_AI/status/2136267869545750758",
+      "take_url": "https://take.hk/items/13m3u0xit1vi3rw5v9ugc323p/"
+    },
+    {
+      "id": "13t07t36pmldtbpm50vzj8k1f",
+      "published_date": "2026-12-25",
+      "title": "Krea Releases Playable Video: Generated in a Single Pass Using Opus 5.6 and Krea MCP",
+      "summary": "The original post states that Krea's release video is now directly playable, claiming it was generated in a single pass using Opus 5.6 combined with Krea MCP.",
+      "lang": "en",
+      "source_url": "https://x.com/krea_ai/status/2136162453172208119",
+      "take_url": "https://take.hk/items/13t07t36pmldtbpm50vzj8k1f/"
+    },
+    {
+      "id": "1851ottz8yy7q8jz7mme28jyx",
+      "published_date": "2026-12-25",
+      "title": "Higgsfield Integrates Claude Opus 5.6: MCP Workflow for CGI and VFX",
+      "summary": "Higgsfield announced that Claude Opus 5.6 can be used via its MCP for CGI and VFX, enabling 3D asset generation, camera and lighting setup, destruction and pyro simulation, and facial rigging.",
+      "lang": "en",
+      "source_url": "https://x.com/higgsfield/status/2136139859010154809",
+      "take_url": "https://take.hk/items/1851ottz8yy7q8jz7mme28jyx/"
+    },
+    {
+      "id": "18hr4lvz1vvt8qi2mb61f0nsz",
+      "published_date": "2026-12-25",
+      "title": "2-Minute F1 Racing Created with Code: Built via Opus 5.6 and Higgsfield MCP",
+      "summary": "The author released a 2-minute F1 racing video, stating that the entire piece was generated using code on Opus 5.6 and Higgsfield MCP.",
+      "lang": "en",
+      "source_url": "https://x.com/adilinthewild/status/2136154253068558740",
+      "take_url": "https://take.hk/items/18hr4lvz1vvt8qi2mb61f0nsz/"
+    },
+    {
+      "id": "1c8ix5g9iis56v1a2ukufcpb9",
+      "published_date": "2026-12-25",
+      "title": "Claude Code Explainer Video Skill: 132 Templates and Local 1080p Rendering",
+      "summary": "A post stated that a new Claude Code skill enables pure-code rendering of science and product explainer videos.",
+      "lang": "en",
+      "source_url": "https://x.com/zhiyan_ai/status/2136317056228188571",
+      "take_url": "https://take.hk/items/1c8ix5g9iis56v1a2ukufcpb9/"
+    },
+    {
+      "id": "1d7ms0j913g9j7hi9mw9322zs",
+      "published_date": "2026-12-25",
+      "title": "MiniMax H3 Stitching Audio Drift Fix: Passing Latent Space of Prior 22 Frames and 1-Second Audio",
+      "summary": "The author reported using ComfyUI's Banzhang-All to pass the latent space of the previous segment's 22 frames and 1 second of audio to the next segment.",
+      "lang": "en",
+      "source_url": "https://x.com/AIiswonder/status/2136227671906693511",
+      "take_url": "https://take.hk/items/1d7ms0j913g9j7hi9mw9322zs/"
+    },
+    {
+      "id": "1dptmxm3akxedaundstpc23zz",
+      "published_date": "2026-12-25",
+      "title": "Muse Cartoon Christmas Short: Author Tests Translating Photorealism to Animation",
+      "summary": "The original post shares that the author tested Muse AI for cartoon video production, transferring its photorealistic capabilities into a cartoon style to create a Christmas short.",
+      "lang": "en",
+      "source_url": "https://x.com/qing_toph/status/2136324884640715179",
+      "take_url": "https://take.hk/items/1dptmxm3akxedaundstpc23zz/"
+    },
+    {
+      "id": "1dy6x86qv3pp6dclds1enc2ol",
+      "published_date": "2026-12-25",
+      "title": "Statue of Liberty Wears Santa Hat: Holiday Imagery of New York Harbor Made with PixVerse V7",
+      "summary": "The original post states that PixVerse V7 was used to add a Santa hat to the Statue of Liberty in New York Harbor, presenting holiday imagery.",
+      "lang": "en",
+      "source_url": "https://x.com/PixVerseCreator/status/2136280813029511545",
+      "take_url": "https://take.hk/items/1dy6x86qv3pp6dclds1enc2ol/"
+    },
+    {
+      "id": "1e3hfchlqzggttbstj7kw9wf4",
+      "published_date": "2026-12-25",
+      "title": "San Francisco Cycling POV: 772-Frame Realistic 3D Animation Rendered on Higgsfield GPU",
+      "summary": "The original post states that this San Francisco cycling POV was created using Claude Opus 5.6 and Higgsfield MCP, with 772 frames of realistic 3D animation rendered on Higgsfield GPU.",
+      "lang": "en",
+      "source_url": "https://x.com/higgsfield_ai/status/2136187046423155008",
+      "take_url": "https://take.hk/items/1e3hfchlqzggttbstj7kw9wf4/"
+    },
+    {
+      "id": "1icjo599cvibgptxa6a0cmg3e",
+      "published_date": "2026-12-25",
+      "title": "Three Christmas Short Films Stream Free on Roku: Produced via CapCut Video Studio",
+      "summary": "The original post states that three Christmas-themed short films are now streaming for free on Roku, created by creators using CapCut Video Studio.",
+      "lang": "en",
+      "source_url": "https://x.com/capcutapp/status/2136267379978170413",
+      "take_url": "https://take.hk/items/1icjo599cvibgptxa6a0cmg3e/"
+    },
+    {
+      "id": "1j3rhtxhiscechjspuld3f8yp",
+      "published_date": "2026-12-25",
+      "title": "Tripothon S1.5 Development Update Call: Offering $10 per Qualified Update with a $200 Cap Per Team",
+      "summary": "The original post states that Tripothon S1.5 is calling for development update snippets, offering $10 per qualified update with a cap of $200 per team, requiring X posts to reach 100 reposts and include designated hasht…",
+      "lang": "en",
+      "source_url": "https://x.com/tripoai/status/2136144946076029067",
+      "take_url": "https://take.hk/items/1j3rhtxhiscechjspuld3f8yp/"
+    },
+    {
+      "id": "1lr7odzoqcrjv6m3d76qj6553",
+      "published_date": "2026-12-25",
+      "title": "30-Second Christmas Romance Short: Claimed to be Made with PixVerse V7",
+      "summary": "The original post states that a 30-second Christmas film was created using PixVerse V7, telling a story about a female protagonist whose romantic wish comes true.",
+      "lang": "en",
+      "source_url": "https://x.com/PixVerse/status/2136175171853861321",
+      "take_url": "https://take.hk/items/1lr7odzoqcrjv6m3d76qj6553/"
+    },
+    {
+      "id": "1nvkxwjk4j9v5jdjeokmynqhg",
+      "published_date": "2026-12-25",
+      "title": "xQc's AI Group Chat Rant Animated: Completed with Zero Code on TapNow",
+      "summary": "The original post states that xQc's AI group chat rant clip was animated in TapNow with zero coding required throughout the process.",
+      "lang": "en",
+      "source_url": "https://x.com/TapNow_AI/status/2136171046239670480",
+      "take_url": "https://take.hk/items/1nvkxwjk4j9v5jdjeokmynqhg/"
+    },
+    {
+      "id": "1ohl5jyjbu5odc3o2ubq9rapy",
+      "published_date": "2026-12-25",
+      "title": "\"SIGIL\": Generated with MAGI-2, Edited in DaVinci Resolve",
+      "summary": "The original post states that this is the creator's first AI short film \"SIGIL\", depicting a city kneeling to a sigil on a tower, with a woman arriving on horseback to end it.",
+      "lang": "en",
+      "source_url": "https://x.com/kino_heretic/status/2136290528585199818",
+      "take_url": "https://take.hk/items/1ohl5jyjbu5odc3o2ubq9rapy/"
+    },
+    {
+      "id": "1okin7lfzx8t0n2g3g1w2fb7y",
+      "published_date": "2026-12-25",
+      "title": "Subway Platform Dance Single Shot: Christmas Eve Short Made with PixVerse V7",
+      "summary": "The original post features a Christmas Eve short made with PixVerse V7: she just wants to go home, while he turns the subway into a dance floor.",
+      "lang": "en",
+      "source_url": "https://x.com/PixVerseCreator/status/2136220671453889023",
+      "take_url": "https://take.hk/items/1okin7lfzx8t0n2g3g1w2fb7y/"
+    },
+    {
+      "id": "20wkb44q3niog2zj6spukfis6",
+      "published_date": "2026-12-25",
+      "title": "称NVIDIA复刻赛车视频用515个智能体会话、模型费4518.6美元",
+      "summary": "原帖称NVIDIA为复刻OpenAI的赛车视频动用了515个智能体会话，消耗62.81亿Token、累计分配731个GPU小时，模型调用费称达4518.6美元、平均每秒113美元，未含显卡成本。",
       "lang": "zh",
-      "source_url": "https://x.com/kitsune_xbt/status/2135857411034366254",
-      "take_url": "https://take.hk/items/1ixgd1j8ymxzgk7fhqsjovwyu/"
+      "source_url": "https://x.com/bei351009016/status/2136327493254860916",
+      "take_url": "https://take.hk/items/20wkb44q3niog2zj6spukfis6/"
     },
     {
-      "id": "1qkk9n292bjo14atlumkr11p3",
-      "published_date": "2026-12-24",
-      "title": "Luma在Build测试版上线Blockout Buddy，可对话搭建3D场景再渲染",
-      "summary": "据Luma官方账号2026年12月23日发布，Luma Build测试版新增Blockout Buddy智能体3D工作区，创作者可用对话规划与搭建3D场景、调整建模与摄影机序列，再用Seedance或H3渲染成镜头；Luma Build同期还包含Timeline Editor等画布应用。",
+      "id": "23ei69soi31ynu7a1mkmhhuzh",
+      "published_date": "2026-12-25",
+      "title": "45-Second Japanese Anime Fight: Opus 5.6 and HappyWan with Full Soundtrack",
+      "summary": "Muhammad Ayan released a 45-second Japanese anime fight short film created with Claude Opus 5.6 and HappyWan, featuring cinematic camera movement, physics performance, and a full soundtrack.",
+      "lang": "en",
+      "source_url": "https://x.com/socialwithaayan/status/2136138252017148182",
+      "take_url": "https://take.hk/items/23ei69soi31ynu7a1mkmhhuzh/"
+    },
+    {
+      "id": "23lv7ix9knbtupdb4us2kenks",
+      "published_date": "2026-12-25",
+      "title": "45-Second Short Film: Daughter Needs Medicine While Yard Machine Asks One Question Every Morning",
+      "summary": "The author released a 45-second short film about a daughter needing medicine and a yard machine that asks every morning if there is anything to report; the film contains only 3 lines of dialogue, produced using HappyWan…",
+      "lang": "en",
+      "source_url": "https://x.com/LudovicCreator/status/2136175137443520650",
+      "take_url": "https://take.hk/items/23lv7ix9knbtupdb4us2kenks/"
+    },
+    {
+      "id": "29hcrb4fzmuvz8mp1m9qsgw0n",
+      "published_date": "2026-12-25",
+      "title": "\"THE AFFAIRE\" Part 1: A 59-Second AI Mini-Movie Created with Higgsfield",
+      "summary": "The original post states that \"THE AFFAIRE\" Part 1 was created using Higgsfield as a 59-second AI mini-movie, reaching 64,049 views and 3,154 likes according to original post data.",
+      "lang": "en",
+      "source_url": "https://www.tiktok.com/@daily.dreammovies/video/7723175272303922471",
+      "take_url": "https://take.hk/items/29hcrb4fzmuvz8mp1m9qsgw0n/"
+    },
+    {
+      "id": "2cqgkgu75ktcggt682g6eigy9",
+      "published_date": "2026-12-25",
+      "title": "OpenArt and Kling Launch Global Original Animation Challenge: USD 28,000 Prize Pool, Deadline January 14",
+      "summary": "The original post announced the launch of the OpenArt and Kling Global Original Animation Challenge with a USD 28,000 prize pool across 16 awards.",
+      "lang": "en",
+      "source_url": "https://x.com/openart_ai/status/2136197314620592361",
+      "take_url": "https://take.hk/items/2cqgkgu75ktcggt682g6eigy9/"
+    },
+    {
+      "id": "2ebrqaghnjb0cdhbeiz8lpaju",
+      "published_date": "2026-12-25",
+      "title": "Notre-Dame 3D Scene: Spanning 861 Years of Architectural Evolution",
+      "summary": "The original post states that Claude Opus 5.6 used Higgsfield MCP to rebuild Notre-Dame from scratch, featuring a single 3D scene spanning 861 years of architectural evolution, damage, and restoration, utilizing Opus 5.…",
+      "lang": "en",
+      "source_url": "https://x.com/higgsfield_ai/status/2136191098460528717",
+      "take_url": "https://take.hk/items/2ebrqaghnjb0cdhbeiz8lpaju/"
+    },
+    {
+      "id": "2foyeypzfamvjczb8fz16pyik",
+      "published_date": "2026-12-25",
+      "title": "Side-by-Side Prompt Comparison: Opus 4.8 vs. Opus 5.6 with MCP",
+      "summary": "The original post presents a top-and-bottom comparison of generation results between Opus 4.8 and Opus 5.6 with Higgsfield MCP under the same prompt.",
+      "lang": "en",
+      "source_url": "https://x.com/higgsfield_ai/status/2136154830510903765",
+      "take_url": "https://take.hk/items/2foyeypzfamvjczb8fz16pyik/"
+    },
+    {
+      "id": "2fxp57rn2nj2dzb05mybwjl2g",
+      "published_date": "2026-12-25",
+      "title": "Opus 5.6 Code Short Film: Hearing Words Left Unsaid",
+      "summary": "The original post states that the creator had Opus 5.6 make a short film about AI, where everything except the audio was generated through code, including paper and piano, resulting in an effect that lets viewers hear w…",
+      "lang": "en",
+      "source_url": "https://x.com/vibeeval/status/2136273477669671254",
+      "take_url": "https://take.hk/items/2fxp57rn2nj2dzb05mybwjl2g/"
+    },
+    {
+      "id": "2h2n9q19p4l3ercpuekcoyz4i",
+      "published_date": "2026-12-25",
+      "title": "MiniMax H3 Short TEACH Completed in Under 2 Hours with Workflow Shared",
+      "summary": "The author published the MiniMax H3 short TEACH, claiming it was completed in under two hours using existing images and rapid story generation via ChatGPT.",
+      "lang": "en",
+      "source_url": "https://x.com/EndFolding79421/status/2136199793386938686",
+      "take_url": "https://take.hk/items/2h2n9q19p4l3ercpuekcoyz4i/"
+    },
+    {
+      "id": "2kyn24ketawb1a9473bnr1ofn",
+      "published_date": "2026-12-25",
+      "title": "Children's Doodle Transforms into Monster Battle: Hero Short Made with Vidu Q3",
+      "summary": "The original post reviews generating a monster battle scene from a children's-style doodle using Vidu Q3, noting that Japanese dialogue and J-drama-style acting are achievable.",
+      "lang": "en",
+      "source_url": "https://x.com/Limewritelight/status/2136303566272819392",
+      "take_url": "https://take.hk/items/2kyn24ketawb1a9473bnr1ofn/"
+    },
+    {
+      "id": "2o367frvugk9u5yo9tbypf7az",
+      "published_date": "2026-12-25",
+      "title": "FastVideo 0.2.5 Released: Open-Source Stack Adds Support for 12 New Models",
+      "summary": "Hao AI Lab released FastVideo 0.2.5 on December 24, 2026, with coverage following on December 25.",
+      "lang": "en",
+      "source_url": "https://alfw.ai/article/fastvideo-025-12-models-6-removed/",
+      "take_url": "https://take.hk/items/2o367frvugk9u5yo9tbypf7az/"
+    },
+    {
+      "id": "2owtjfte3ai4s2s3jtylsmmn4",
+      "published_date": "2026-12-25",
+      "title": "\"THE GODS WHO FELL\": 2-Minute Original Anime Trailer Produced with Kling 4.5",
+      "summary": "The original post presents \"THE GODS WHO FELL\" as a 2-minute original anime trailer created within PixVerse using Kling 4.5 Preview, depicting three heroes battling atop a divine palm.",
+      "lang": "en",
+      "source_url": "https://x.com/Ankit_patel211/status/2136358383599194200",
+      "take_url": "https://take.hk/items/2owtjfte3ai4s2s3jtylsmmn4/"
+    },
+    {
+      "id": "2p9f3cs747erg0ag6b4kq6zl9",
+      "published_date": "2026-12-25",
+      "title": "\"DUST\" Playable Mini-Game: Using Radar to Anticipate Sandworm Attacks",
+      "summary": "The author released a playable link for the game \"DUST,\" suggesting players observe the radar to catch vibrations before sandworms strike, and called for the best completion times.",
+      "lang": "en",
+      "source_url": "https://x.com/egeberkina/status/2136198995298918796",
+      "take_url": "https://take.hk/items/2p9f3cs747erg0ag6b4kq6zl9/"
+    },
+    {
+      "id": "2rnnsvnxud9t4sncpenxu52ii",
+      "published_date": "2026-12-25",
+      "title": "不用视频模型：OO0 用程序图层做 15 秒产品动效《雾序 WUXU 07》",
+      "summary": "叮当（OO0 数字工作室）的原创商品概念视觉《雾序 WUXU 07》是一条15秒、9:16竖版（1080×1920、30fps）静音动效，虚构桌面收纳罐、非真实商品、非客户委托。",
       "lang": "zh",
-      "source_url": "https://superobserver.ai/story/luma-ai-blockout-buddy-agentic-3d-workspace/",
-      "take_url": "https://take.hk/items/1qkk9n292bjo14atlumkr11p3/"
+      "source_url": "https://work.soface.net/cases/wuxu-motion/",
+      "take_url": "https://take.hk/items/2rnnsvnxud9t4sncpenxu52ii/"
     },
     {
-      "id": "1vwalb17tftnnd7uim1eirxqa",
-      "published_date": "2026-12-24",
-      "title": "4分钟黑暗奇幻短片：有对白有故事，作者称成本100美元多在手机上完成",
-      "summary": "JSFILMZ发布4分钟黑暗奇幻短片，称其含对白、故事与打斗，成本100美元、主要在堵车时用手机完成，是其Kling动作片挑战参赛作。",
+      "id": "2vsf7szh99ye2twxw95rhuev3",
+      "published_date": "2026-12-25",
+      "title": "Breakdown of a 7-Minute Unedited AI Long Take: Highlighting Character Consistency and Continuous Lighting",
+      "summary": "The original post highlights the award-winning work \"Pet Hospital,\" a 7-minute unedited long take.",
+      "lang": "en",
+      "source_url": "https://x.com/TapNow_JP/status/2136307739286503801",
+      "take_url": "https://take.hk/items/2vsf7szh99ye2twxw95rhuev3/"
+    },
+    {
+      "id": "2xy66p8bezy75az3ylgvecdib",
+      "published_date": "2026-12-25",
+      "title": "AZ8 and Kling Announce Christmas Video Contest Winners with ~$2,000 Gold Prize",
+      "summary": "A post announced the judging results for the AZ8 and Kling Christmas-themed video contest.",
+      "lang": "en",
+      "source_url": "https://x.com/AZ8official_JP/status/2136310276626747616",
+      "take_url": "https://take.hk/items/2xy66p8bezy75az3ylgvecdib/"
+    },
+    {
+      "id": "2y589vm1kktqshvo74fdsnn03",
+      "published_date": "2026-12-25",
+      "title": "\"PATHFINDER 1\" Sci-Fi Short: 2051 Warp Maiden Flight and the Wife Waiting on Earth",
+      "summary": "The original post states that \"PATHFINDER 1\" is a 2026 sci-fi short film set on March 22, 2051, telling the story of the maiden warp drive flight and the wife waiting on Earth, produced by Volodymyr Burbovsky using AI-a…",
+      "lang": "en",
+      "source_url": "https://www.youtube.com/watch?v=QO-zfwiJFio",
+      "take_url": "https://take.hk/items/2y589vm1kktqshvo74fdsnn03/"
+    },
+    {
+      "id": "2y5hoipvxumxxnotozwyfr8mo",
+      "published_date": "2026-12-25",
+      "title": "Morph Studio Integrates Dozens of Models into a Single Canvas for Prompt-Based Generation and Storyboarding",
+      "summary": "The original post states that Morph Studio integrates over a dozen models—including Seedance 2.5, Kling, Veo, FLUX 3, and Nano Banana—into a single canvas.",
+      "lang": "en",
+      "source_url": "https://x.com/fffengzi9987/status/2136197022344773799",
+      "take_url": "https://take.hk/items/2y5hoipvxumxxnotozwyfr8mo/"
+    },
+    {
+      "id": "2z7rwmo3jsl40ny8q8efqz1os",
+      "published_date": "2026-12-25",
+      "title": "Short Film 'When Death Knocks' Selected for San Diego Indie AI Film Festival",
+      "summary": "The creator announced that their short film 'When Death Knocks' has been officially selected for the San Diego Indie AI Film Festival.",
+      "lang": "en",
+      "source_url": "https://x.com/InLumineDomini/status/2136198407555600875",
+      "take_url": "https://take.hk/items/2z7rwmo3jsl40ny8q8efqz1os/"
+    },
+    {
+      "id": "30liugsqd4kkyw69hkgzvitij",
+      "published_date": "2026-12-25",
+      "title": "Full Prompt for 45-Second 1080p HappyWan: Locking Duration, Aspect Ratio, and Animation Style via Specs",
+      "summary": "The author has published the full HappyWan prompt, specifying a duration of 45 seconds, 1080p resolution, and a cinematic 16:9 widescreen format.",
+      "lang": "en",
+      "source_url": "https://x.com/socialwithaayan/status/2136138277963112946",
+      "take_url": "https://take.hk/items/30liugsqd4kkyw69hkgzvitij/"
+    },
+    {
+      "id": "3dajel2jgj8nfhsrow1e9vt01",
+      "published_date": "2026-12-25",
+      "title": "Hermes Agent v1.1.0 Enables In-Chat Video Directing and Editing with Custom Assets",
+      "summary": "The original post states that Hermes Agent v1.1.0 allows users to direct and edit videos within chat using their own photos, clips, and audio.",
+      "lang": "en",
+      "source_url": "https://x.com/witcheer/status/2136197722206240797",
+      "take_url": "https://take.hk/items/3dajel2jgj8nfhsrow1e9vt01/"
+    },
+    {
+      "id": "3dqr25czhhcibwo43z86vy39j",
+      "published_date": "2026-12-25",
+      "title": "Workflow for AI Anime Fight Scenes Revealed: 122 Shots, 25 Hours, and $150 in Credit Costs",
+      "summary": "The original post states that the author completed an AI anime fight scene using Opus 5.6, Kling 4.5, Higgsfield, and NB3, totaling 122 shots, taking 25 hours, and costing an estimated $150 in credits, while sharing all…",
+      "lang": "en",
+      "source_url": "https://x.com/DeRonin_/status/2136177848843182384",
+      "take_url": "https://take.hk/items/3dqr25czhhcibwo43z86vy39j/"
+    },
+    {
+      "id": "3if0yfg4in0tjdd7b40reuomp",
+      "published_date": "2026-12-25",
+      "title": "Playable 3v3 Shooter Game Built in About 3 Hours Using Opus 5.6 and Three.js",
+      "summary": "The original post states that the team built a playable 3v3 shooter game in about 3 hours using Claude Opus 5.6 and Higgsfield MCP, with Opus writing game logic, movement physics, and combat mechanics, while Three.js ha…",
+      "lang": "en",
+      "source_url": "https://x.com/higgsfield_ai/status/2136174087902748699",
+      "take_url": "https://take.hk/items/3if0yfg4in0tjdd7b40reuomp/"
+    },
+    {
+      "id": "3mz282vnfwfzv2cd15bhz98ky",
+      "published_date": "2026-12-25",
+      "title": "Deadlines Summarized for Three Overseas AI Video Contests: Arena Zero, Vidu Feature, and Tripo",
+      "summary": "The original post compiled three overseas AI video and 3D competitions, stating that Higgsfield's Arena Zero deadline is January 7 at 07:00 with a USD 50,000 grand prize, the Vidu feature film category deadline is Janua…",
+      "lang": "en",
+      "source_url": "https://x.com/hypecheck_kr/status/2136259815219593477",
+      "take_url": "https://take.hk/items/3mz282vnfwfzv2cd15bhz98ky/"
+    },
+    {
+      "id": "3oeqdpss3ov4easdfvi63run1",
+      "published_date": "2026-12-25",
+      "title": "Side-by-Side Comparison of Seven Video Models Testing the Same Christmas Prompt",
+      "summary": "The creator tested seven video models—Seedance 2.5, Seedance 2.6, Seedance 2.6 Flash, Muse Video 2, MAGI-2, HappyWan, and Kling 4.5 Preview—side by side using the same Christmas-themed prompt on Wivy, and published the…",
+      "lang": "en",
+      "source_url": "https://x.com/YourAlphaMom/status/2136174645460017214",
+      "take_url": "https://take.hk/items/3oeqdpss3ov4easdfvi63run1/"
+    },
+    {
+      "id": "3sd1fbpx6km0lot67g8uirwup",
+      "published_date": "2026-12-25",
+      "title": "LUVE推理代码与权重公开：潜空间级联做2K/4K视频生成",
+      "summary": "南京大学PCALab的LUVE于2026年12月25日在GitHub公开推理代码、权重经Hugging Face的zhihefang/LUVE下载：三阶段潜空间级联加双频专家，支持2K（1472×2560）与4K（2176×3840）、49帧15fps生成，须另备Wan2.1-T2V-1.3B公开组件与单张大显存GPU；效果为论文作者主张、未独立复现（截至2026年12月25日仓库口径）。",
       "lang": "zh",
-      "source_url": "https://x.com/JSFILMZ0412/status/2135768782367060360",
-      "take_url": "https://take.hk/items/1vwalb17tftnnd7uim1eirxqa/"
+      "source_url": "https://github.com/NJU-PCALab/LUVE",
+      "take_url": "https://take.hk/items/3sd1fbpx6km0lot67g8uirwup/"
     },
     {
-      "id": "1zd5s3swskt1t0btpk6szg45o",
-      "published_date": "2026-12-24",
-      "title": "《THE CALLING》：AI恐怖短片",
-      "summary": "创作者tsmooth2k1发布AI恐怖短片《THE CALLING》，题材为被选中者实为被召唤的黑暗奇幻恐怖。",
+      "id": "3t5o6iwgwt9oczzxspkwo8wpc",
+      "published_date": "2026-12-25",
+      "title": "6.3 Astra Humanoid Modeling and Rigging: 2,968 Objects and 167 Bones",
+      "summary": "A post detailed a workflow for fine humanoid modeling and action rigging using 6.3 Astra: reference images generated 360-degree videos which were frame-extracted for modeling, GPT-Image repainted materials to unwrap two…",
+      "lang": "en",
+      "source_url": "https://x.com/op7418/status/2136314128528740462",
+      "take_url": "https://take.hk/items/3t5o6iwgwt9oczzxspkwo8wpc/"
+    },
+    {
+      "id": "3ukoydi8p6x0pfm7t61burmjt",
+      "published_date": "2026-12-25",
+      "title": "Action Short KENSEI - Part 1: Miyamoto Musashi Heads to His Third Duel with Yoshioka",
+      "summary": "The creator released the action short KENSEI - Part 1, stating it took two months to produce.",
+      "lang": "en",
+      "source_url": "https://x.com/atrekkingstar/status/2136223481138200723",
+      "take_url": "https://take.hk/items/3ukoydi8p6x0pfm7t61burmjt/"
+    },
+    {
+      "id": "3wr6j0sr4frbb0rlpwq2ai8fb",
+      "published_date": "2026-12-25",
+      "title": "Artificial Analysis：Seed ASR 2.5 非流式语音转写第一，词错率 1.59%",
+      "summary": "Artificial Analysis 称字节 Seed ASR 2.5 在其 AA-WER 非流式语音转写榜列第一，词错率 1.59%，经 BytePlus 音频文件 API 提供，数字截至该帖发布时。",
       "lang": "zh",
-      "source_url": "https://x.com/tsmooth2k1/status/2135835048205287499",
-      "take_url": "https://take.hk/items/1zd5s3swskt1t0btpk6szg45o/"
+      "source_url": "https://x.com/ArtificialAnlys/status/2136262993071751595",
+      "take_url": "https://take.hk/items/3wr6j0sr4frbb0rlpwq2ai8fb/"
     },
     {
-      "id": "261ka32tm7eylmymqp56m5drw",
-      "published_date": "2026-12-24",
-      "title": "ComfyUI-MiniMax-H3-Workflow开源：首尾帧、图生与文生视频三合一",
-      "summary": "帖中介绍开源项目ComfyUI-MiniMax-H3-Workflow，支持首尾帧、图生视频与文生视频，集成Turbo LoRA加速、分辨率总控与音视频合成。",
+      "id": "3zsgijwy7tqgn0r81fejy7s0s",
+      "published_date": "2026-12-25",
+      "title": "Christmas Short Story: Produced Using Grok Bot, ElevenCreative MCP, and Seedance",
+      "summary": "The original post features a Christmas short story created by the author using Grok Bot, ElevenCreative MCP, and Seedance, accompanied by the final video.",
+      "lang": "en",
+      "source_url": "https://x.com/web3_tech_/status/2136335951995589017",
+      "take_url": "https://take.hk/items/3zsgijwy7tqgn0r81fejy7s0s/"
+    },
+    {
+      "id": "4159ufbhbefh12qjju3mxsi7v",
+      "published_date": "2026-12-25",
+      "title": "First Dance in the Snow Short Film Created with PixVerse V7",
+      "summary": "The original post states that this short film about a first dance in the snow was produced using PixVerse V7.",
+      "lang": "en",
+      "source_url": "https://x.com/PixVerseCreator/status/2136250625000391112",
+      "take_url": "https://take.hk/items/4159ufbhbefh12qjju3mxsi7v/"
+    },
+    {
+      "id": "45fxbtha74210n12zvvc0y73e",
+      "published_date": "2026-12-25",
+      "title": "Alibaba Releases HappyShrimp 2.0 Music Model: Up to 10 Minutes Per Generation, Second-Level Lyrics and Melody Editing",
+      "summary": "According to IT Home reports on December 25, 2026, Alibaba's music generation model HappyShrimp 2.0 launched on the same day, supporting up to 3 reference audio clips, a maximum single-generation length of 10 minutes, a…",
+      "lang": "en",
+      "source_url": "https://www.ithome.com/1/047/576.htm",
+      "take_url": "https://take.hk/items/45fxbtha74210n12zvvc0y73e/"
+    },
+    {
+      "id": "45webq310g0qp38y984q2lsa3",
+      "published_date": "2026-12-25",
+      "title": "GPT Image Chinese Fantasy Illustration Prompt: 9:16 Vertical Semi-Realistic Heavy Impasto",
+      "summary": "The original post provides prompts for a 9:16 vertical semi-realistic ACG heavy impasto Chinese fantasy character illustration, generated using GPT-6.3 Astra at maximum thinking intensity.",
+      "lang": "en",
+      "source_url": "https://x.com/liyue_ai/status/2136258623999541264",
+      "take_url": "https://take.hk/items/45webq310g0qp38y984q2lsa3/"
+    },
+    {
+      "id": "46k3g6zkb11ol150pbfwvbfy0",
+      "published_date": "2026-12-25",
+      "title": "Short Film \"Apex Uppercut\" Released",
+      "summary": "The author released the short work \"Apex Uppercut\".",
+      "lang": "en",
+      "source_url": "https://x.com/aimikoda/status/2136155689407922505",
+      "take_url": "https://take.hk/items/46k3g6zkb11ol150pbfwvbfy0/"
+    },
+    {
+      "id": "47sdn9r40q6koq1flnrkfz16g",
+      "published_date": "2026-12-25",
+      "title": "Hummingbird Through Rainforest in 288 Frames: 24fps Animation Completed in Blender via Higgsfield MCP",
+      "summary": "The author stated they recreated a hummingbird flying through a rainforest in Blender using Higgsfield MCP, totaling 288 frames at 24fps.",
+      "lang": "en",
+      "source_url": "https://x.com/axultan/status/2136180177751130274",
+      "take_url": "https://take.hk/items/47sdn9r40q6koq1flnrkfz16g/"
+    },
+    {
+      "id": "47tjtphhshaj5ewzaxvx7y8in",
+      "published_date": "2026-12-25",
+      "title": "Short Film Built via Code in Blender: Completed in 4 Hours Without Video Generators",
+      "summary": "The original post states that the author used Opus 5.6 to make a short film in 4 hours without AI video generators, building all characters and scenes through code in Blender.",
+      "lang": "en",
+      "source_url": "https://x.com/yohakujpn/status/2136347531911250142",
+      "take_url": "https://take.hk/items/47tjtphhshaj5ewzaxvx7y8in/"
+    },
+    {
+      "id": "48t9mud5g5mcy5od4zvlp2q5r",
+      "published_date": "2026-12-25",
+      "title": "Cooking Ramen with Code: Opus 5.6 and Higgsfield MCP Complete Process via Code",
+      "summary": "The author published a ramen cooking video created entirely through code using Opus 5.6 and Higgsfield MCP.",
+      "lang": "en",
+      "source_url": "https://x.com/madmadhere/status/2136156258302587330",
+      "take_url": "https://take.hk/items/48t9mud5g5mcy5od4zvlp2q5r/"
+    },
+    {
+      "id": "4a38rxgqenget7mlfg32vng0i",
+      "published_date": "2026-12-25",
+      "title": "Dali University's AI Short Film 'Inheritance, You Cannot AI It' Wins Good Work Award at College Student Television Festival",
+      "summary": "Dali University announced on December 25, 2026, that the results of the 14th China College Student Television Festival Original Works (AI Short Film) competition were announced.",
+      "lang": "en",
+      "source_url": "https://www.dali.edu.cn/news/zhxw/27ff44166c5b42dcb371e4578985051c.htm",
+      "take_url": "https://take.hk/items/4a38rxgqenget7mlfg32vng0i/"
+    },
+    {
+      "id": "4b0j1jblr5qoqjn9lzh1apibc",
+      "published_date": "2026-12-25",
+      "title": "Zey Hashimoto Christmas Work: 15K Views, 2,354 Likes",
+      "summary": "Creator Zey Hashimoto releases a Christmas-themed work, reaching approximately 15K views and 2,354 likes at the time of scraping.",
+      "lang": "en",
+      "source_url": "https://x.com/ZeyHashimoto/status/2136237210705993980",
+      "take_url": "https://take.hk/items/4b0j1jblr5qoqjn9lzh1apibc/"
+    },
+    {
+      "id": "4crjjjzjezf1sofgm9as2nor8",
+      "published_date": "2026-12-25",
+      "title": "Fal Launches MiniMax H3 Max Looping Video Endpoints: Seamless Loops Available for Text-to-Video and Image-to-Video",
+      "summary": "Official Fal changelog updates show that on December 24, 2026, text-to-video loop and image-to-video loop endpoints for MiniMax H3 Max were added to generate seamlessly looping videos with matching start and end points…",
+      "lang": "en",
+      "source_url": "https://fal.ai/models/minimax/h3-max/text-to-video/loop",
+      "take_url": "https://take.hk/items/4crjjjzjezf1sofgm9as2nor8/"
+    },
+    {
+      "id": "4h00dsx72npia561p4hs80x11",
+      "published_date": "2026-12-25",
+      "title": "KANA Team Works Featured on Shibuya Giant Screen: AI Video Gallery Year-End Exhibition Broadcasts Dec 25-31",
+      "summary": "The author announced being invited to produce visuals for the AI Video Gallery year-end special exhibition on a large Shibuya street screen.",
+      "lang": "en",
+      "source_url": "https://x.com/KanaWorks_AI/status/2136260180455362939",
+      "take_url": "https://take.hk/items/4h00dsx72npia561p4hs80x11/"
+    },
+    {
+      "id": "4hzuhwgv429c1i8u3sfn9rjtf",
+      "published_date": "2026-12-25",
+      "title": "Muse Video 2 Short: Hitching a Ride with Santa All the Way to the Moon",
+      "summary": "The author released a short created with Muse Video 2, stating that the protagonist boarded Santa's vehicle without asking about the number of stops, and eventually had to explain to insurance how they ended up on the m…",
+      "lang": "en",
+      "source_url": "https://x.com/janmexico/status/2136235731890614483",
+      "take_url": "https://take.hk/items/4hzuhwgv429c1i8u3sfn9rjtf/"
+    },
+    {
+      "id": "4itfh31er7oow81xaxmgii1qc",
+      "published_date": "2026-12-25",
+      "title": "Pre-visualizing with Blender Greybox Before Generation: Camera Angles Fixed for 400-Meter Character and 66-Meter Mountain",
+      "summary": "The original post states that the team first used greybox models in Blender to plan camera angles, poses, and scales—including a 400-meter-tall character and a 66-meter mountain—then aligned the final footage shot by sh…",
+      "lang": "en",
+      "source_url": "https://x.com/watchdreamsapp/status/2136352778373271609",
+      "take_url": "https://take.hk/items/4itfh31er7oow81xaxmgii1qc/"
+    },
+    {
+      "id": "4ixko7l0zd4bn45zvaoqmr67p",
+      "published_date": "2026-12-25",
+      "title": "Opus 5.6 Character Modeling Timelapse Test",
+      "summary": "The author released a timelapse test video of character modeling using Opus 5.6.",
+      "lang": "en",
+      "source_url": "https://x.com/toyxyz3/status/2136214228696719781",
+      "take_url": "https://take.hk/items/4ixko7l0zd4bn45zvaoqmr67p/"
+    },
+    {
+      "id": "4laas07vxlpo65c32vxi5ik9h",
+      "published_date": "2026-12-25",
+      "title": "Christmas Lost-and-Found Themed Imagery: Foyege Wishes the Lost Be Found",
+      "summary": "The original post sends a message through Christmas imagery, wishing that those who are lost will be found this Christmas and meet the ones they are seeking.",
+      "lang": "en",
+      "source_url": "https://x.com/Foyege24/status/2136190028766441701",
+      "take_url": "https://take.hk/items/4laas07vxlpo65c32vxi5ik9h/"
+    },
+    {
+      "id": "4lgyqqgv6aawhgey99gno4mze",
+      "published_date": "2026-12-25",
+      "title": "Kling 4.5 Afterimage Gun-Kata: Taekwondo Fall Techniques in a Theme Park",
+      "summary": "The original post features Kling 4.5 afterimage gun-kata, focusing on the fall techniques of a Taekwondo practitioner in a theme park, complete with a link to the work.",
+      "lang": "en",
+      "source_url": "https://x.com/yachimat_manga/status/2136324022740681192",
+      "take_url": "https://take.hk/items/4lgyqqgv6aawhgey99gno4mze/"
+    },
+    {
+      "id": "4n3mzcsq4i1pap1esx5lh42nh",
+      "published_date": "2026-12-25",
+      "title": "Developing a Mobile Frontend for ComfyUI on Mac Studio: Model Selection, Prompting, and Still Frame Retrieval",
+      "summary": "The creator announced the development of a mobile frontend for ComfyUI on Mac Studio.",
+      "lang": "en",
+      "source_url": "https://x.com/OrbitalDesk/status/2136160115107524880",
+      "take_url": "https://take.hk/items/4n3mzcsq4i1pap1esx5lh42nh/"
+    },
+    {
+      "id": "4pk4y176x5cls065quldrrt78",
+      "published_date": "2026-12-25",
+      "title": "《一封未发送的信》获Zopia乘Vidu比赛TOP20优秀作品",
+      "summary": "作者称《一封未发送的信》获Zopia乘Vidu比赛TOP20优秀作品，故事关于记忆、陪伴与告别，探索人与AI的情感联系。",
       "lang": "zh",
-      "source_url": "https://x.com/lksmlabc/status/2135798844470214870",
-      "take_url": "https://take.hk/items/261ka32tm7eylmymqp56m5drw/"
+      "source_url": "https://x.com/EricPet3/status/2136242794976993448",
+      "take_url": "https://take.hk/items/4pk4y176x5cls065quldrrt78/"
     },
     {
-      "id": "269580qw5spqi7k96d4zaualx",
-      "published_date": "2026-12-24",
-      "title": "OpenAI发布与GPT-Ada协作完成的影片",
-      "summary": "OpenAI官方发布一段称由人类与Voyager系列模型GPT-Ada协作完成的影片，未在帖中披露制作参数。",
+      "id": "4ra2h0wwvbqv0nvpsyk74l82j",
+      "published_date": "2026-12-25",
+      "title": "AI Film Festival List Updated on December 25: 9 Added, 2 Deadlines Updated",
+      "summary": "The original post reported that the AI film festival list added 9 items and updated 2 on December 25, highlighting deadlines such as the Kling 4.5 Preview Animation Challenge ending on December 30 and the MRG Generative…",
+      "lang": "en",
+      "source_url": "https://x.com/KoichiMiwa/status/2136237355891843541",
+      "take_url": "https://take.hk/items/4ra2h0wwvbqv0nvpsyk74l82j/"
+    },
+    {
+      "id": "4tk6oyyz21y25wjo5s897pj9e",
+      "published_date": "2026-12-25",
+      "title": "Gemini Helium Choreographs Holiday Dance for Four Small Robots: Antigravity Plugin Converts Audio Tracks to Beat-Synced Actions",
+      "summary": "The original post reports that Gemini Helium choreographed a live holiday dance for four small robots, while the newly added Human-Robot Interaction plugin in Google Antigravity can convert audio tracks into beat-synchr…",
+      "lang": "en",
+      "source_url": "https://x.com/GoogleDeepMind/status/2136144985380864079",
+      "take_url": "https://take.hk/items/4tk6oyyz21y25wjo5s897pj9e/"
+    },
+    {
+      "id": "4uhxebtor7z5wwm1jrbdks2e0",
+      "published_date": "2026-12-25",
+      "title": "《Hamish (Not a Reindeer)》：高地牛混进驯鹿队的黏土风圣诞短片",
+      "summary": "创作者 imaginationechoesfilms 发布 102 秒黏土动画风短片《Hamish (Not a Reindeer)》，讲暴风雪中一只高地牛顶替驯鹿的故事。",
       "lang": "zh",
-      "source_url": "https://x.com/OpenAI/status/2135793003688288338",
-      "take_url": "https://take.hk/items/269580qw5spqi7k96d4zaualx/"
+      "source_url": "https://www.tiktok.com/@imaginationechoesfilms/video/7723056026433359117",
+      "take_url": "https://take.hk/items/4uhxebtor7z5wwm1jrbdks2e0/"
     },
     {
-      "id": "2bnk1qn0qzpjf8hpz5elnnbhx",
-      "published_date": "2026-12-24",
-      "title": "角色一致性三件套：参考图库、一致性提示词与资产管理",
-      "summary": "作者拆解三个开源项目分工：ai-pose-gallery-zh提供1000张角色卡与420组姿势参考，另两件以固定外观描述防脸漂移、逐镜头质检并把提示词适配到多个视频模型。",
+      "id": "4ux0irki2aq2933k0op7ht8ts",
+      "published_date": "2026-12-25",
+      "title": "\"Santa's Worst Night Shift\" 60-Second Christmas Comedy: Made with Kling 4.5 Preview in Firefly",
+      "summary": "The original post states that the author created a 60-second Christmas comedy featuring Santa Claus and a snow village in Adobe Firefly using Kling 4.5 Preview, with a punchline every few seconds.",
+      "lang": "en",
+      "source_url": "https://x.com/jamesyeung18/status/2136303178891006364",
+      "take_url": "https://take.hk/items/4ux0irki2aq2933k0op7ht8ts/"
+    },
+    {
+      "id": "4v6ph27n01pigzhzzl3k5ebll",
+      "published_date": "2026-12-25",
+      "title": "90-Second AI Short Film TRUE CHRISTMAS MIRACLE Released",
+      "summary": "The creator published a 90-second AI short film titled TRUE CHRISTMAS MIRACLE.",
+      "lang": "en",
+      "source_url": "https://x.com/iamduketerry/status/2136220816480088085",
+      "take_url": "https://take.hk/items/4v6ph27n01pigzhzzl3k5ebll/"
+    },
+    {
+      "id": "4vpk1blaqjp8lre42gjr9w408",
+      "published_date": "2026-12-25",
+      "title": "Kling 4.5 Workflow: Draft at 480p for Shot Cutting, Then Render at 1080p",
+      "summary": "A post reported that Kling 4.5 Preview generates 3 to 45 seconds per single run with native multi-shot audio, launched on the Higgsfield paid plan on December 23 and accessible via Claude through MCP.",
+      "lang": "en",
+      "source_url": "https://x.com/Superxppxpp/status/2136327443023888749",
+      "take_url": "https://take.hk/items/4vpk1blaqjp8lre42gjr9w408/"
+    },
+    {
+      "id": "4wxxo3daa6gpkcntzlqfe2srz",
+      "published_date": "2026-12-25",
+      "title": "ComfyUI-MiniMax-H3-Workflow Open Sourced: Bundles First-Last Frame, Image-to-Video, and Text-to-Video Pipelines",
+      "summary": "The original post announced the open sourcing of the ComfyUI-MiniMax-H3-Workflow project for MiniMax H3 video generation.",
+      "lang": "en",
+      "source_url": "https://x.com/Huahuazo/status/2136256610230308901",
+      "take_url": "https://take.hk/items/4wxxo3daa6gpkcntzlqfe2srz/"
+    },
+    {
+      "id": "4xt66niqlvoyf49c7iksfm6ju",
+      "published_date": "2026-12-25",
+      "title": "UniLatent Weights Released: A Latent Space Hub Connecting 13 Image and Video VAEs",
+      "summary": "Researchers from the Artificial Intelligence Institute at Shanghai Jiao Tong University released the official UniLatent weights on Hugging Face on December 25, 2026 (MIT license, code on GitHub).",
+      "lang": "en",
+      "source_url": "https://huggingface.co/RedRoman/UniLatent",
+      "take_url": "https://take.hk/items/4xt66niqlvoyf49c7iksfm6ju/"
+    },
+    {
+      "id": "4y1l1fld71axpdo6njcro2xtj",
+      "published_date": "2026-12-25",
+      "title": "Automotive Photography 3D Test: 459 Frames Rendered on Higgsfield GPU",
+      "summary": "The original post states that Claude Opus 5.6 was used to test an automotive photography scene featuring high-speed vehicle dynamics, water splash displacement, and light scattering in tire spray across multi-camera ang…",
+      "lang": "en",
+      "source_url": "https://x.com/higgsfield_ai/status/2136197384841408871",
+      "take_url": "https://take.hk/items/4y1l1fld71axpdo6njcro2xtj/"
+    },
+    {
+      "id": "51enxuy0v2yk9lglvrc8ql0c6",
+      "published_date": "2026-12-25",
+      "title": "Animated Short Features Guided Tour of San Francisco Landmarks by Rudder",
+      "summary": "An AI-generated animation was posted showing a one-day tour of San Francisco guided by Rudder, passing through the Bay Bridge, Pier 39 sea lions, fish and chips, the Golden Gate Bridge, Alcatraz, and the Presidio.",
+      "lang": "en",
+      "source_url": "https://x.com/CJVanventures/status/2136234687047647501",
+      "take_url": "https://take.hk/items/51enxuy0v2yk9lglvrc8ql0c6/"
+    },
+    {
+      "id": "54v6sfa5izwps3d45gy0w18m7",
+      "published_date": "2026-12-25",
+      "title": "Nano Banana 3 Integration into CapCut Web Announced: Local Masks, Layers, and Transparent Background Removal",
+      "summary": "The original post states that Nano Banana 3 has been integrated into CapCut Web, supporting local masking, cross-editing consistency, layers, editable SVGs, and transparent background removal, allowing layouts to be fur…",
+      "lang": "en",
+      "source_url": "https://x.com/socialwithaayan/status/2136330863642320903",
+      "take_url": "https://take.hk/items/54v6sfa5izwps3d45gy0w18m7/"
+    },
+    {
+      "id": "551nk28hq7udt6shslc2orphs",
+      "published_date": "2026-12-25",
+      "title": "Open-Source Editing Tool AutoClip v1.8.3 Released: Adds AutoMotion Background Enhancement for Preferred Clips",
+      "summary": "Open-source AI editing tool AutoClip released v1.8.3 on December 25, 2026, introducing AutoMotion Beta, which automatically enhances preferred clips in the background while retaining the original footage, exporting cons…",
+      "lang": "en",
+      "source_url": "https://github.com/zhouxiaoka/autoclip",
+      "take_url": "https://take.hk/items/551nk28hq7udt6shslc2orphs/"
+    },
+    {
+      "id": "5926butvgvsb39cbv5jzyzjzp",
+      "published_date": "2026-12-25",
+      "title": "wan.asm Weight Package Released: Wan2.1 Assembly Inference Featuring 4-Step Distillation and Video LoRA",
+      "summary": "AkaneTendo25 released the wan.asm weight package on Hugging Face on December 25, 2026.",
+      "lang": "en",
+      "source_url": "https://huggingface.co/AkaneTendo25/wan.asm",
+      "take_url": "https://take.hk/items/5926butvgvsb39cbv5jzyzjzp/"
+    },
+    {
+      "id": "59vm74n3rjcblxugjkoxh9ol5",
+      "published_date": "2026-12-25",
+      "title": "Father Unable to Travel for Christmas, Daughter Packs Christmas in Suitcase: 60-Second PixVerse V7 Short",
+      "summary": "The original post states that the 60-second story is a single-generation full-length piece by PixVerse V7, telling the tale of a daughter packing Christmas into a suitcase to bring to her homebound father.",
+      "lang": "en",
+      "source_url": "https://x.com/PixVerse/status/2136293791288205357",
+      "take_url": "https://take.hk/items/59vm74n3rjcblxugjkoxh9ol5/"
+    },
+    {
+      "id": "5g7eyxoo9ege2sv6tq8usfa4o",
+      "published_date": "2026-12-25",
+      "title": "Kling Christmas Eve Short Film: Not Your Average Christmas Eve",
+      "summary": "The official Kling account released a Christmas Eve short film, stating in the original post that this is not an ordinary Christmas Eve.",
+      "lang": "en",
+      "source_url": "https://x.com/Kling_ai/status/2136297334237704411",
+      "take_url": "https://take.hk/items/5g7eyxoo9ege2sv6tq8usfa4o/"
+    },
+    {
+      "id": "5g9dxzbaze321shey64xo24cl",
+      "published_date": "2026-12-25",
+      "title": "ComfySwarm Open-Sourced: Master Agent Directs Builder Agents for Image Generation in ComfyUI",
+      "summary": "The original post states that developer SyntaxDiffusion has open-sourced ComfySwarm.",
+      "lang": "en",
+      "source_url": "https://x.com/FaucetStein/status/2136160220900708671",
+      "take_url": "https://take.hk/items/5g9dxzbaze321shey64xo24cl/"
+    },
+    {
+      "id": "5g9yd11upk017ctzfsbg6luul",
+      "published_date": "2026-12-25",
+      "title": "TRELLIS.2 Turbo Weights Released: Image-to-3D Distilled to 4 Steps, Claimed 4.55x Faster on H100 by Author",
+      "summary": "Voyager released the open weights for TRELLIS.2 Turbo on December 24, 2026, which was covered by Emergent on December 25.",
+      "lang": "en",
+      "source_url": "https://emergent.fm/news/780",
+      "take_url": "https://take.hk/items/5g9yd11upk017ctzfsbg6luul/"
+    },
+    {
+      "id": "5jii5jdaajas103lwnmz3son6",
+      "published_date": "2026-12-25",
+      "title": "Opus 5.6 Combined with Higgsfield MCP Powers Anime Pipeline: Generates Entire Fight Animation Sequence in a Single Conversation",
+      "summary": "The original post reported condensing an entire anime production pipeline into a single conversation using Claude Opus 5.6 and Higgsfield MCP, producing complete fight animation sequences featuring hand-drawn anime visu…",
+      "lang": "en",
+      "source_url": "https://x.com/higgsfield_ai/status/2136177682580713709",
+      "take_url": "https://take.hk/items/5jii5jdaajas103lwnmz3son6/"
+    },
+    {
+      "id": "5kxsp2xh7vggc5v62f3wxi023",
+      "published_date": "2026-12-25",
+      "title": "\"VOO-kun and Christmas\" Complete 5-Episode Omnibus Released",
+      "summary": "The author has released the complete 5-episode omnibus edition of \"VOO-kun and Christmas\".",
+      "lang": "en",
+      "source_url": "https://x.com/craftcapitallab/status/2136217009881051239",
+      "take_url": "https://take.hk/items/5kxsp2xh7vggc5v62f3wxi023/"
+    },
+    {
+      "id": "5m7espukcwku0bffy7ona7r9f",
+      "published_date": "2026-12-25",
+      "title": "KanaWorks AI and Newtake LAB Courses Listed on Official Japanese YouTube",
+      "summary": "The original post states that courses from KanaWorks AI and Newtake LAB have been featured on Newtake's official Japanese YouTube channel, noting that slots are limited and selected through screening.",
+      "lang": "en",
+      "source_url": "https://x.com/KanaWorks_AI/status/2136275461059801279",
+      "take_url": "https://take.hk/items/5m7espukcwku0bffy7ona7r9f/"
+    },
+    {
+      "id": "5ne3418c9j59qiu040832nfwm",
+      "published_date": "2026-12-25",
+      "title": "Three 22-Minute Christmas Specials Released: Over 50 Creators Produce Using Seedance 2.5 in CapCut",
+      "summary": "The original post stated that three 22-minute Christmas specials were completed through collaboration among over 50 artists, animators, writers, actors, and musicians.",
+      "lang": "en",
+      "source_url": "https://x.com/fairground_tv/status/2136175669788934506",
+      "take_url": "https://take.hk/items/5ne3418c9j59qiu040832nfwm/"
+    },
+    {
+      "id": "5nuo9h3c4fsk3z8jnuikg0xj5",
+      "published_date": "2026-12-25",
+      "title": "Kling 4.5 Action Film Challenge Entry: Author Says It Was Rejected Due to Character Resemblance to Video Game",
+      "summary": "The author states that their Kling 4.5 action film challenge entry was not accepted, believing the reason was the use of a character similar to a certain video game, and continues to showcase the work publicly.",
+      "lang": "en",
+      "source_url": "https://x.com/JSFILMZ0412/status/2136201366632591502",
+      "take_url": "https://take.hk/items/5nuo9h3c4fsk3z8jnuikg0xj5/"
+    },
+    {
+      "id": "5oqjgbvbng9ycdej90gritpye",
+      "published_date": "2026-12-25",
+      "title": "\"All I Want for Christmas Is CASH\": Dreamina Christmas Cash-Themed Video",
+      "summary": "The original post states users can turn this trending idea into their own video in Dreamina, and comments asking for cash can retrieve the full prompt.",
+      "lang": "en",
+      "source_url": "https://x.com/dreamina_ai/status/2136129792416080306",
+      "take_url": "https://take.hk/items/5oqjgbvbng9ycdej90gritpye/"
+    },
+    {
+      "id": "5osbjgjl2tpgycdrexs4rhdle",
+      "published_date": "2026-12-25",
+      "title": "Christmas Short Film: A Table and an Extra Chair, Set in a Real Library on the Canada-US Border",
+      "summary": "The author has released a Christmas short film, stating the story is set in a real library straddling the Canadian and US border, created using AI and Dojo.",
+      "lang": "en",
+      "source_url": "https://x.com/uNeekVu/status/2136261794398392584",
+      "take_url": "https://take.hk/items/5osbjgjl2tpgycdrexs4rhdle/"
+    },
+    {
+      "id": "5p2md9rw0cv2cx0wr6xo9pm2q",
+      "published_date": "2026-12-25",
+      "title": "Higgsfield Shares Hybrid Production Case Study Combining Live-Action Filming with AI Shots",
+      "summary": "The original post states that creator jomatech's new work adopts a hybrid production method combining live-action actor footage with AI-generated shots using Higgsfield.",
+      "lang": "en",
+      "source_url": "https://x.com/higgsfield_ai/status/2136157437447356478",
+      "take_url": "https://take.hk/items/5p2md9rw0cv2cx0wr6xo9pm2q/"
+    },
+    {
+      "id": "5p89unn3r7an7z2sd58uf826b",
+      "published_date": "2026-12-25",
+      "title": "Retrospective on Commercial Work \"Kaikoku\": Created with DomoAI and Winner of Commercial Competition",
+      "summary": "The author reviewed their February work \"Kaikoku\" (Commercial Edition), noting it was produced using DomoAI, won an award in the Kaikoku AI video commercial competition, and was broadcasted on television.",
+      "lang": "en",
+      "source_url": "https://x.com/Limewritelight/status/2136235916142207204",
+      "take_url": "https://take.hk/items/5p89unn3r7an7z2sd58uf826b/"
+    },
+    {
+      "id": "5sa27mjidl9om4cfqwkgfgldp",
+      "published_date": "2026-12-25",
+      "title": "Completing a Short Film in a Single Conversation: Total Cost Reported at 10,797 Credits",
+      "summary": "The original post states that the creator completed a short film in a single Claude conversation using ElevenCreative MCP, and published the canvas and costs: four Happy Wan 720p clips at 1,515 credits each plus one lon…",
+      "lang": "en",
+      "source_url": "https://x.com/mythstudio2/status/2136321786740367776",
+      "take_url": "https://take.hk/items/5sa27mjidl9om4cfqwkgfgldp/"
+    },
+    {
+      "id": "5tdkpuzfctbny4a8j224iyzxo",
+      "published_date": "2026-12-25",
+      "title": "Rainy Night Racing Recreation: Opus Composition, Blender Physics, and GPU Rendering",
+      "summary": "The original post states that the author recreated a rainy night racing scene using Higgsfield MCP, with Opus 5.6 handling scene composition and vehicle dynamics, Blender for 3D modeling and physics simulation, and Higg…",
+      "lang": "en",
+      "source_url": "https://x.com/axultan/status/2136201175963672586",
+      "take_url": "https://take.hk/items/5tdkpuzfctbny4a8j224iyzxo/"
+    },
+    {
+      "id": "5veh1xtkbf1bc2ydjwz0euc29",
+      "published_date": "2026-12-25",
+      "title": "Lime Write Light Joins STORIES MATTER: Joining as a Partner Creator After 1.7 Years of AI Video Production",
+      "summary": "The author states that after making AI videos for 1 year and 7 months, they are now joining STORIES MATTER—launched today—as a partner creator.",
+      "lang": "en",
+      "source_url": "https://x.com/Limewritelight/status/2136319367830778056",
+      "take_url": "https://take.hk/items/5veh1xtkbf1bc2ydjwz0euc29/"
+    },
+    {
+      "id": "5wbj2dhk79ptfefvjf53dn26u",
+      "published_date": "2026-12-25",
+      "title": "Emotional AI Short Practice: Character Sheets, Scene Props, and Three.js Motion References Combined",
+      "summary": "The author published an emotional AI short practice project utilizing character sheets, environment and prop designs, Three.js animation for motion reference, cinematic keyframes, and Seedance 2.5 on Higgsfield, while a…",
+      "lang": "en",
+      "source_url": "https://x.com/ezSnippet/status/2136206803189023193",
+      "take_url": "https://take.hk/items/5wbj2dhk79ptfefvjf53dn26u/"
+    },
+    {
+      "id": "5x1yie0iy6hbrlezzxycyvm4p",
+      "published_date": "2026-12-25",
+      "title": "AI Horror Short: Produced in 90 Minutes with Dialogue Sourced from Real Test Results",
+      "summary": "The original post notes that an AI horror short was completed within 90 minutes, featuring terrifying dialogue derived from actual test results, and advises viewers to turn on audio.",
+      "lang": "en",
+      "source_url": "https://x.com/ErsinDelibas/status/2136350864503865835",
+      "take_url": "https://take.hk/items/5x1yie0iy6hbrlezzxycyvm4p/"
+    },
+    {
+      "id": "5xsjjodnb9gkddmfqvlnaf1ht",
+      "published_date": "2026-12-25",
+      "title": "City Thinks Him a Monster, He Is Just a Father: HappyWan Native 4K Short",
+      "summary": "Amira Zairi released a short film generated solely via text prompts in HappyWan's native 4K mode, telling the story of a father mistaken by the whole city for a monster and a pink lunchbox.",
+      "lang": "en",
+      "source_url": "https://x.com/azed_ai/status/2136134731066388765",
+      "take_url": "https://take.hk/items/5xsjjodnb9gkddmfqvlnaf1ht/"
+    },
+    {
+      "id": "5ygelo00ks0hk87j4yy3crxy4",
+      "published_date": "2026-12-25",
+      "title": "Kling 3.0 Overhead Shot of Burgundy Chiffon Spanning an Ice Crevice",
+      "summary": "The author shared a short overhead clip generated with Kling 3.0, featuring burgundy chiffon with both ends resting on snow and the suspended section gently blown by the wind.",
+      "lang": "en",
+      "source_url": "https://x.com/chigua8888ai/status/2136233395424543186",
+      "take_url": "https://take.hk/items/5ygelo00ks0hk87j4yy3crxy4/"
+    },
+    {
+      "id": "5yme3n6xnlejn4ndoy84wjgso",
+      "published_date": "2026-12-25",
+      "title": "CapCut Releases Three Christmas Song Videos Including Up on the Housetop",
+      "summary": "The original post lists links to three video creations: Up on the Housetop, Deck the Halls, and Feliz Navidad.",
+      "lang": "en",
+      "source_url": "https://x.com/capcutapp/status/2136267383862087970",
+      "take_url": "https://take.hk/items/5yme3n6xnlejn4ndoy84wjgso/"
+    },
+    {
+      "id": "5zfeys3devc8qcwg8b09sb1h4",
+      "published_date": "2026-12-25",
+      "title": "ASTRAL SHAMANIC VISION Prompt Released: Double Exposure Blends Mystical Halo and Earth Totem into Ritual Imagery",
+      "summary": "Creator LudovicCreator released the prompt for ASTRAL SHAMANIC VISION: the subject emerges in an astral shamanic illusion, where spiritual and material realms intersect in ritual imagery, using double exposure to blend…",
+      "lang": "en",
+      "source_url": "https://x.com/LudovicCreator/status/2136394028954399210",
+      "take_url": "https://take.hk/items/5zfeys3devc8qcwg8b09sb1h4/"
+    },
+    {
+      "id": "63oissc6zq7jzbrp65f889kmb",
+      "published_date": "2026-12-25",
+      "title": "MobileI2V-1.3B打包公开：1.3B视频变换器配DiffSynth-Studio",
+      "summary": "JinyuLiu于2026年12月25日在Hugging Face公开MobileI2V-1.3B下载包：面向DiffSynth-Studio的文生视频与首帧图生视频组件，含2.79GB的1.3B视频变换器、0.51GB视频VAE与8.88GB的Qwen3-VL-4B-Instruct文本编码器，权重张量未改动、为既有检查点的重新打包，采用Apache-2.0；模型页建议首跑用832×480、81帧、40步，并附SHA256校验文件（…",
       "lang": "zh",
-      "source_url": "https://x.com/joganicpe/status/2135874203006230860",
-      "take_url": "https://take.hk/items/2bnk1qn0qzpjf8hpz5elnnbhx/"
+      "source_url": "https://huggingface.co/JinyuLiu/MobileI2V-1.3B",
+      "take_url": "https://take.hk/items/63oissc6zq7jzbrp65f889kmb/"
     },
     {
-      "id": "2u6cipjc9flx18aigcezq28zy",
-      "published_date": "2026-12-24",
-      "title": "《The Context Behind the Four-Day Week》：AI配音动画讲四天工作制",
-      "summary": "创作者EskeroFilms发布新作，以AI配音与动画讲述近三千名工人每周少上一天班、同薪少倦怠的背景，来源附于说明。",
-      "lang": "zh",
-      "source_url": "https://x.com/EskeroFilms/status/2135873090399678919",
-      "take_url": "https://take.hk/items/2u6cipjc9flx18aigcezq28zy/"
-    },
-    {
-      "id": "2v6ph6jpmv07yew7o1n1ybynn",
-      "published_date": "2026-12-24",
-      "title": "同题横测：一条25秒提示词在四个30秒模型各跑一次",
-      "summary": "作者以同一条含七个时间节拍的25秒提示词，在Seedance 2.5、Seedance 2.5 Flash、Kling V4与Wan 3.0各生成一次、不重抽，并逐节拍核对结果。",
-      "lang": "zh",
-      "source_url": "https://x.com/FlyAIgh/status/2135850434195492988",
-      "take_url": "https://take.hk/items/2v6ph6jpmv07yew7o1n1ybynn/"
-    },
-    {
-      "id": "360l6wxwq07478cp9siuvummk",
-      "published_date": "2026-12-24",
-      "title": "67秒AI微剧广告制作栈公开：先选角、只重抽问题镜头",
-      "summary": "作者公开67秒、10镜头微剧广告的制作栈：先以Soul 2.0定脸与服装，只重抽问题镜头，自动去静默、烧字幕并混音。",
-      "lang": "zh",
-      "source_url": "https://x.com/alexanderlivian/status/2135830859764924483",
-      "take_url": "https://take.hk/items/360l6wxwq07478cp9siuvummk/"
-    },
-    {
-      "id": "3lcnzpnhb2medg0eailcrdgqs",
-      "published_date": "2026-12-24",
-      "title": "21步工作流：把数百条AI片段做成50分钟电影",
-      "summary": "作者公开21步完整工作流，覆盖剧本、角色一致性、制作到最终剪辑，目标是把数百条10秒片段组织成50分钟电影感长片。",
-      "lang": "zh",
-      "source_url": "https://x.com/meAsifAi/status/2135835509796798715",
-      "take_url": "https://take.hk/items/3lcnzpnhb2medg0eailcrdgqs/"
-    },
-    {
-      "id": "3y0qdrxa6yu4yrkrbpenkh9il",
-      "published_date": "2026-12-24",
-      "title": "MOSS-Image新工作流：17 NFE加Guide LoRA，单图采样2.9秒",
-      "summary": "作者称MOSS-Image新增17 NFE加Guide LoRA的ComfyUI工作流，在RTX 5080、INT8、1.0至1.4MP条件下单图采样由16.4秒降至2.9秒，手部仍可能出错。",
-      "lang": "zh",
-      "source_url": "https://x.com/kefallrain/status/2135846736002445604",
-      "take_url": "https://take.hk/items/3y0qdrxa6yu4yrkrbpenkh9il/"
-    },
-    {
-      "id": "4gjk20i6l2v8v0s1bji64j5xo",
-      "published_date": "2026-12-24",
-      "title": "《The Viking Saga》第37部：Seedance 2.5制作",
-      "summary": "创作者voyzai发布维京传奇第37部，称以Seedance 2.5在Wivyai制作，Seedance出24帧、其余由Topaz完成。",
-      "lang": "zh",
-      "source_url": "https://x.com/voyzai/status/2135818301917798889",
-      "take_url": "https://take.hk/items/4gjk20i6l2v8v0s1bji64j5xo/"
-    },
-    {
-      "id": "4py5m4c3ncp813tp2io6v7iwp",
-      "published_date": "2026-12-24",
-      "title": "Runway发布Runway CLI，终端一条命令调用其API全部模型",
-      "summary": "据Runway官方账号与CLI文档，Runway于2026年12月23日发布Runway CLI，可经Homebrew、npm（@runwayml/cli）或独立二进制安装，在终端用一条runway generate命令调用Runway API上的视频、图像、音频与3D模型，包括Gen-4.5及合作方模型，并跟踪任务状态与积分消耗、把成片保存到本地。",
-      "lang": "zh",
-      "source_url": "https://superobserver.ai/story/runway-launches-runway-cli-terminal-api/",
-      "take_url": "https://take.hk/items/4py5m4c3ncp813tp2io6v7iwp/"
-    },
-    {
-      "id": "4sfy9quxqdo2d31g6iikbgcrl",
-      "published_date": "2026-12-24",
-      "title": "江户时代短片：新手一人讲述家乡英雄盐原太助",
-      "summary": "创作者damokuresupon发布江户时代题材短片，讲述家乡英雄盐原太助的一生，称自己是电影与AI新手、独立完成。",
-      "lang": "zh",
-      "source_url": "https://x.com/damokuresupon/status/2135871123019706617",
-      "take_url": "https://take.hk/items/4sfy9quxqdo2d31g6iikbgcrl/"
-    },
-    {
-      "id": "58iv0mksukid858gi26zr0iyk",
-      "published_date": "2026-12-24",
-      "title": "让Opus 5.6拍2027年的AI，它回到1927年伊斯坦布尔",
-      "summary": "创作者vibeeval称请Opus 5.6拍一部关于2027年AI的短片，结果回到1927年伊斯坦布尔，整片含音乐均由代码完成。",
-      "lang": "zh",
-      "source_url": "https://x.com/vibeeval/status/2135870451981414782",
-      "take_url": "https://take.hk/items/58iv0mksukid858gi26zr0iyk/"
-    },
-    {
-      "id": "5bj21wcezs6yfk1elcqq1ollg",
-      "published_date": "2026-12-24",
-      "title": "《Fantasmas de Buenos Aires》第19集：1877年蒸汽船爆炸重构",
-      "summary": "创作者nicolasmariar发布系列第19集，以AI重构1877年Fulminante号蒸汽船在Tigre外爆炸、无脸船夫夜渡的传说，提示词附于IG帖。",
-      "lang": "zh",
-      "source_url": "https://x.com/nicolasmariar/status/2135874277018579341",
-      "take_url": "https://take.hk/items/5bj21wcezs6yfk1elcqq1ollg/"
-    },
-    {
-      "id": "5duym8ndnkjhkwdkyl43gcvb2",
-      "published_date": "2026-12-24",
-      "title": "原创动画《AKANE》：Opus 5.6经Higgsfield MCP全程操作Anime Studio",
-      "summary": "创作者CHIBIKURO_QnQ称把动画制作全交给Claude Opus 5.6，经Higgsfield MCP操作Anime Studio完成脚本、分镜、角色背景设定、各镜生成与剪辑收尾，甚至做出下集预告。",
-      "lang": "zh",
-      "source_url": "https://x.com/CHIBIKURO_QnQ/status/2135874510201237843",
-      "take_url": "https://take.hk/items/5duym8ndnkjhkwdkyl43gcvb2/"
-    },
-    {
-      "id": "5gy5fkx042xp4ejs35acd6dni",
-      "published_date": "2026-12-24",
-      "title": "让Claude写条帖，它做了一部全代码圣诞电影",
-      "summary": "创作者NeuN0mad称请Opus 5.6看热门内容写新帖，结果得到雪镇、240多棵树、极光与一只猫的全代码圣诞电影，配乐为Shchedryk。",
-      "lang": "zh",
-      "source_url": "https://x.com/NeuN0mad/status/2135874232751944168",
-      "take_url": "https://take.hk/items/5gy5fkx042xp4ejs35acd6dni/"
-    },
-    {
-      "id": "5ypk03awwn7j0ic1uof85hk1i",
-      "published_date": "2026-12-24",
-      "title": "《Precious Cargo》：The Others Animated第5集",
-      "summary": "创作者gridzzle发布动画系列第5集《Precious Cargo》，称以Higgsfield的Anime Studio制作。",
-      "lang": "zh",
-      "source_url": "https://x.com/gridzzle/status/2135873735978520888",
-      "take_url": "https://take.hk/items/5ypk03awwn7j0ic1uof85hk1i/"
-    },
-    {
-      "id": "68mptqbai5p820l38nmm5tvzp",
-      "published_date": "2026-12-24",
-      "title": "GameAsset-Tex-4B：灰模道具在ComfyUI生成2K可检视贴图",
-      "summary": "作者称GameAsset-Tex-4B在本地ComfyUI工作流中为灰色3D道具生成2K贴图，完成多视角生成与UV烘焙，并提醒先查背面与接缝漂移。",
-      "lang": "zh",
-      "source_url": "https://x.com/cutetoxicguy/status/2135767401148915791",
-      "take_url": "https://take.hk/items/68mptqbai5p820l38nmm5tvzp/"
-    },
-    {
-      "id": "6aplvg2jto31gsl56uupeww16",
-      "published_date": "2026-12-24",
-      "title": "《For the Horde!》：Kling 4.5预览版作品",
-      "summary": "techhalla发布作品《For the Horde!》，注明由Kling 4.5预览版制作。",
-      "lang": "zh",
-      "source_url": "https://x.com/techhalla/status/2135773508332642633",
-      "take_url": "https://take.hk/items/6aplvg2jto31gsl56uupeww16/"
-    },
-    {
-      "id": "q0mjgshr8jhptpu7dy7auwk0y",
-      "published_date": "2026-12-24",
-      "title": "Lemo-Opuscar：一句话让AI写代码逐帧做动画短片，99种风格",
-      "summary": "帖中介绍GitHub项目Lemo-Opuscar，称其不用视频生成模型、由AI写代码逐帧绘制动画，已有99种风格分15大类，可装进Claude Code生成带旁白字幕的短片。",
-      "lang": "zh",
-      "source_url": "https://x.com/haoge6699/status/2135872579676066255",
-      "take_url": "https://take.hk/items/q0mjgshr8jhptpu7dy7auwk0y/"
-    },
-    {
-      "id": "urp68qbjzsd59kqagolsbypm1",
-      "published_date": "2026-12-24",
-      "title": "《HATCHED》：Grok加ElevenLabs的Flick短片竞赛参赛作",
-      "summary": "创作者PancreasTaxman发布参赛作《HATCHED》，以龙蛋与悬崖做AI自然纪录片尝试，称以Grok制作、ElevenLabs负责声音。",
-      "lang": "zh",
-      "source_url": "https://x.com/PancreasTaxman/status/2135866654055895531",
-      "take_url": "https://take.hk/items/urp68qbjzsd59kqagolsbypm1/"
-    },
-    {
-      "id": "122535wggvqdrj2hl91k0b8xc",
-      "published_date": "2026-12-23",
-      "title": "Key Points for Using Blender Clips as Video References: Shape Simplification and Camera-Synced Animation",
-      "summary": "Creator HBCoop shared key practices for Blender reference clips: keeping shapes simple, prioritizing position and scale over details, synchronizing camera and subject animation, and reusing the same reference image to l…",
-      "lang": "en",
-      "source_url": "https://x.com/HBCoop_/status/2135420503389253719",
-      "take_url": "https://take.hk/items/122535wggvqdrj2hl91k0b8xc/"
-    },
-    {
-      "id": "123szwzuow2h9j1squ9dqev23",
-      "published_date": "2026-12-23",
-      "title": "布鲁塞尔中欧电影节AI单元免费征集：18个名额各1000欧元，3月15日截止",
-      "summary": "据EUGFA于2026年12月23日简报，第9届布鲁塞尔中欧电影节AI电影与未来叙事单元已于2026年12月8日开放免费征集，截止为2027年3月15日23:59布鲁塞尔时间，设AI长片、AI短片、AI微短剧、AI动画与数字艺术等奖项共18个获奖名额、每个1000欧元，投稿须附AI制作声明说明主要工具与权利状况。",
-      "lang": "zh",
-      "source_url": "https://eugfa.org/briefing/eu-china-ai-film-call",
-      "take_url": "https://take.hk/items/123szwzuow2h9j1squ9dqev23/"
-    },
-    {
-      "id": "13lagw7oci6kq4fxc6g1f5dj4",
-      "published_date": "2026-12-23",
-      "title": "Opus 5.6加Blender与Higgsfield：一条提示词生成十支超写实宇宙舰队",
-      "summary": "创作者0xMovez称以Opus 5.6加Blender与Higgsfield GPU，一条提示词生成十支超写实宇宙舰队，并公开把Opus 5.6搭成3D工作室的配置方法：给每个智能体分配单一职责。",
-      "lang": "zh",
-      "source_url": "https://x.com/0xMovez/status/2135472746620465174",
-      "take_url": "https://take.hk/items/13lagw7oci6kq4fxc6g1f5dj4/"
-    },
-    {
-      "id": "13v5q2o2dmxfkgqqnpsqtcos8",
-      "published_date": "2026-12-23",
-      "title": "Google Announces Japanese Creative Partnerships: TBS VIVANT Uses Veo, Tokyo University of the Arts Uses Gemini and Lyria",
-      "summary": "Google officially stated on December 23 that through 2026, it is partnering with Japanese film and television, art education, gaming, and museums, with TBS using generative media AI including Veo in the series and movie…",
-      "lang": "en",
-      "source_url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
-      "take_url": "https://take.hk/items/13v5q2o2dmxfkgqqnpsqtcos8/"
-    },
-    {
-      "id": "13volc1w5tj2hape6ino4f5g4",
-      "published_date": "2026-12-23",
-      "title": "MiniMax H3 Two-Person Dialogue Workflow v0.18: RefMix Voice Separation",
-      "summary": "The post introduces the RefMix method in Stubelius Ultimate H3 v0.18, packing characters, styles, scenes, props, and their respective voices into a single file to solve mixed-audio issues in two-person dialogues.",
-      "lang": "en",
-      "source_url": "https://x.com/MiniH3Prompt/status/2135646348695548359",
-      "take_url": "https://take.hk/items/13volc1w5tj2hape6ino4f5g4/"
-    },
-    {
-      "id": "14ldfdjzb1f77tjyctu72u5fj",
-      "published_date": "2026-12-23",
-      "title": "榆林首部AI仿真人文旅短剧冬至上线，无真人演员无实景搭景",
-      "summary": "剧短短2026年12月23日报道引上游新闻称，由榆林市榆阳区委宣传部出品的AI仿真人文旅短剧于12月22日冬至上线，为榆林首部同类作品，全片无真人演员、无实景搭景，以AI生成画面重建古城街巷，第一集于22日晚8时在榆阳传媒中心视频号与抖音账号播出。",
-      "lang": "zh",
-      "source_url": "https://www.juduanduan.com/2026/1223/9981.shtml",
-      "take_url": "https://take.hk/items/14ldfdjzb1f77tjyctu72u5fj/"
-    },
-    {
-      "id": "1950z1sb8tulbutnlrpwtjvh6",
-      "published_date": "2026-12-23",
-      "title": "《CHEATING ON THE EXAM》：Kling 4.5 成片后用 Opus 5.6 修帧",
-      "summary": "创作者称短片《CHEATING ON THE EXAM》以 Kling 4.5 制作，再用 Opus 5.6 修复帧并加入动态设计，经 Krea 完成。",
-      "lang": "zh",
-      "source_url": "https://x.com/0xInk_/status/2135711812813553731",
-      "take_url": "https://take.hk/items/1950z1sb8tulbutnlrpwtjvh6/"
-    },
-    {
-      "id": "19gauws7i2gtym4walpkqu08f",
-      "published_date": "2026-12-23",
-      "title": "Three-Model Production Pipeline After Blender Grayboxing: Seaplane Scene Workflow",
-      "summary": "HBCoop_ shared a workflow of first blocking out a seaplane scene with simple gray shapes in Blender, then transforming them into final shots using Seedance 2.5, Happy Wan, and Kling 4.5.",
-      "lang": "en",
-      "source_url": "https://x.com/HBCoop_/status/2135420462322815295",
-      "take_url": "https://take.hk/items/19gauws7i2gtym4walpkqu08f/"
-    },
-    {
-      "id": "1ei3djygrzoc1j4ipmnekywjg",
-      "published_date": "2026-12-23",
-      "title": "The Fall of Lioumiris: Original Music AI Short",
-      "summary": "TianjinXiin released the short film Lioumiris and its downfall, noting that it was produced with AI and featured their own original music.",
-      "lang": "en",
-      "source_url": "https://x.com/TianjinXiin/status/2135483162918895754",
-      "take_url": "https://take.hk/items/1ei3djygrzoc1j4ipmnekywjg/"
-    },
-    {
-      "id": "1ff4dtqzyzwkeb3p3enlyljub",
-      "published_date": "2026-12-23",
-      "title": "动漫改真人版：Opus 5.6以原作为参考用Kling 4.5逐镜重建",
-      "summary": "作者称其用Claude Opus 5.6加Higgsfield MCP、以原动漫为参考，用Kling 4.5逐镜重建了真人版，并称只用了两条简单提示词。",
-      "lang": "zh",
-      "source_url": "https://x.com/adilinthewild/status/2135760356496589156",
-      "take_url": "https://take.hk/items/1ff4dtqzyzwkeb3p3enlyljub/"
-    },
-    {
-      "id": "1gjgmlada126d5gicd77ul6rq",
-      "published_date": "2026-12-23",
-      "title": "AI Toolkit Adds Automagic v5: Adaptive Learning Rate Optimizer",
-      "summary": "The author of AI Toolkit announced the release of Automagic v5, an optimizer that automatically adjusts and decays the learning rate as the model learns, suitable for LoRA, fine-tuning, and pre-training.",
-      "lang": "en",
-      "source_url": "https://x.com/ostrisai/status/2135565631839936595",
-      "take_url": "https://take.hk/items/1gjgmlada126d5gicd77ul6rq/"
-    },
-    {
-      "id": "1h9puxvyswsverw4g1s0gnlvm",
-      "published_date": "2026-12-23",
-      "title": "Claude Artifacts Adds Camera and Microphone Support: Applications Driven by Motion and Sound",
-      "summary": "The post states that Claude Artifacts now supports cameras and microphones, capable of capturing motion, responding to sound, and creating applications that react to music, illustrated by a motion-controlled 3D skiing g…",
-      "lang": "en",
-      "source_url": "https://x.com/xiaohu/status/2135609648501919862",
-      "take_url": "https://take.hk/items/1h9puxvyswsverw4g1s0gnlvm/"
-    },
-    {
-      "id": "1hrqcq98x535eri83ey8w88gl",
-      "published_date": "2026-12-23",
-      "title": "New Ukrainian Streaming Platform Virus Dedicated to AI Films with 14-Day Response Policy",
-      "summary": "Mediasat reported that the Ukrainian streaming platform Virus, registered on December 22, focuses exclusively on AI-generated films.",
-      "lang": "en",
-      "source_url": "https://mediasat.info/en/2026/12/22/new-ukrainian-streaming-platform-virus-shows-ai-made-films/",
-      "take_url": "https://take.hk/items/1hrqcq98x535eri83ey8w88gl/"
-    },
-    {
-      "id": "1i5com6yk7gzmhgj7a5ffolam",
-      "published_date": "2026-12-23",
-      "title": "Christmas Studio Portraits from a Single T-Shirt Photo: Three ComfyUI Methods with Workflows and Prompts",
-      "summary": "The author claims that a single ordinary T-shirt photo can generate Christmas studio portraits with the same face in different outfits on a local computer, having tested three methods in ComfyUI and published the workfl…",
-      "lang": "en",
-      "source_url": "https://x.com/JanRT111/status/2135561302441394411",
-      "take_url": "https://take.hk/items/1i5com6yk7gzmhgj7a5ffolam/"
-    },
-    {
-      "id": "1mwsrpdvd1s7650iwxy4avqfw",
-      "published_date": "2026-12-23",
-      "title": "Codex Calls Higgsfield MCP for Complete Video Production: AI Agent from Idea to Final Cut",
-      "summary": "The author reported using Codex to call Higgsfield MCP, enabling an AI agent to build a complete video from an idea, and mentioned that GPT-6.3 Astra can now directly understand video and music.",
-      "lang": "en",
-      "source_url": "https://x.com/ShiLi123262/status/2135600158654030159",
-      "take_url": "https://take.hk/items/1mwsrpdvd1s7650iwxy4avqfw/"
-    },
-    {
-      "id": "1ptyba29x8swa9497zxsq6xkc",
-      "published_date": "2026-12-23",
-      "title": "Kling 4.5 Ghost Image Gun-Kata Motorcycle Chase",
-      "summary": "The creator published an animated clip featuring ghost image gun-kata and a motorcycle chase made with Kling 4.5, tagged with TapNow.",
-      "lang": "en",
-      "source_url": "https://x.com/yachimat_manga/status/2135701921604460756",
-      "take_url": "https://take.hk/items/1ptyba29x8swa9497zxsq6xkc/"
-    },
-    {
-      "id": "1rcd1ft5ipzbc9me8pdy0z06a",
-      "published_date": "2026-12-23",
-      "title": "公开画布可直接复制参考图排法：Casting Studio加Nano Banana 3加HappyWan Prime",
-      "summary": "作者称其使用的画布保持公开，主角设定用Casting Studio，三视图、换装与房间光线用Nano Banana 3，视频用HappyWan Prime，参考图排列方式可复制试用。",
-      "lang": "zh",
-      "source_url": "https://x.com/KanaWorks_AI/status/2135612030640132124",
-      "take_url": "https://take.hk/items/1rcd1ft5ipzbc9me8pdy0z06a/"
-    },
-    {
-      "id": "1vt5p3jaqbqf453p6ms9r100d",
-      "published_date": "2026-12-23",
-      "title": "AI Animated Film The Danjia Legend Released Online: 105 Minutes, Over 2,300 Storyboards",
-      "summary": "According to Bau Magazine reports on December 23, 2026, the Dongguan AI animated film The Danjia Legend has been simultaneously released on Tencent Video, Youku, iQiyi, and Bilibili.",
-      "lang": "en",
-      "source_url": "https://bau.com.hk/web/article/1585327216971313152/web/content_1585327216971313152.html",
-      "take_url": "https://take.hk/items/1vt5p3jaqbqf453p6ms9r100d/"
-    },
-    {
-      "id": "1vv3g113s30gqsu3h9zi52yiv",
-      "published_date": "2026-12-23",
-      "title": "Pruna's Qwen-Image-2.1 Outpainting LoRA: Fills Gray Canvas Only, 6 Steps Without CFG",
-      "summary": "The post introduces Pruna's Qwen-Image-2.1 outpainting LoRA, which only fills a gray canvas without scaling down the original image, generating in 6 steps without CFG, with a ComfyUI workflow included, released early un…",
-      "lang": "en",
-      "source_url": "https://x.com/NO8D_2026/status/2135552230958715198",
-      "take_url": "https://take.hk/items/1vv3g113s30gqsu3h9zi52yiv/"
-    },
-    {
-      "id": "1wpnlt3cxkcsms6xc0nwv9bbd",
-      "published_date": "2026-12-23",
-      "title": "'VOO-kun and Christmas' Episode 4: Generated with Kling 4.5 Preview",
-      "summary": "The creator releases the fourth episode of the Christmas short series, stating it was generated using Kling 4.5 preview, and notes that all episodes can be watched in any order.",
-      "lang": "en",
-      "source_url": "https://x.com/craftcapitallab/status/2135661715433877854",
-      "take_url": "https://take.hk/items/1wpnlt3cxkcsms6xc0nwv9bbd/"
-    },
-    {
-      "id": "1x94dt70uh1i7cc7rzoc63u65",
-      "published_date": "2026-12-23",
-      "title": "《Bay 47》：Jeremiah Daws导演，Voyager制作",
-      "summary": "帖文发布短片《Bay 47》，注明由Jeremiah Daws导演、用Voyager制作，剧情为飞机坠湖后主角改骑摩托。",
-      "lang": "zh",
-      "source_url": "https://x.com/JoshDaws/status/2135458487723532369",
-      "take_url": "https://take.hk/items/1x94dt70uh1i7cc7rzoc63u65/"
-    },
-    {
-      "id": "1xjsr7f7gixtwjudt1x2emspc",
-      "published_date": "2026-12-23",
-      "title": "Alibaba Happy Oyster 1.5 Launches on fal: Single Image Generates Interactive World",
-      "summary": "fal announced that Happy Oyster 1.5 is now live, allowing users to generate interactive worlds that respond in real-time to movement, camera angles, and actions from a single image and text prompt, with support for real…",
-      "lang": "en",
-      "source_url": "https://x.com/fal/status/2135475766204715304",
-      "take_url": "https://take.hk/items/1xjsr7f7gixtwjudt1x2emspc/"
-    },
-    {
-      "id": "20i961dbja30uh20e8u8i909q",
-      "published_date": "2026-12-23",
-      "title": "《UMBRA》：5分钟电影感短片，全部由GPT-Ada写的代码完成",
-      "summary": "fal官方称《UMBRA》是一支5分钟电影感短片，全部由OpenAI Voyager的GPT-Ada所写代码完成，参考图、视频与音频经fal MCP生成。",
-      "lang": "zh",
-      "source_url": "https://x.com/fal/status/2135457121202294999",
-      "take_url": "https://take.hk/items/20i961dbja30uh20e8u8i909q/"
-    },
-    {
-      "id": "224jnexcxl3rxzd4gtx5lak9s",
-      "published_date": "2026-12-23",
-      "title": "把动漫重制为真人版：Opus 5.6加Kling 4.5，从漫画分镜起步",
-      "summary": "作者称其把一部动漫重制为真人版，使用Claude Opus 5.6与Higgsfield上的Kling 4.5，并称起点只是几格漫画分镜。",
-      "lang": "zh",
-      "source_url": "https://x.com/axultan/status/2135761310470242695",
-      "take_url": "https://take.hk/items/224jnexcxl3rxzd4gtx5lak9s/"
-    },
-    {
-      "id": "23a5gdv0y7s7wq5ingn7bay4n",
-      "published_date": "2026-12-23",
-      "title": "Luma Build Launches Timeline Editor (Beta)",
-      "summary": "Luma announced that the Timeline Editor has launched on Luma Build, enabling users to edit generated assets, add audio and subtitles, and color grade within the canvas, with agent-assisted shot extension and repair.",
-      "lang": "en",
-      "source_url": "https://x.com/LumaLabsAI/status/2135476258163347806",
-      "take_url": "https://take.hk/items/23a5gdv0y7s7wq5ingn7bay4n/"
-    },
-    {
-      "id": "24miprorh51ir2c69mq1k7mh7",
-      "published_date": "2026-12-23",
-      "title": "Autodesk Flow Studio Update: Simple View and Mobile View Released",
-      "summary": "Autodesk Flow Studio updated on December 23, 2026, adding the Simple View generation interface and Mobile View project browsing.",
-      "lang": "en",
-      "source_url": "https://help.wondersuite.app/release-notes/",
-      "take_url": "https://take.hk/items/24miprorh51ir2c69mq1k7mh7/"
-    },
-    {
-      "id": "25o2jc2xrzn9nj7g339cideis",
-      "published_date": "2026-12-23",
-      "title": "mannequin-master: Converting Live-Action Footage to Red Mannequin Geometry for Action Reference",
-      "summary": "The post introduces the open-source tool DASungta/mannequin-master, which converts live-action footage into red mannequin geometry on a white background, complete with shot segmentation and hard-cut scripts.",
-      "lang": "en",
-      "source_url": "https://x.com/fngly343149/status/2135650094867513585",
-      "take_url": "https://take.hk/items/25o2jc2xrzn9nj7g339cideis/"
-    },
-    {
-      "id": "26pk3kd51wcmosdgocfepqcww",
-      "published_date": "2026-12-23",
-      "title": "《A Film coded by Opus 5.6》：Blender加Higgsfield配音",
-      "summary": "作者发布短片《A Film coded by Opus 5.6》，称画面在Blender中以代码完成、配音由Higgsfield生成。",
-      "lang": "zh",
-      "source_url": "https://x.com/chetaslua/status/2135766192828854367",
-      "take_url": "https://take.hk/items/26pk3kd51wcmosdgocfepqcww/"
-    },
-    {
-      "id": "29bd0xiiravbqrdbyrmzrechw",
-      "published_date": "2026-12-23",
-      "title": "SnapRef v4 Released: Multi-Character Reference in Same Scene and Cross-Style Appearance Transfer",
-      "summary": "A post states that SnapRef v4, built for MOSS-Image Base, supports multi-character reference in the same scene, style-independent character appearance transfer, and cross-image combination, complete with FP8 weights and…",
-      "lang": "en",
-      "source_url": "https://x.com/MOSSAIFans/status/2135585578196537487",
-      "take_url": "https://take.hk/items/29bd0xiiravbqrdbyrmzrechw/"
-    },
-    {
-      "id": "2a14uilwqzaf5p82ohnm4j9f5",
-      "published_date": "2026-12-23",
-      "title": "Zuanfilm Emulsion Released: Latent Space Photographic Rendering System Supports Multiple Image Models",
-      "summary": "The post introduces Zuanfilm Emulsion as a latent space photographic rendering system supporting multiple models including Moss/Kromoss BF16, MiniMax H3 Image, Ideogram 4.6, and Qwen Image 2.1, with a provided link.",
-      "lang": "en",
-      "source_url": "https://x.com/SD_Tutorial/status/2135443468671738346",
-      "take_url": "https://take.hk/items/2a14uilwqzaf5p82ohnm4j9f5/"
-    },
-    {
-      "id": "2alptm18ffo8hu41rv0cqz2jp",
-      "published_date": "2026-12-23",
-      "title": "Economic Information Daily Statistics: At Least 8 Well-Known Video Models Updated in December",
-      "summary": "Economic Information Daily reported on December 23 that as of December 22, at least 8 well-known video models released December version updates, including Seedance 2.6, HappyWan, and Kling 4.5 Preview.",
-      "lang": "en",
-      "source_url": "http://www.jjckb.cn/20261223/fab3559620db42e484ec1203636d25ad/c.html",
-      "take_url": "https://take.hk/items/2alptm18ffo8hu41rv0cqz2jp/"
-    },
-    {
-      "id": "2bltxwayhlmeoubfreomu5lcl",
-      "published_date": "2026-12-23",
-      "title": "The Fall of the Anti-Angel: Kling 4.5 Paired with SeedAudio 1.5 Sound Effects and Music",
-      "summary": "Creator yachimat_manga produced an angel fall short film using Kling 4.5, sharing a workflow of stitching video first and then regenerating sound effects and music via SeedAudio 1.5.",
-      "lang": "en",
-      "source_url": "https://x.com/yachimat_manga/status/2135495092387357027",
-      "take_url": "https://take.hk/items/2bltxwayhlmeoubfreomu5lcl/"
-    },
-    {
-      "id": "2c8ivarxmt3of7s7c07ngxm91",
-      "published_date": "2026-12-23",
-      "title": "《Cinderella lost a boot at midnight》第一集：原创歌曲 AI 短片",
-      "summary": "创作者发布 AI 短片三部曲第一集，含原创歌曲《If the Boot Fits》，以 SolGrid 制作。",
-      "lang": "zh",
-      "source_url": "https://x.com/Shawnbysolgrid/status/2135719948878266585",
-      "take_url": "https://take.hk/items/2c8ivarxmt3of7s7c07ngxm91/"
-    },
-    {
-      "id": "2gfjrt8tlxtvjydlp8joi67ju",
-      "published_date": "2026-12-23",
-      "title": "指尖一响回到那间教室：Seedream 5.5 乘 Seedance 2.0",
-      "summary": "创作者发布以 Seedream 5.5 与 Seedance 2.0 制作的教室题材短片。",
-      "lang": "zh",
-      "source_url": "https://x.com/wakawakkachan/status/2135721626914471997",
-      "take_url": "https://take.hk/items/2gfjrt8tlxtvjydlp8joi67ju/"
-    },
-    {
-      "id": "2h52la1mg06gsjndf8ikgkqn3",
-      "published_date": "2026-12-23",
-      "title": "30-Second San Francisco Skateboard Chase: Full Prompts Revealed for Seedance 2.6",
-      "summary": "The creator generated a 30-second skateboard short film on OpenArt using Seedance 2.6, featuring a girl navigating San Francisco streets and leaping over parked vintage cars, with the complete prompts shared in the post.",
+      "id": "6489w99cnr1xd93od4c3mciui",
+      "published_date": "2026-12-25",
+      "title": "\"The Dead Prefer Fiction\": A 47-Second AI Horror Short",
+      "summary": "The original post states that the 47-second AI horror short film \"The Dead Prefer Fiction\" was created using Runway, featuring a hook centered on why a man on a train chooses to sit opposite a stranger.",
       "lang": "en",
-      "source_url": "https://x.com/SimplyAnnisa/status/2135601989421605163",
-      "take_url": "https://take.hk/items/2h52la1mg06gsjndf8ikgkqn3/"
+      "source_url": "https://x.com/ravivyas22/status/2136326131313787199",
+      "take_url": "https://take.hk/items/6489w99cnr1xd93od4c3mciui/"
     },
     {
-      "id": "2hbnj333kvzeduf9054bx820c",
-      "published_date": "2026-12-23",
-      "title": "全动画3D短片：7100万个三角面与7570万个模拟水粒子",
-      "summary": "Higgsfield官方称其让Claude Opus 5.6使用Higgsfield MCP与Blender，做出一支全动画3D短片，含7100万个三角面与7570万个模拟水粒子。",
-      "lang": "zh",
-      "source_url": "https://x.com/higgsfield_ai/status/2135491458736263184",
-      "take_url": "https://take.hk/items/2hbnj333kvzeduf9054bx820c/"
-    },
-    {
-      "id": "2ho0pqyi7ntifeii6fjk8b7g1",
-      "published_date": "2026-12-23",
-      "title": "Topview Japan Year-End and New Year AI Video Challenge: Up to 450 Credits, Deadline January 5",
-      "summary": "Topview Japan has officially launched its Year-End and New Year AI Video Challenge with themes including holiday memories and New Year resolutions.",
-      "lang": "en",
-      "source_url": "https://x.com/TopviewAIJP/status/2135581337449005149",
-      "take_url": "https://take.hk/items/2ho0pqyi7ntifeii6fjk8b7g1/"
-    },
-    {
-      "id": "2i1jztnvwrj92ynw35czpl06y",
-      "published_date": "2026-12-23",
-      "title": "Arena: Seedance 2.6 Ranks 2nd Across Three Video Leaderboards",
-      "summary": "Arena reported that Dreamina Seedance 2.6 ranked 2nd across text-to-video, image-to-video, and video editing leaderboards, scoring 1487 in text-to-video (per Arena data).",
-      "lang": "en",
-      "source_url": "https://x.com/arena/status/2135497836364218622",
-      "take_url": "https://take.hk/items/2i1jztnvwrj92ynw35czpl06y/"
-    },
-    {
-      "id": "2izdhh82k9m98bfsbi8near01",
-      "published_date": "2026-12-23",
-      "title": "20-Second Dark Fantasy: A Single-Shot Duel Generated Entirely Through Code",
-      "summary": "The creator showcases a 20-second dark fantasy clip generated in a single pass using pure code on Higgsfield Arena, and releases the prompts used.",
-      "lang": "en",
-      "source_url": "https://x.com/chetaslua/status/2135664724532416767",
-      "take_url": "https://take.hk/items/2izdhh82k9m98bfsbi8near01/"
-    },
-    {
-      "id": "2j8n0x07jj17n63smhoc0ms02",
-      "published_date": "2026-12-23",
-      "title": "Vivix A1.2 Enters Private Beta: Real-Time Interactive Characters Capable of Full-Body Performance and Room Object Interaction",
-      "summary": "HBCoop_ stated that Vivix has opened private testing for A1.2.",
-      "lang": "en",
-      "source_url": "https://x.com/HBCoop_/status/2135414354694885596",
-      "take_url": "https://take.hk/items/2j8n0x07jj17n63smhoc0ms02/"
-    },
-    {
-      "id": "2k78zlif6326zfaeycemnuhmf",
-      "published_date": "2026-12-23",
-      "title": "Variety：Lionsgate用AI为《Michael》重配二十余个镜头对白",
-      "summary": "Variety报道称Lionsgate在《Michael》第三幕改版后，委托AI公司Flawless用AI重新配音二十余个镜头并与现有画面同步新对白。",
-      "lang": "zh",
-      "source_url": "https://x.com/Variety/status/2135479030056907051",
-      "take_url": "https://take.hk/items/2k78zlif6326zfaeycemnuhmf/"
-    },
-    {
-      "id": "2mjevvaci6hghbq5o9pjbga6m",
-      "published_date": "2026-12-23",
-      "title": "Pure-Code 54-Second Commercial: Self-Written Rendering Engine with Music Also in Code",
-      "summary": "BubbleBrain stated that they created a 54-second commercial purely in code using Opus 5.6, writing a custom C++ and Metal rendering engine with no footage, no 3D software, and no AI video generator.",
-      "lang": "en",
-      "source_url": "https://x.com/BubbleBrain/status/2135510788542751095",
-      "take_url": "https://take.hk/items/2mjevvaci6hghbq5o9pjbga6m/"
-    },
-    {
-      "id": "2r3q8p1fuh785k26akjefuqig",
-      "published_date": "2026-12-23",
-      "title": "Behind the Scenes of Hausa AI Short Film: Creator Shares Production Process of Kano-Themed Experiment",
-      "summary": "The creator shared the behind-the-scenes of an AI film experiment themed around Kano and Hausa-language narration, including a video of the production process in the post.",
-      "lang": "en",
-      "source_url": "https://x.com/Malamiromba/status/2135631491673780537",
-      "take_url": "https://take.hk/items/2r3q8p1fuh785k26akjefuqig/"
-    },
-    {
-      "id": "2t9616q5c2w6oqnoswq36vprp",
-      "published_date": "2026-12-23",
-      "title": "CapCut Video Studio上线Seedance 2.6：主推连续跟踪镜头",
-      "summary": "CapCut官方演示用Seedance 2.6在CapCut Video Studio制作连续跟踪镜头，并公布该模型已在该工具内提供。",
-      "lang": "zh",
-      "source_url": "https://x.com/capcutapp/status/2135765405486694628",
-      "take_url": "https://take.hk/items/2t9616q5c2w6oqnoswq36vprp/"
-    },
-    {
-      "id": "2tfudvadqamjhp6kl8zt3zpyt",
-      "published_date": "2026-12-23",
-      "title": "No Plugin Purchase Required: Using Opus 5.6 to Create Effects for Blender Scenes",
-      "summary": "Creators showcase Blender scene visual effects made with Opus 5.6, stating they can achieve sufficient effects without buying plugins, while honestly admitting minor quality flaws in certain areas.",
-      "lang": "en",
-      "source_url": "https://x.com/Yokohara_h/status/2135714112487449044",
-      "take_url": "https://take.hk/items/2tfudvadqamjhp6kl8zt3zpyt/"
-    },
-    {
-      "id": "2tzw5khs3k90bzhpnsvyy9kll",
-      "published_date": "2026-12-23",
-      "title": "Tripo Onstage大使计划开放申请：最高5000美元活动经费",
-      "summary": "Tripo官方称Onstage Ambassador Program开放申请，邀请全球社区领袖、教育者与活动组织者举办本地AI 3D工作坊与活动，活动经费最高5000美元。",
-      "lang": "zh",
-      "source_url": "https://x.com/tripoai/status/2135752302871068932",
-      "take_url": "https://take.hk/items/2tzw5khs3k90bzhpnsvyy9kll/"
-    },
-    {
-      "id": "2vf5xpkm3dhalb0wjmoeakd8p",
-      "published_date": "2026-12-23",
-      "title": "'How Stars Are Born': Frame-by-Frame Code Drawing and Particle Gravity Simulation",
-      "summary": "The creator states that the short film was completed using Claude Opus 5.6 and ElevenLabs without stock video or AI video tools, featuring frame-by-frame rendering via code and 17.7 million particle gravity simulations.",
-      "lang": "en",
-      "source_url": "https://x.com/VarunChopr17597/status/2135680383685632461",
-      "take_url": "https://take.hk/items/2vf5xpkm3dhalb0wjmoeakd8p/"
-    },
-    {
-      "id": "2xs73yrz4i0st8lt481nlccpm",
-      "published_date": "2026-12-23",
-      "title": "Father-Daughter 3D Animated Short: Created with CapCut and Full Prompts Included",
-      "summary": "The creator published a father-daughter themed 3D animated short made with CapCut, featuring complete prompts and maintaining consistent character appearances throughout.",
-      "lang": "en",
-      "source_url": "https://x.com/Ammyjonesklgo/status/2135583774876582087",
-      "take_url": "https://take.hk/items/2xs73yrz4i0st8lt481nlccpm/"
-    },
-    {
-      "id": "2y64o3ba1j14yvbvx6f562l48",
-      "published_date": "2026-12-23",
-      "title": "SGLang v1.0.1 Released: Added Support for Vidu S3, Ideogram 4.6, and More Models",
-      "summary": "The post states that SGLang v1.0.1 is a major update containing 2,256 pull requests, adding models such as Qwen4-35B-A3B, Vidu S3, and Ideogram 4.6, and reminds users to check driver and CUDA versions before upgrading.",
-      "lang": "en",
-      "source_url": "https://x.com/UPD000/status/2135617480102179181",
-      "take_url": "https://take.hk/items/2y64o3ba1j14yvbvx6f562l48/"
-    },
-    {
-      "id": "35tl13fz6k568sb36320aqb2c",
-      "published_date": "2026-12-23",
-      "title": "Feeding a Story Concept to Opus 5.6 for End-to-End Editing via Anime Studio",
-      "summary": "The creator fed a story concept to Claude Opus 5.6, which handled end-to-end animation production from scene generation to final editing via Anime Studio connected through Higgsfield MCP, with the original post receivin…",
-      "lang": "en",
-      "source_url": "https://x.com/madmadhere/status/2135499280924422649",
-      "take_url": "https://take.hk/items/35tl13fz6k568sb36320aqb2c/"
-    },
-    {
-      "id": "36fp6m9k2c4rt5lspp5aze5dn",
-      "published_date": "2026-12-23",
-      "title": "Suno Web App Integrates Five Video Models: Seedance 2.6 and Kling 4.5 Included",
-      "summary": "Suno announced that users can now directly use HappyWan, Seedance 2.5, Seedance 2.6, Kling 4.5, and Muse Video 2 on its web platform.",
-      "lang": "en",
-      "source_url": "https://x.com/suno/status/2135434314229919990",
-      "take_url": "https://take.hk/items/36fp6m9k2c4rt5lspp5aze5dn/"
-    },
-    {
-      "id": "36vytcsad3l5zfjytc1keq0ny",
-      "published_date": "2026-12-23",
-      "title": "6分钟动漫两天做成：作者称Higgsfield积分约45美元",
-      "summary": "作者称其在Higgsfield用约45美元积分、两天做成一部6分钟动漫，Claude Code协助剧本与打斗场景规划，配乐为Rob Dougan的《Clubbed to Death》。",
-      "lang": "zh",
-      "source_url": "https://x.com/0xMurkMindz/status/2135743417128714505",
-      "take_url": "https://take.hk/items/36vytcsad3l5zfjytc1keq0ny/"
-    },
-    {
-      "id": "38nq54b7k0b1owahdddy3eabh",
-      "published_date": "2026-12-23",
-      "title": "Ciwen TV One-Stop AI Film and Television Creation Platform Released: Five Modules Cover Script to Final Cut",
-      "summary": "Ciwen Media released the Ciwen TV one-stop AI film and television creation platform in Beijing on December 22, 2026.",
-      "lang": "en",
-      "source_url": "https://field.10jqka.com.cn/20261223/c683177515.shtml",
-      "take_url": "https://take.hk/items/38nq54b7k0b1owahdddy3eabh/"
-    },
-    {
-      "id": "3azv55gmznqvellwhxgqol0ma",
-      "published_date": "2026-12-23",
-      "title": "Comfy for Unreal v0.3.0发布：ComfyUI工作流在Unreal编辑器内生成资产",
-      "summary": "据Comfy官方博客2026年12月22日发布，Comfy for Unreal v0.3.0可在Unreal Engine 5.9编辑器内运行ComfyUI工作流，产出可直接使用的纹理、材质实例、声音与静态网格，并可搭配开放权重PBR材质模型Comfy Tatami把提示词或照片变成网格材质。",
-      "lang": "zh",
-      "source_url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
-      "take_url": "https://take.hk/items/3azv55gmznqvellwhxgqol0ma/"
-    },
-    {
-      "id": "3bddzpssjpk2gqn3h1cfn0m55",
-      "published_date": "2026-12-23",
-      "title": "Nigerian Christmas Animated Short: Warmth and Chaos of Going Home for the Holidays",
-      "summary": "Debbie_favy released a Christmas animated short inspired by the warmth, humor, and lively atmosphere of celebrating Christmas back home in Nigeria.",
-      "lang": "en",
-      "source_url": "https://x.com/Debbie_favy/status/2135493690986541440",
-      "take_url": "https://take.hk/items/3bddzpssjpk2gqn3h1cfn0m55/"
-    },
-    {
-      "id": "3c42x8puf79pntpxptysy9dbd",
-      "published_date": "2026-12-23",
-      "title": "动画导演德野悠二称若持续用AI改编未动画化漫画将停做动画",
-      "summary": "帖文转述《咒术回战》《海贼王》分集导演德野悠二的表态，称请勿用AI动画化原作漫画尚未动画化的部分，否则其将不再制作动画。",
-      "lang": "zh",
-      "source_url": "https://x.com/AnimeTokki/status/2135662543490425225",
-      "take_url": "https://take.hk/items/3c42x8puf79pntpxptysy9dbd/"
-    },
-    {
-      "id": "3dtznsq3eyxx2norzvfp9w2i2",
-      "published_date": "2026-12-23",
-      "title": "Rebuilding the Pope-Leighey House Using 6 Archive Photos and a Floor Plan via Opus 5.6",
-      "summary": "madmadhere reported testing Claude Opus 5.6 for spatial reasoning using six archival photos and a 1964 floor plan.",
-      "lang": "en",
-      "source_url": "https://x.com/madmadhere/status/2135414324382593350",
-      "take_url": "https://take.hk/items/3dtznsq3eyxx2norzvfp9w2i2/"
-    },
-    {
-      "id": "3em6sdvm7gb1wq612r2jh3lcz",
-      "published_date": "2026-12-23",
-      "title": "《Thin Ice》：用Kling 4.5长生成逐场搭建故事",
-      "summary": "作者发布《Thin Ice》，称其用Kling 4.5的较长生成逐场搭建故事，每段生成自带摄影机切镜，便于后期剪辑。",
-      "lang": "zh",
-      "source_url": "https://x.com/HBCoop_/status/2135752890845421993",
-      "take_url": "https://take.hk/items/3em6sdvm7gb1wq612r2jh3lcz/"
-    },
-    {
-      "id": "3fmushj1wtll3vmn18qex8whl",
-      "published_date": "2026-12-23",
-      "title": "Seedance 2.6 Deep-Fry Basket Test: Oil Droplets and Metal Mesh Details",
-      "summary": "A creator tested Seedance 2.6 using a commercial deep-fry basket shot, breaking down details such as falling oil droplets, the metal mesh, and food clarity.",
-      "lang": "en",
-      "source_url": "https://x.com/CharaspowerAI/status/2135657855004922182",
-      "take_url": "https://take.hk/items/3fmushj1wtll3vmn18qex8whl/"
-    },
-    {
-      "id": "3g5humf5svu38mrj2jfqu2xyx",
-      "published_date": "2026-12-23",
-      "title": "Opus 5.6 and UE 5.9 Produce Camera Car Chase Scene",
-      "summary": "Creator mattworkman created a playable camera car chase scene using Claude Opus 5.6 and UE 5.9, outputting the final video via Movie Render Queue.",
-      "lang": "en",
-      "source_url": "https://x.com/mattworkman/status/2135437239286915432",
-      "take_url": "https://take.hk/items/3g5humf5svu38mrj2jfqu2xyx/"
-    },
-    {
-      "id": "3h2j1a9j9i6rtsjtb5ceh7tlk",
-      "published_date": "2026-12-23",
-      "title": "'THE FROST SWAN' 30-Second AI Fairy Tale: Produced with Seedance 2.6",
-      "summary": "VellHQ released the 30-second AI fairy tale 'THE FROST SWAN', produced with Seedance 2.6, telling the story of frost flowers on a window, a swan, and a departing flock of geese.",
-      "lang": "en",
-      "source_url": "https://x.com/VellHQ/status/2135501691696947705",
-      "take_url": "https://take.hk/items/3h2j1a9j9i6rtsjtb5ceh7tlk/"
-    },
-    {
-      "id": "3hp37c3407900ucgvy9l4mz5d",
-      "published_date": "2026-12-23",
-      "title": "一兽，一骑，破万军：AI战争场面短片",
-      "summary": "创作者BtcK241918发布AI短片，题为一兽、一骑、破万军，一头巨兽与一名骑手独对整支军队。",
-      "lang": "zh",
-      "source_url": "https://x.com/BtcK241918/status/2135686113234931754",
-      "take_url": "https://take.hk/items/3hp37c3407900ucgvy9l4mz5d/"
-    },
-    {
-      "id": "3i22036ho3y2let2x40sg2u3n",
-      "published_date": "2026-12-23",
-      "title": "Parrot Rings Doorbell to Tease Dog: Muse 2 Mobile-Style Short Film and Prompts",
-      "summary": "Creator azed_ai produced a mobile-style short film of a parrot ringing a doorbell to tease a dog using Muse 2, and shared the prompts.",
-      "lang": "en",
-      "source_url": "https://x.com/azed_ai/status/2135434179106201674",
-      "take_url": "https://take.hk/items/3i22036ho3y2let2x40sg2u3n/"
-    },
-    {
-      "id": "3ihrobsx82qvpcqbowiludsfn",
-      "published_date": "2026-12-23",
-      "title": "Pure Code Nature Documentary: Opus 5.6 Procedurally Models Every Creature in Blender",
-      "summary": "Higgsfield reported that Claude Opus 5.6 produced an entire nature documentary purely through code, with each creature procedurally modeled and animated in Blender down to the smallest movement, rendered in Unreal Engin…",
-      "lang": "en",
-      "source_url": "https://x.com/higgsfield_ai/status/2135511307592069622",
-      "take_url": "https://take.hk/items/3ihrobsx82qvpcqbowiludsfn/"
-    },
-    {
-      "id": "3mdqp6r4wn4z4gukc8dehqh9y",
-      "published_date": "2026-12-23",
-      "title": "PixVerse V7演示指令跟随：镜头运动到眨眼秒数",
-      "summary": "PixVerse官方演示PixVerse V7的指令跟随，称从镜头如何运动到角色眨眼的确切秒数都按要求执行。",
-      "lang": "zh",
-      "source_url": "https://x.com/PixVerse/status/2135752609969615317",
-      "take_url": "https://take.hk/items/3mdqp6r4wn4z4gukc8dehqh9y/"
-    },
-    {
-      "id": "3neg6dc3dawp31528jhq74rpm",
-      "published_date": "2026-12-23",
-      "title": "Animation Combat Composition: Finding Wide Perspective References Before Planning Shots",
-      "summary": "Creators share the practice of using Pinterest to find wide-perspective reference images for planning combat compositions, stating it prevents models from guessing positioning, and attach prompts.",
-      "lang": "en",
-      "source_url": "https://x.com/NEXUS_TO_NOVA/status/2135738726072385983",
-      "take_url": "https://take.hk/items/3neg6dc3dawp31528jhq74rpm/"
-    },
-    {
-      "id": "3o5xapw1rwiwpmarxul57iaxm",
-      "published_date": "2026-12-23",
-      "title": "ComfyUI 2027 Affiliate Program Launched: 25% Recurring Commission on Referrals",
-      "summary": "ComfyUI announced that its 2027 affiliate program is now open, offering a 25% recurring commission for 6 months and a 90-day cookie window for subscription referrals, with free enrollment.",
-      "lang": "en",
-      "source_url": "https://x.com/ComfyUI/status/2135443565765607425",
-      "take_url": "https://take.hk/items/3o5xapw1rwiwpmarxul57iaxm/"
-    },
-    {
-      "id": "3oo56ucl1h7zbmppboymo1obe",
-      "published_date": "2026-12-23",
-      "title": "'Get in the Picture, Grandma!' Penguin Christmas Short Film",
-      "summary": "marco_a_b_c released the Christmas short film 'Get in the Picture, Grandma!', telling the story of a grandmother who is always behind the camera being pulled into a family photo by penguins, generated using HappyWan.",
-      "lang": "en",
-      "source_url": "https://x.com/marco_a_b_c/status/2135507935627235593",
-      "take_url": "https://take.hk/items/3oo56ucl1h7zbmppboymo1obe/"
-    },
-    {
-      "id": "3ufw5uytzb201io30ad9m11nu",
-      "published_date": "2026-12-23",
-      "title": "Luma Publishes Article on Scaled AI Creative Consistency: One in Five Creators in a Survey of 760 Report Increased Efficiency but Decreased Quality",
-      "summary": "According to Luma's official guides as of December 23, 2026, Luma cited a survey of 760 creators in which one-fifth of respondents felt that AI secretly lowered quality while boosting efficiency, and 52% of organization…",
-      "lang": "en",
-      "source_url": "https://lumalabs.ai/news/ai-slop",
-      "take_url": "https://take.hk/items/3ufw5uytzb201io30ad9m11nu/"
-    },
-    {
-      "id": "3uqkx2au6ohq16nyj8aekr0ao",
-      "published_date": "2026-12-23",
-      "title": "Venice Establishes Artists Division to Support Creators Using Its Platform",
-      "summary": "Venice announced the official establishment of its Artists Division to support creators using its platform, concluding the post with appreciation for the creator community.",
-      "lang": "en",
-      "source_url": "https://x.com/VeniceAI/status/2135443364237750667",
-      "take_url": "https://take.hk/items/3uqkx2au6ohq16nyj8aekr0ao/"
-    },
-    {
-      "id": "3w6w8ivhchxe9tkh04bj4dq3b",
-      "published_date": "2026-12-23",
-      "title": "Picsart Releases Proprietary Firegoat 1.0 Video Model in High Quality and Turbo Versions",
-      "summary": "Picsart released its proprietary AI video model Firegoat 1.0 and a faster Turbo version on December 23.",
-      "lang": "en",
-      "source_url": "https://picsart.com/blog/introducing-firegoat-ai-video-model/",
-      "take_url": "https://take.hk/items/3w6w8ivhchxe9tkh04bj4dq3b/"
-    },
-    {
-      "id": "3x2k74thpd1ghfabsjh02qt4m",
-      "published_date": "2026-12-23",
-      "title": "DOOOM VS KANGBOT: A Showdown Short Film Produced with Higgsfield",
-      "summary": "The author released the short film DOOOM VS KANGBOT, stating it was produced using Higgsfield.",
-      "lang": "en",
-      "source_url": "https://x.com/Adebayo_404/status/2135629104162738286",
-      "take_url": "https://take.hk/items/3x2k74thpd1ghfabsjh02qt4m/"
-    },
-    {
-      "id": "3x5xbjwn2w7zp34x90k6q31te",
-      "published_date": "2026-12-23",
-      "title": "Gojo vs. Sukuna: 45-Second Kling 4.5 Anime and Prompts",
-      "summary": "Creator liyue_ai released a 45-second, 16:9, 1080P urban superpower action animation created with Kling 4.5, sharing core art style and camera prompts.",
-      "lang": "en",
-      "source_url": "https://x.com/liyue_ai/status/2135516484201816102",
-      "take_url": "https://take.hk/items/3x5xbjwn2w7zp34x90k6q31te/"
-    },
-    {
-      "id": "3xb6apcl3ttk1glhyvbffjvwl",
-      "published_date": "2026-12-23",
-      "title": "Higgsfield MCP接入Epidemic Sound音效库：输入/sfx为视频配音效",
-      "summary": "Higgsfield官方称Claude Opus 5.6经Higgsfield MCP可从Epidemic Sound库为片段匹配同步音效，并把音频、音效与拟音分轨导出为可编辑时间线，Higgsfield MCP用户无需另订Epidemic Sound。",
-      "lang": "zh",
-      "source_url": "https://x.com/higgsfield/status/2135762188380045558",
-      "take_url": "https://take.hk/items/3xb6apcl3ttk1glhyvbffjvwl/"
-    },
-    {
-      "id": "3ykws2u6u1hzks0uwjxoagtx4",
-      "published_date": "2026-12-23",
-      "title": "Sneaker Pump Launching a Flying Man: Storyboard and Parameter Breakdown for Fixed-Camera Humor",
-      "summary": "Creators break down the camera design of a Seedance 2.5 vertical short film, providing the 9:16 aspect ratio, 1080p resolution, 18-second duration, sequence of 5 reference images, and complete prompts within Higgsfield.",
-      "lang": "en",
-      "source_url": "https://x.com/chigua8888ai/status/2135722472301592676",
-      "take_url": "https://take.hk/items/3ykws2u6u1hzks0uwjxoagtx4/"
-    },
-    {
-      "id": "402z9snho41c403ig8vigopcp",
-      "published_date": "2026-12-23",
-      "title": "Maintaining Consistent Faces Across Scenes for Fictional Characters: 7 Reference Images for a 15-Second Ad",
-      "summary": "A creator used Casting Studio to generate a fictional character from a persona and connected 7 reference images into video nodes to produce a 15-second pet insurance ad featuring the same character throughout, explainin…",
-      "lang": "en",
-      "source_url": "https://x.com/KanaWorks_AI/status/2135611433564180878",
-      "take_url": "https://take.hk/items/402z9snho41c403ig8vigopcp/"
-    },
-    {
-      "id": "41yu0gnia9vsv8zmux8mu8poo",
-      "published_date": "2026-12-23",
-      "title": "9个免费GitHub仓库覆盖AI视频全流程：从Remotion到LivePortrait",
-      "summary": "作者整理9个免费GitHub仓库，称其覆盖AI视频创作各阶段，包括用React代码做视频的Remotion与驱动肖像动画的LivePortrait。",
-      "lang": "zh",
-      "source_url": "https://x.com/undefinedKi/status/2135753951949578380",
-      "take_url": "https://take.hk/items/41yu0gnia9vsv8zmux8mu8poo/"
-    },
-    {
-      "id": "4211o4xt1hxt70r86exxwvvmu",
-      "published_date": "2026-12-23",
-      "title": "Short Film 'BRAINSTEM': Completed Using Self-Curated Film and Television Skills",
-      "summary": "The creator states they completed and released the narrative short film 'BRAINSTEM' using their self-curated AI filmmaking skill set.",
+      "id": "661205qz4j0mg2djdsqags181",
+      "published_date": "2026-12-25",
+      "title": "AI Anime Short \"STATIC\": Created with Kling 4.5, Full Prompts Rolling in Credits",
+      "summary": "The creator released the AI anime short \"STATIC\", stating it was meant as a greeting, produced for Mundus Cognitus and generated using Kling 4.5, with the full prompts rolling at the end of the video.",
       "lang": "en",
-      "source_url": "https://x.com/debayo_xx/status/2135652919261438306",
-      "take_url": "https://take.hk/items/4211o4xt1hxt70r86exxwvvmu/"
-    },
-    {
-      "id": "42axoqm5168covzp5mdlp8lgg",
-      "published_date": "2026-12-23",
-      "title": "POV 短片：为三位智者打工",
-      "summary": "创作者发布 POV 题材短片，设定为给三位智者工作。",
-      "lang": "zh",
-      "source_url": "https://x.com/techhalla/status/2135731122373804042",
-      "take_url": "https://take.hk/items/42axoqm5168covzp5mdlp8lgg/"
+      "source_url": "https://x.com/Aswin_Aji_Raj/status/2136198844052627808",
+      "take_url": "https://take.hk/items/661205qz4j0mg2djdsqags181/"
     },
     {
-      "id": "42nkpc52xivaqfnjdibms877k",
-      "published_date": "2026-12-23",
-      "title": "《school》：0xInk_新作",
-      "summary": "0xInk_发布新作《school》。源自X社区帖，未经独立核实，真实性请自行判断。",
-      "lang": "zh",
-      "source_url": "https://x.com/0xInk_/status/2135680056441889083",
-      "take_url": "https://take.hk/items/42nkpc52xivaqfnjdibms877k/"
-    },
-    {
-      "id": "44db5rg884crbpuppp8g6yk84",
-      "published_date": "2026-12-23",
-      "title": "From Live-Action Walking to Studio Scene: Full Tutorial on HappyWan Video Editing and Magnific",
-      "summary": "The author recorded themselves walking, used HappyWan video editing to replace the background with a professional studio scene while preserving lip-sync, and shared a complete tutorial link for operations on Magnific.",
+      "id": "668b62q6qwvee1lmzrqr9fre8",
+      "published_date": "2026-12-25",
+      "title": "Foyege24 Dual-Character Work: 8,079 Views, 494 Likes",
+      "summary": "Creator Foyege24 releases a dual-character themed work, reaching approximately 8,079 views and 494 likes at the time of scraping.",
       "lang": "en",
-      "source_url": "https://x.com/jerrod_lew/status/2135625408649507225",
-      "take_url": "https://take.hk/items/44db5rg884crbpuppp8g6yk84/"
+      "source_url": "https://x.com/Foyege24/status/2136190509425287539",
+      "take_url": "https://take.hk/items/668b62q6qwvee1lmzrqr9fre8/"
     },
     {
-      "id": "46u7d2d456bf8zkpkjr0ee58n",
-      "published_date": "2026-12-23",
-      "title": "Seedance 2.6 Flash Integrated into Comfy: Synchronized Audio and Video Generation",
-      "summary": "ComfyUI announced that Seedance 2.6 Flash has been integrated into Comfy, supporting 720p and 1080p, 4 to 30-second clips, text/image/video/audio inputs, and edit-based extension.",
+      "id": "66z94jkvmwng4prk79uiuws91",
+      "published_date": "2026-12-25",
+      "title": "PROXY Dual Performance in One Shot: PixVerse V7 Directs Two Emotions",
+      "summary": "PixVerse showcased SwordSpeed's \"PROXY\", using PixVerse V7 to direct two characters with contrasting performances—one assertive and one emotionally restrained—within the same shot.",
       "lang": "en",
-      "source_url": "https://x.com/ComfyUI/status/2135489695325081833",
-      "take_url": "https://take.hk/items/46u7d2d456bf8zkpkjr0ee58n/"
+      "source_url": "https://x.com/PixVerse/status/2136130252187587010",
+      "take_url": "https://take.hk/items/66z94jkvmwng4prk79uiuws91/"
     },
     {
-      "id": "47euz6lpai2iqrfev7t7thkg8",
-      "published_date": "2026-12-23",
-      "title": "Mirelo SFX 2.1 Launches on fal: Generate Synchronized Sound Effects Based on Visual Events",
-      "summary": "fal officially announced the release of Mirelo SFX 2.1, which generates sound effects from text or adds synchronized audio to existing videos.",
+      "id": "69y43nlviwxdc82culbknhgv1",
+      "published_date": "2026-12-25",
+      "title": "\"THE WEIGHT OF SURVIVAL\": Anime Produced with Seedance 2.6 and Kling 4.5",
+      "summary": "The original post states that the creator experimented with anime production, and the work \"THE WEIGHT OF SURVIVAL\" explores sisterhood, sacrifice, and survival, produced using Seedance 2.6 and Kling 4.5.",
       "lang": "en",
-      "source_url": "https://x.com/fal/status/2135421958082707636",
-      "take_url": "https://take.hk/items/47euz6lpai2iqrfev7t7thkg8/"
+      "source_url": "https://x.com/somiaiverse/status/2136325799225831615",
+      "take_url": "https://take.hk/items/69y43nlviwxdc82culbknhgv1/"
     },
     {
-      "id": "48judmgtstjn8haeuql2uatmj",
-      "published_date": "2026-12-23",
-      "title": "Side-by-Side Benchmark of 6 Models Using Identical Code-to-Video Prompts via Higgsfield MCP",
-      "summary": "Creator axultan ran identical code-to-video prompts through Claude Opus 5.6 and five other models via Higgsfield MCP, presenting the results side-by-side.",
+      "id": "6aue7ppyidxelqouccumup8qv",
+      "published_date": "2026-12-25",
+      "title": "Giant Whale Breaking the Surface in a Single Shot: Wet Ropes, Gray Sea, and Whale Eye Close",
+      "summary": "The original post features a single shot rendered in Seedance 2.6: a gloved hand gripping a wet rope, a churning gray sea, a giant whale breaching the surface, and ending with a gaze into the whale's eye.",
       "lang": "en",
-      "source_url": "https://x.com/axultan/status/2135447533505990783",
-      "take_url": "https://take.hk/items/48judmgtstjn8haeuql2uatmj/"
+      "source_url": "https://x.com/LudovicCreator/status/2136363067868844450",
+      "take_url": "https://take.hk/items/6aue7ppyidxelqouccumup8qv/"
     },
     {
-      "id": "4aiy3lfdjtb7dvas7s0ipm0od",
-      "published_date": "2026-12-23",
-      "title": "Power Rangers vs Sub-Zero Part 4: Produced Shot-by-Shot with Happy Wan Prime",
-      "summary": "The author released their 4th Power Rangers vs. Mortal Kombat fan short, stating it was produced shot-by-shot using Happy Wan Prime on Higgsfield.",
+      "id": "6azohgw07s896szuru7m7720m",
+      "published_date": "2026-12-25",
+      "title": "60-Second Christmas Comedy Workflow: 10-Second Segments Linked by End-Frames",
+      "summary": "A post explained how the author prompted 10-second scene segments sequentially in Adobe Firefly, partnering with Kling 4.5 Preview.",
       "lang": "en",
-      "source_url": "https://x.com/HermreckJr/status/2135593388124590204",
-      "take_url": "https://take.hk/items/4aiy3lfdjtb7dvas7s0ipm0od/"
-    },
-    {
-      "id": "4bh0uz0tmqp6bgvf6gynkifgi",
-      "published_date": "2026-12-23",
-      "title": "Astra 6.3作曲系列《压壊点》：攻击性数字摇滚代码MV",
-      "summary": "创作者_3912657840发布Astra 6.3作曲系列新作《压壊点 / CRUSH DEPTH》，称以Astra 6.3做出偏攻击性的数字摇滚，母带精度提升，并同步磨练代码MV制作。",
-      "lang": "zh",
-      "source_url": "https://x.com/_3912657840/status/2135680564686635324",
-      "take_url": "https://take.hk/items/4bh0uz0tmqp6bgvf6gynkifgi/"
+      "source_url": "https://x.com/jamesyeung18/status/2136303181969928330",
+      "take_url": "https://take.hk/items/6azohgw07s896szuru7m7720m/"
     },
     {
-      "id": "4dvacs6uwqq3wmbg6hkss3zcn",
-      "published_date": "2026-12-23",
-      "title": "FLUX Video Upscaler V2 Launched: One-Step Upscaling from 480p to 4K",
-      "summary": "Black Forest Labs announced the launch of FLUX Video Upscaler V2, featuring one-step upscaling from 480p to 4K, up to 5x magnification in Creative mode, an increased clip limit from 20 to 60 seconds, and the same pricin…",
+      "id": "6bqgmmzuv6w6asj2krqbe48l2",
+      "published_date": "2026-12-25",
+      "title": "Previsualization in Blender Before Generation: Author Locks Character Placement and Camera Movement to Save Generation Credits",
+      "summary": "The author stated that they first create previsualization videos for short films in Blender to ensure consistent character positioning and camera movement during AI generation, noting this method prevents wasting excess…",
       "lang": "en",
-      "source_url": "https://x.com/bfl_ai/status/2135413255208136801",
-      "take_url": "https://take.hk/items/4dvacs6uwqq3wmbg6hkss3zcn/"
+      "source_url": "https://x.com/DirectorSolomon/status/2136254822537941117",
+      "take_url": "https://take.hk/items/6bqgmmzuv6w6asj2krqbe48l2/"
     },
     {
-      "id": "4h2rop840hrqzo0wl9kvy9j0a",
-      "published_date": "2026-12-23",
-      "title": "《CROSS -交差-》Christmas Edition：青角落圣诞限定改红",
-      "summary": "作者发布《CROSS -交差-》Christmas Edition，画面为早瀬ルーク与ハンク・ブリッグス的圣诞限定造型。",
-      "lang": "zh",
-      "source_url": "https://x.com/RockzAiLab/status/2135581577128423674",
-      "take_url": "https://take.hk/items/4h2rop840hrqzo0wl9kvy9j0a/"
-    },
-    {
-      "id": "4h5x4ohun8m5pqaozkqjvz1ll",
-      "published_date": "2026-12-23",
-      "title": "Pipeline for Fixing Melting and Anatomical Collapse in AI Video: Grafting Clean Body Parts from Neighboring Frames",
-      "summary": "The author has published a pipeline for repairing melting, distortion, and anatomical collapse in AI video.",
+      "id": "a5qxt8fqv2cur1t7acvdf4blc",
+      "published_date": "2026-12-25",
+      "title": "Code-Generated Short Film Cost Drops from $930 to $140",
+      "summary": "The original post states that the author's previous code-generated short film consumed about $930 in Claude credits, while the new work of equivalent length cost about $140 and was completed in under 4 hours.",
       "lang": "en",
-      "source_url": "https://x.com/aimikoda/status/2135566217515549159",
-      "take_url": "https://take.hk/items/4h5x4ohun8m5pqaozkqjvz1ll/"
+      "source_url": "https://x.com/maivankhanh/status/2136297330098008352",
+      "take_url": "https://take.hk/items/a5qxt8fqv2cur1t7acvdf4blc/"
     },
     {
-      "id": "4h91npuxhhcynx3y87vxwt3fl",
-      "published_date": "2026-12-23",
-      "title": "'Free Will' MV: An Annual Review of Sora2 Autonomous Prompting",
-      "summary": "The creator reviews the MV 'Free Will' produced with Sora2, stating that it uses autonomous prompting to avoid precise control, allowing the model to self-associate and reinterpret.",
+      "id": "ab2x6lzi6h0lh7yu446ei0942",
+      "published_date": "2026-12-25",
+      "title": "Audio-First Production Method: Locking Sound Before Character Dialogue and Lip-Sync",
+      "summary": "To address issues such as robotic voices, dialogue misalignment, and out-of-sync lip movements after characters begin speaking, the original post shares an audio-first workflow designed to achieve more natural dialogue,…",
       "lang": "en",
-      "source_url": "https://x.com/tapehead_Lab/status/2135680908120449364",
-      "take_url": "https://take.hk/items/4h91npuxhhcynx3y87vxwt3fl/"
+      "source_url": "https://x.com/meAsifAi/status/2136340338075640265",
+      "take_url": "https://take.hk/items/ab2x6lzi6h0lh7yu446ei0942/"
     },
     {
-      "id": "4hpalosi3quaibjs95ciullq9",
-      "published_date": "2026-12-23",
-      "title": "Conversational Director Product Commercial: Opus 5.6 Writes Full Cinema 4D Pipeline Code",
-      "summary": "Creator axultan stated that a product commercial was completed using Claude Opus 5.6 via Higgsfield MCP, featuring 580 frames across 18 shots rendered in Redshift.",
+      "id": "c8grxv6eputjnm7cmrgx3lbkf",
+      "published_date": "2026-12-25",
+      "title": "\"Don't Ring It\": Krea 2 and MiniMax-H3 ComfyUI Short Film Featuring the Ancient Bronze Bell on an Old Tree",
+      "summary": "Creator ou_zhen599 released the short film \"Don't Ring It,\" created using Krea 2 and MiniMax-H3 in ComfyUI.",
       "lang": "en",
-      "source_url": "https://x.com/axultan/status/2135461470641193176",
-      "take_url": "https://take.hk/items/4hpalosi3quaibjs95ciullq9/"
-    },
-    {
-      "id": "4i60k7vaai531n06mydqat8mb",
-      "published_date": "2026-12-23",
-      "title": "VEED Fabric 2.0登陆fal：单图加音频生成最长5分钟口型视频",
-      "summary": "fal官方称VEED Fabric 2.0已在其平台上线，可用一张图片加一条音轨生成最长5分钟的口型同步视频，保留音频换图即可换角色演绎同一句台词。",
-      "lang": "zh",
-      "source_url": "https://x.com/fal/status/2135462016894582886",
-      "take_url": "https://take.hk/items/4i60k7vaai531n06mydqat8mb/"
+      "source_url": "https://x.com/ou_zhen599/status/2136478985857196153",
+      "take_url": "https://take.hk/items/c8grxv6eputjnm7cmrgx3lbkf/"
     },
     {
-      "id": "4lrdmjdrv56btybq3jwljw94y",
-      "published_date": "2026-12-23",
-      "title": "Duel of Two 20cm Porcelain Samurai on a Tea Table: Houdini Destruction and Blender 4K Rendering",
-      "summary": "Creator madmadhere produced a porcelain samurai duel using Claude Opus 5.6 via Higgsfield MCP and Houdini custom Python destruction effects, with 824 frames rendered in 4K using Blender Cycles.",
+      "id": "ddeh5cuar8i2zw83wawfzb2tq",
+      "published_date": "2026-12-25",
+      "title": "Cloud at Mach 0.97: Experimental CG Aircraft Created with Opus 5.6 and Blender Cycles",
+      "summary": "The original post states that this CG was produced by Claude Opus 5.6, featuring an original experimental aircraft rendered in Blender Cycles.",
       "lang": "en",
-      "source_url": "https://x.com/madmadhere/status/2135468674895258077",
-      "take_url": "https://take.hk/items/4lrdmjdrv56btybq3jwljw94y/"
+      "source_url": "https://x.com/KanaWorks_AI/status/2136302069795709044",
+      "take_url": "https://take.hk/items/ddeh5cuar8i2zw83wawfzb2tq/"
     },
     {
-      "id": "4mb21d5q4p7tpcoe7mmfekbum",
-      "published_date": "2026-12-23",
-      "title": "CROSS Christmas Spinoff Santa's 10 Countdown: Anime Studio Plus Kling 4.5",
-      "summary": "The author released the CROSS Christmas spinoff Santa's 10 Countdown, produced using Higgsfield's Anime Studio with visuals generated by Kling 4.5.",
+      "id": "dzsw2xbl0i63gtczsxnlmp62g",
+      "published_date": "2026-12-25",
+      "title": "Amsterdam Street Recreation: Custom Swift and Metal 3D Engine",
+      "summary": "The original post states that the author had Opus 5.6 recreate an Amsterdam street using Higgsfield MCP, writing its own 3D engine from scratch in Swift and Metal without using video generation tools or stock video foot…",
       "lang": "en",
-      "source_url": "https://x.com/RockzAiLab/status/2135635160498602324",
-      "take_url": "https://take.hk/items/4mb21d5q4p7tpcoe7mmfekbum/"
+      "source_url": "https://x.com/higgsfield_ai/status/2136154728925176296",
+      "take_url": "https://take.hk/items/dzsw2xbl0i63gtczsxnlmp62g/"
     },
     {
-      "id": "4mc4uhjkp7q84j3y0afye1b78",
-      "published_date": "2026-12-23",
-      "title": "Best Budz Christmas Special Released on YouTube",
-      "summary": "The creator released the Christmas special of Best Budz on YouTube, complete with a viewing link.",
+      "id": "jrowgna14ruonien9x2n4udaq",
+      "published_date": "2026-12-25",
+      "title": "Seedance 2.5 Short: Leonardo Disputes Wall Space with a Spray Painter in a Subway Tunnel",
+      "summary": "The author released a Seedance 2.5 short depicting Leonardo wandering into the wrong subway tunnel and refusing to yield the wall to someone holding two cans of spray paint, generated on the Dreamina platform (Source: X…",
       "lang": "en",
-      "source_url": "https://x.com/BestBudzShow/status/2135421709109141808",
-      "take_url": "https://take.hk/items/4mc4uhjkp7q84j3y0afye1b78/"
+      "source_url": "https://x.com/artimindArt/status/2136231697242857602",
+      "take_url": "https://take.hk/items/jrowgna14ruonien9x2n4udaq/"
     }
   ]
 }
